@@ -3,83 +3,167 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>집단 궁합 분석</title>
+<title>집단 사주 궁합 분석</title>
 <meta name="robots" content="noindex">
 <style>
-  :root { color-scheme: light dark; --bg:#ffffff; --fg:#1a1a1a; --muted:#666666; --border:#e5e5e5; --accent:#2563eb; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#14161a; --fg:#eaeaea; --muted:#9a9a9a; --border:#2a2d33; } }
-  body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Pretendard,sans-serif; }
-  main { max-width:720px; margin:0 auto; padding:32px 20px 80px; }
-  header { display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; gap:12px; }
-  h1 { font-size:1.3rem; margin:0; }
-  h2 { font-size:1.1rem; }
-  button { border:1px solid var(--border); background:transparent; color:var(--fg); padding:6px 14px; border-radius:8px; cursor:pointer; font-size:0.9rem; }
+  :root {
+    color-scheme: light dark;
+    --bg:#ffffff; --panel:#f7f7f8; --fg:#1a1a1a; --muted:#5f6368; --border:#e5e5e5; --accent:#2563eb;
+    /* 오행 색 — validate_palette 통과 조합 (표시 순서 목·금·화·수·토 기준, 라이트/다크 각각 검증) */
+    --e-mok:#008a17; --e-hwa:#ec4647; --e-to:#f2a600; --e-geum:#6a4ce2; --e-su:#257de0;
+    /* 궁합도(극성) 발산 색: 상극 주황 ↔ 회색 ↔ 상생 청록 */
+    --h-neg:#f47230; --h-mid:#efefef; --h-pos:#00b894;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:#14161a; --panel:#1c1f24; --fg:#eaeaea; --muted:#9a9a9a; --border:#2a2d33; --accent:#6ea8fe;
+      --e-mok:#0aac23; --e-hwa:#eb6263; --e-to:#d28e05; --e-geum:#9887ef; --e-su:#338ced;
+      --h-neg:#e76624; --h-mid:#383838; --h-pos:#00a888;
+    }
+  }
+  * { box-sizing:border-box; min-width:0; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Pretendard,"Noto Sans KR",sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:32px 16px 80px; }
+  header.top { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; gap:12px; flex-wrap:wrap; }
+  h1 { font-size:1.4rem; margin:0; }
+  h2 { font-size:1.15rem; margin:0 0 6px; }
+  h3 { font-size:1rem; margin:18px 0 8px; }
+  p { margin:0 0 10px; }
+  .lede { color:var(--muted); font-size:0.95rem; }
+  button { border:1px solid var(--border); background:transparent; color:var(--fg); padding:8px 14px; border-radius:8px; cursor:pointer; font-size:0.9rem; min-height:40px; }
   button:disabled { opacity:0.5; cursor:default; }
+  button:focus-visible, a:focus-visible, input:focus-visible, [tabindex]:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
   .primary { background:var(--accent); color:#fff; border:none; }
-  table { width:100%; border-collapse:collapse; margin-bottom:16px; }
+  table { width:100%; border-collapse:collapse; }
   th, td { text-align:left; padding:8px; border-bottom:1px solid var(--border); font-size:0.9rem; }
   th { color:var(--muted); font-weight:500; }
-  input { width:100%; padding:6px; border:1px solid var(--border); border-radius:6px; background:transparent; color:var(--fg); box-sizing:border-box; }
-  .error { color:#dc2626; margin-bottom:16px; font-size:0.9rem; }
-  .card { border:1px solid var(--border); border-radius:12px; padding:20px; margin-top:24px; }
-  .badge { display:inline-block; padding:2px 10px; border-radius:999px; border:1px solid var(--border); font-size:0.8rem; margin-right:6px; }
-  .harmony-high { color:#16a34a; font-weight:600; }
-  .harmony-low { color:#dc2626; font-weight:600; }
-  .harmony-mid { color:var(--muted); font-weight:600; }
-  .note { color:var(--muted); font-size:0.8rem; margin-top:16px; }
-  .row-actions { display:flex; gap:8px; margin-bottom:16px; }
-  #login { max-width:320px; margin:15vh auto 0; }
+  input { width:100%; padding:8px; border:1px solid var(--border); border-radius:6px; background:transparent; color:var(--fg); font-size:16px; }
+  .error { color:#dc2626; margin:12px 0; font-size:0.9rem; }
+  .note { color:var(--muted); font-size:0.82rem; margin-top:12px; }
+  .card { border:1px solid var(--border); border-radius:14px; padding:20px; margin-top:20px; background:var(--bg); }
+  .row-actions { display:flex; gap:8px; margin:12px 0; flex-wrap:wrap; }
+  .scroll { overflow-x:auto; }
+  [hidden] { display:none !important; }
+
+  /* 로그인 */
+  #login { max-width:340px; margin:12vh auto 0; }
   #login label { display:block; font-size:0.85rem; color:var(--muted); margin:0 0 4px; }
   #login input { padding:10px; margin-bottom:16px; border-radius:8px; }
-  #login button { width:100%; padding:10px; }
+  #login button { width:100%; padding:10px; margin-bottom:10px; }
+
+  /* 요약 타일 */
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:12px; margin:14px 0; }
+  .tile { background:var(--panel); border-radius:12px; padding:14px 16px; }
+  .tile .k { font-size:0.8rem; color:var(--muted); }
+  .tile .v { font-size:1.9rem; font-weight:700; line-height:1.2; font-variant-numeric:tabular-nums; }
+  .tile .v small { font-size:0.95rem; color:var(--muted); font-weight:400; }
+  .tile .s { font-size:0.88rem; margin-top:4px; }
+  .gauge { position:relative; height:10px; border-radius:5px; margin:10px 0 4px; background:linear-gradient(90deg,var(--h-neg),var(--h-mid),var(--h-pos)); }
+  .gauge i { position:absolute; top:-4px; width:4px; height:18px; border-radius:2px; background:var(--fg); box-shadow:0 0 0 2px var(--panel); transform:translateX(-2px); }
+  .gauge-scale { display:flex; justify-content:space-between; font-size:0.72rem; color:var(--muted); }
+
+  /* 도식 */
+  .viz { width:100%; height:auto; display:block; color:var(--fg); font-family:inherit; }
+  .two { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:20px; align-items:center; }
+  @media (max-width:680px) { .two { grid-template-columns:minmax(0,1fr); } }
+  .legend { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:0.82rem; color:var(--muted); margin:6px 0 10px; }
+  .legend span { display:inline-flex; align-items:center; gap:6px; }
+  .sw { width:12px; height:12px; border-radius:3px; display:inline-block; flex:none; }
+  .hbar { width:90px; height:8px; border-radius:4px; background:linear-gradient(90deg,var(--h-neg),var(--h-mid),var(--h-pos)); display:inline-block; }
+
+  /* 오행 막대 */
+  .bars { display:grid; gap:8px; }
+  .bar-row { display:grid; grid-template-columns:4.2em minmax(0,1fr) 6.5em; gap:10px; align-items:center; font-size:0.9rem; }
+  .bar-track { position:relative; height:16px; }
+  .bar-fill { height:100%; border-radius:0 4px 4px 0; min-width:2px; }
+  .bar-ref { position:absolute; top:-3px; bottom:-3px; width:1px; background:var(--muted); }
+  .bar-num { color:var(--muted); font-variant-numeric:tabular-nums; }
+
+  /* 개인 카드 */
+  .people { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr)); gap:12px; }
+  .person { background:var(--panel); border-radius:12px; padding:14px; }
+  .person h4 { margin:0 0 8px; font-size:1rem; display:flex; justify-content:space-between; gap:8px; }
+  .pillars { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; text-align:center; }
+  .pillars .lbl { font-size:0.7rem; color:var(--muted); }
+  .chip { border-radius:8px; padding:4px 0 3px; font-weight:700; font-size:1.05rem; line-height:1.15; }
+  .chip small { display:block; font-weight:500; font-size:0.66rem; }
+  .stack { display:flex; gap:2px; height:12px; margin:12px 0 6px; }
+  .stack div { border-radius:2px; }
+  .stack div:first-child { border-radius:4px 2px 2px 4px; }
+  .stack div:last-child { border-radius:2px 4px 4px 2px; }
+  .person .desc { font-size:0.85rem; color:var(--muted); margin:0; }
+
+  /* 1:1 행렬 */
+  .matrix td, .matrix th { text-align:center; padding:6px; font-variant-numeric:tabular-nums; }
+  .matrix td.cell { border:2px solid var(--bg); border-radius:6px; font-weight:600; cursor:default; }
+  .matrix th.rowh { text-align:right; }
+  .pairs { list-style:none; padding:0; margin:0; }
+  .pairs li { padding:12px 0; border-bottom:1px solid var(--border); }
+  .pairs .head { display:flex; justify-content:space-between; gap:10px; font-weight:600; }
+  .pairs .meter { display:flex; height:8px; border-radius:4px; overflow:hidden; gap:2px; margin:6px 0; max-width:320px; }
+  .pairs p { font-size:0.88rem; color:var(--muted); margin:4px 0 0; }
+  details { margin-top:14px; }
+  summary { cursor:pointer; font-weight:600; }
+  details p, details li { font-size:0.9rem; color:var(--muted); }
+
+  /* 기록 */
   .history li { margin-bottom:6px; font-size:0.9rem; }
   .history a { color:var(--accent); cursor:pointer; }
-  [hidden] { display:none !important; }
+
+  /* 툴팁 */
+  #tip { position:fixed; z-index:10; pointer-events:none; background:var(--fg); color:var(--bg); font-size:0.82rem; line-height:1.45; padding:6px 10px; border-radius:8px; max-width:260px; white-space:pre-line; }
+  .demo-badge { display:inline-block; font-size:0.75rem; padding:2px 8px; border-radius:999px; border:1px solid var(--border); color:var(--muted); }
+  @media (prefers-reduced-motion: no-preference) { .bar-fill, .gauge i { transition:width .4s ease, left .4s ease; } }
 </style>
 </head>
 <body>
 <main>
   <!-- 로그인 화면: 계정은 Supabase 대시보드에서만 만든다 (회원가입 폼 없음) -->
   <form id="login" hidden>
-    <h1 style="margin-bottom:24px">로그인</h1>
+    <h1 style="margin-bottom:8px">집단 사주 궁합 분석</h1>
+    <p class="lede">3~8명의 생년월일시로 오행(五行)의 상생·상극 관계를 그림으로 분석합니다.</p>
     <div class="error" id="login-error" hidden></div>
     <label for="email">이메일</label>
     <input type="email" id="email" autocomplete="username" required>
     <label for="password">비밀번호</label>
     <input type="password" id="password" autocomplete="current-password" required>
     <button type="submit" class="primary" id="login-btn">로그인</button>
+    <button type="button" id="demo-btn">로그인 없이 예시 결과 보기</button>
   </form>
 
   <section id="app" hidden>
-    <header>
-      <h1>집단 궁합 분석</h1>
+    <header class="top">
+      <h1>집단 사주 궁합 분석 <span class="demo-badge" id="demo-badge" hidden>예시 모드 · 저장 안 됨</span></h1>
       <button id="logout">로그아웃 (<span id="who"></span>)</button>
     </header>
 
-    <div class="error" id="error" hidden></div>
-
-    <form id="analyze">
-      <table>
-        <thead><tr><th>이름</th><th>생년월일</th><th>태어난 시각</th></tr></thead>
-        <tbody id="rows"></tbody>
-      </table>
+    <form id="analyze" class="card" style="margin-top:0">
+      <h2>입력</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>이름</th><th>생년월일</th><th>태어난 시각</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
       <div class="row-actions">
         <button type="button" id="add-row">+ 사람 추가</button>
         <button type="button" id="remove-row">− 마지막 줄 삭제</button>
+        <button type="submit" class="primary" id="analyze-btn">집단 궁합 분석하기</button>
       </div>
-      <p class="note">3~8명까지 입력할 수 있습니다. 시각을 모르면 정오(12:00)로 입력하세요 (시주 정확도에는 영향, 연/월/일주는 무관).</p>
-      <button type="submit" class="primary" id="analyze-btn">집단 궁합 분석하기</button>
+      <div class="error" id="error" hidden></div>
+      <p class="note">3~8명까지 입력할 수 있습니다. 시각을 모르면 정오(12:00)로 입력하세요 — 시주(時柱)만 달라지고 연·월·일주는 그대로입니다.</p>
     </form>
 
-    <div class="card" id="result" hidden></div>
+    <div id="result" hidden></div>
 
-    <div class="card">
-      <h2 style="margin-top:0">최근 분석 기록</h2>
+    <div class="card" id="history-card">
+      <h2>최근 분석 기록</h2>
       <ul class="history" id="history"></ul>
       <p class="note" id="history-empty">아직 저장된 분석이 없습니다.</p>
     </div>
   </section>
 </main>
+<div id="tip" role="tooltip" hidden></div>
 
 <script src="config.js"></script>
 <script src="saju.js"></script>
@@ -90,32 +174,83 @@ const { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY } = window.SAJU_CONFIG;
 const supabase = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
 const MIN_ROWS = 3, MAX_ROWS = 8;
 const $ = (id) => document.getElementById(id);
+let demoMode = false, lastResult = null;
 
-// 사용자 입력은 전부 textContent로만 넣는다 (innerHTML 미사용 → XSS 방지)
+// ---------- 오행 정보 ----------
+const EL = Saju.OHENG_LIST;                         // 순환 순서: 목 화 토 금 수
+const STACK_ORDER = ["목", "금", "화", "수", "토"];   // 막대를 이어 붙일 때의 순서 (색 구분 검증을 통과한 순서)
+const VAR = { 목: "--e-mok", 화: "--e-hwa", 토: "--e-to", 금: "--e-geum", 수: "--e-su" };
+const INFO = {
+  목: { hanja: "木", kw: "성장·시작", desc: "곧게 뻗어 나가는 기운 — 새 일을 시작하고 기획하는 힘" },
+  화: { hanja: "火", kw: "열정·표현", desc: "밖으로 퍼지는 기운 — 분위기를 띄우고 드러내 표현하는 힘" },
+  토: { hanja: "土", kw: "안정·중재", desc: "가운데서 받쳐 주는 기운 — 조율하고 믿음을 주는 힘" },
+  금: { hanja: "金", kw: "결단·원칙", desc: "단단하게 맺는 기운 — 정리하고 판단하는 힘" },
+  수: { hanja: "水", kw: "지혜·유연", desc: "아래로 스며드는 기운 — 깊이 생각하고 적응하는 힘" },
+};
+const PILLAR_LABELS = [["연주", "뿌리·어린 시절"], ["월주", "사회·환경"], ["일주", "나 자신"], ["시주", "미래·결실"]];
+const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+const elColor = (e) => css(VAR[e]);
+
+function hexToRgb(h) { h = h.replace("#", ""); return [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16)); }
+function lum(hex) { return hexToRgb(hex).map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }).reduce((a, v, i) => a + v * [0.2126, 0.7152, 0.0722][i], 0); }
+const inkOn = (hex) => (lum(hex) > 0.36 ? "#1a1a1a" : "#ffffff");
+function mix(a, b, t) { const x = hexToRgb(a), y = hexToRgb(b); return "#" + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, "0")).join(""); }
+// 궁합도 0~100 → 발산 색 (50 = 회색)
+function harmonyColor(h) { const t = Math.max(-1, Math.min(1, (h - 50) / 50)); return mix(css("--h-mid"), css(t >= 0 ? "--h-pos" : "--h-neg"), Math.abs(t)); }
+function band(h) {
+  if (h >= 60) return { label: "상생 우세", text: "서로 북돋는 흐름이 강한 관계" };
+  if (h >= 45) return { label: "균형", text: "북돋는 흐름과 긴장이 비슷하게 섞인 관계" };
+  return { label: "상극 우세", text: "서로 자극하고 견제하는 긴장이 많은 관계" };
+}
+const dominantOf = (counts) => EL.reduce((d, o) => (counts[o] > counts[d] ? o : d), EL[0]);
+
+// ---------- DOM 도우미 (사용자 입력은 전부 textContent) ----------
 function el(tag, props = {}, children = []) {
   const node = document.createElement(tag);
-  Object.assign(node, props);
-  for (const c of [].concat(children)) node.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  for (const [k, v] of Object.entries(props)) {
+    if (k === "style") node.style.cssText = v;
+    else if (k.startsWith("data-") || k.startsWith("aria-") || k === "role") node.setAttribute(k, v);
+    else node[k] = v;
+  }
+  for (const c of [].concat(children)) if (c != null) node.append(c instanceof Node ? c : document.createTextNode(String(c)));
   return node;
 }
+const SVGNS = "http://www.w3.org/2000/svg";
+function svg(tag, attrs = {}, text) {
+  const n = document.createElementNS(SVGNS, tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+  if (text != null) n.textContent = text;
+  return n;
+}
 function showError(id, msg) { const e = $(id); e.textContent = msg || ""; e.hidden = !msg; }
-function harmonyClass(h) { return h >= 60 ? "harmony-high" : h < 45 ? "harmony-low" : "harmony-mid"; }
+const short = (s, n = 6) => (s.length > n ? s.slice(0, n - 1) + "…" : s);
 
-// ---- 입력 행 ----
+// ---------- 툴팁: data-tip 이 붙은 요소에 마우스/포커스/탭 ----------
+const tip = $("tip");
+function showTip(target, x, y) {
+  tip.textContent = target.getAttribute("data-tip");
+  tip.hidden = false;
+  const r = tip.getBoundingClientRect();
+  tip.style.left = Math.min(window.innerWidth - r.width - 8, Math.max(8, x + 12)) + "px";
+  tip.style.top = Math.max(8, y - r.height - 12) + "px";
+}
+document.addEventListener("pointerover", (e) => { const t = e.target.closest?.("[data-tip]"); if (t) showTip(t, e.clientX, e.clientY); });
+document.addEventListener("pointermove", (e) => { const t = e.target.closest?.("[data-tip]"); if (t) showTip(t, e.clientX, e.clientY); else tip.hidden = true; });
+document.addEventListener("pointerout", (e) => { if (e.target.closest?.("[data-tip]")) tip.hidden = true; });
+document.addEventListener("focusin", (e) => { const t = e.target.closest?.("[data-tip]"); if (t) { const r = t.getBoundingClientRect(); showTip(t, r.left + r.width / 2, r.top); } });
+document.addEventListener("focusout", () => { tip.hidden = true; });
+
+// ---------- 입력 행 ----------
 function addRow(p = { name: "", birth_date: "", birth_time: "" }) {
   const rows = $("rows");
   if (rows.children.length >= MAX_ROWS) return;
   rows.append(el("tr", {}, [
-    el("td", {}, el("input", { type: "text", name: "name", placeholder: "이름", value: p.name, maxLength: 20 })),
-    el("td", {}, el("input", { type: "date", name: "birth_date", value: p.birth_date })),
-    el("td", {}, el("input", { type: "time", name: "birth_time", value: p.birth_time })),
+    el("td", {}, el("input", { type: "text", name: "name", placeholder: "이름", value: p.name, maxLength: 20, "aria-label": "이름" })),
+    el("td", {}, el("input", { type: "date", name: "birth_date", value: p.birth_date, "aria-label": "생년월일" })),
+    el("td", {}, el("input", { type: "time", name: "birth_time", value: p.birth_time, "aria-label": "태어난 시각" })),
   ]));
 }
-function setRows(people) {
-  $("rows").replaceChildren();
-  people.forEach(addRow);
-  while ($("rows").children.length < MIN_ROWS) addRow();
-}
+function setRows(people) { $("rows").replaceChildren(); people.forEach(addRow); while ($("rows").children.length < MIN_ROWS) addRow(); }
 function readRows() {
   return [...$("rows").children].map((tr) => ({
     name: tr.querySelector("[name=name]").value.trim(),
@@ -126,59 +261,302 @@ function readRows() {
 $("add-row").onclick = () => addRow();
 $("remove-row").onclick = () => { const r = $("rows"); if (r.children.length > MIN_ROWS) r.lastElementChild.remove(); };
 
-// ---- 결과 렌더링 ----
-function renderResult(result) {
-  const box = $("result");
-  const pillarRows = Object.entries(result.pillars).map(([name, ps]) =>
-    el("tr", {}, [el("td", {}, name), ...ps.map((p) => el("td", {}, p))]));
-  const pairRows = result.pair_results.map((p) => el("tr", {}, [
-    el("td", {}, `${p.pair[0]} - ${p.pair[1]}`),
-    el("td", {}, p.saeng_score), el("td", {}, p.geuk_score),
-    el("td", { className: harmonyClass(p.harmony) }, p.harmony),
-  ]));
-  box.replaceChildren(
-    el("h2", { style: "margin-top:0" }, "분석 결과"),
-    el("table", {}, [
-      el("thead", {}, el("tr", {}, ["이름", "연주", "월주", "일주", "시주"].map((h) => el("th", {}, h)))),
-      el("tbody", {}, pillarRows),
-    ]),
-    el("p", {}, ["전체 오행 분포: ", ...Object.entries(result.group_oheng).map(([o, c]) => el("span", { className: "badge" }, `${o} ${c}`))]),
-    el("p", {}, ["우세 오행: ", el("strong", {}, result.dominant_oheng),
-      ...(result.missing_oheng.length ? [" / 부족한 오행: ", el("strong", {}, result.missing_oheng.join(", "))] : [])]),
-    el("p", {}, ["그룹 평균 궁합도: ", el("strong", { className: harmonyClass(result.average_harmony) }, `${result.average_harmony} / 100`)]),
-    el("h3", {}, "1:1 궁합"),
-    el("table", {}, [
-      el("thead", {}, el("tr", {}, ["쌍", "상생 점수", "상극 점수", "궁합도"].map((h) => el("th", {}, h)))),
-      el("tbody", {}, pairRows),
-    ]),
-    el("p", { className: "note" }, "궁합도는 오행 상생(相生) 관계 비중이 높을수록 100에, 상극(相剋) 비중이 높을수록 0에 가깝습니다. 절기 기준 월주 계산 등을 생략한 간이 계산이므로 참고용입니다."),
-  );
-  box.hidden = false;
+// ---------- 분석 결과 → 화면용 모델 ----------
+function buildModel(result) {
+  const people = result.members.map((name) => {
+    const pillars = result.pillars[name];
+    const counts = Saju.ohengCounts(pillars);
+    return { name, pillars, counts, dom: dominantOf(counts), dayGan: pillars[2][0] };
+  });
+  const byName = Object.fromEntries(people.map((p) => [p.name, p]));
+  const pairs = result.pair_results.map((r) => ({ a: byName[r.pair[0]], b: byName[r.pair[1]], s: r.saeng_score, g: r.geuk_score, h: r.harmony }));
+  const total = EL.reduce((a, o) => a + result.group_oheng[o], 0);
+  // 각자 다른 사람들과의 평균 궁합도 → '연결 고리' 역할
+  const meanWith = Object.fromEntries(people.map((p) => {
+    const hs = pairs.filter((x) => x.a === p || x.b === p).map((x) => x.h);
+    return [p.name, hs.reduce((a, v) => a + v, 0) / hs.length];
+  }));
+  const sorted = [...pairs].sort((x, y) => y.h - x.h);
+  return { result, people, pairs, sorted, total, meanWith };
 }
 
-// ---- 분석 + 저장 ----
+// 두 사람의 중심 오행 관계를 문장으로
+function relationText(a, b) {
+  const ea = a.dom, eb = b.dom, S = Saju.SANGSAENG, G = Saju.SANGGEUK;
+  const A = `${a.name}(${ea})`, B = `${b.name}(${eb})`;
+  if (ea === eb) return `둘 다 ${ea}(${INFO[ea].hanja}) 기운이 중심인 비화(比和) 관계입니다. 성향이 비슷해 공감이 빠르지만, 같은 방향으로만 쏠리기 쉽습니다.`;
+  if (S[ea] === eb) return `${A}가 ${B}를 생(生)하는 ${ea}생${eb} 흐름입니다. ${a.name}이(가) ${b.name}에게 힘을 실어 주는 관계입니다.`;
+  if (S[eb] === ea) return `${B}가 ${A}를 생(生)하는 ${eb}생${ea} 흐름입니다. ${b.name}이(가) ${a.name}에게 힘을 실어 주는 관계입니다.`;
+  if (G[ea] === eb) return `${A}가 ${B}를 극(剋)하는 ${ea}극${eb} 관계입니다. ${a.name}이(가) ${b.name}을(를) 다잡거나 자극하는 긴장이 있지만, 서로를 다듬어 주는 관계가 될 수도 있습니다.`;
+  return `${B}가 ${A}를 극(剋)하는 ${eb}극${ea} 관계입니다. ${b.name}이(가) ${a.name}을(를) 다잡거나 자극하는 긴장이 있지만, 서로를 다듬어 주는 관계가 될 수도 있습니다.`;
+}
+
+// ---------- 1. 요약 ----------
+function renderSummary(m) {
+  const avg = m.result.average_harmony, b = band(avg);
+  const best = m.sorted[0], worst = m.sorted[m.sorted.length - 1];
+  const hub = m.people.reduce((x, p) => (m.meanWith[p.name] > m.meanWith[x.name] ? p : x), m.people[0]);
+  const dom = m.result.dominant_oheng, missing = m.result.missing_oheng;
+  const gauge = el("div", { className: "gauge", role: "img", "aria-label": `그룹 평균 궁합도 ${avg} / 100` }, el("i", { style: `left:${avg}%` }));
+  const verdict = [
+    `이 그룹의 평균 궁합도는 ${avg}점으로 '${b.label}' — ${b.text}입니다.`,
+    `가장 잘 맞는 쌍은 ${best.a.name}·${best.b.name}(${best.h}점), 가장 긴장되는 쌍은 ${worst.a.name}·${worst.b.name}(${worst.h}점)입니다.`,
+    `다른 사람들과의 평균 궁합이 가장 높은 ${hub.name}(${m.meanWith[hub.name].toFixed(1)}점)이 그룹의 연결 고리 역할을 하기 좋습니다.`,
+    `그룹 전체로는 ${dom}(${INFO[dom].hanja}, ${INFO[dom].kw}) 기운이 가장 강하고` + (missing.length ? `, ${missing.join("·")} 기운은 아무에게도 없습니다.` : ", 다섯 오행이 모두 한 번 이상 나타납니다."),
+  ];
+  return el("section", { className: "card" }, [
+    el("h2", {}, "한눈에 보기"),
+    el("div", { className: "tiles" }, [
+      el("div", { className: "tile" }, [
+        el("div", { className: "k" }, "그룹 평균 궁합도"),
+        el("div", { className: "v" }, [String(avg), el("small", {}, " / 100")]),
+        gauge,
+        el("div", { className: "gauge-scale" }, [el("span", {}, "0 상극 우세"), el("span", {}, "50"), el("span", {}, "상생 우세 100")]),
+        el("div", { className: "s" }, b.label),
+      ]),
+      el("div", { className: "tile" }, [
+        el("div", { className: "k" }, "가장 잘 맞는 쌍"),
+        el("div", { className: "v" }, [String(best.h), el("small", {}, " 점")]),
+        el("div", { className: "s" }, `${best.a.name} · ${best.b.name}`),
+      ]),
+      el("div", { className: "tile" }, [
+        el("div", { className: "k" }, "가장 긴장되는 쌍"),
+        el("div", { className: "v" }, [String(worst.h), el("small", {}, " 점")]),
+        el("div", { className: "s" }, `${worst.a.name} · ${worst.b.name}`),
+      ]),
+    ]),
+    ...verdict.map((t) => el("p", {}, t)),
+  ]);
+}
+
+// ---------- 2. 관계도 (네트워크) ----------
+function renderNetwork(m) {
+  const W = 560, H = 400, cx = W / 2, cy = H / 2, R = Math.min(150, 70 + m.people.length * 12);
+  const pos = {};
+  m.people.forEach((p, i) => {
+    const ang = -Math.PI / 2 + (2 * Math.PI * i) / m.people.length;
+    pos[p.name] = [cx + R * Math.cos(ang), cy + R * Math.sin(ang), ang];
+  });
+  const root = svg("svg", { viewBox: `0 0 ${W} ${H}`, class: "viz", role: "img", "aria-label": "사람 사이의 궁합 관계도. 선이 굵고 청록색일수록 상생, 굵고 주황색일수록 상극이 강합니다." });
+  const best = m.sorted[0], worst = m.sorted[m.sorted.length - 1];
+  for (const pr of m.pairs) {
+    const [x1, y1] = pos[pr.a.name], [x2, y2] = pos[pr.b.name];
+    const w = 1.5 + 6 * Math.abs(pr.h - 50) / 50;
+    const t = `${pr.a.name} · ${pr.b.name}\n궁합도 ${pr.h} (${band(pr.h).label})\n상생 연결 ${pr.s} · 상극 연결 ${pr.g}`;
+    root.append(svg("line", { x1, y1, x2, y2, stroke: harmonyColor(pr.h), "stroke-width": w, "stroke-linecap": "round" }));
+    root.append(svg("line", { x1, y1, x2, y2, stroke: "transparent", "stroke-width": 16, "data-tip": t, tabindex: 0, style: "cursor:pointer" }));
+  }
+  for (const pr of [best, worst]) {   // 선택적 직접 라벨: 최고·최저 쌍만
+    if (pr === worst && worst === best) continue;
+    const [x1, y1] = pos[pr.a.name], [x2, y2] = pos[pr.b.name];
+    const mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+    root.append(svg("rect", { x: mx - 20, y: my - 11, width: 40, height: 22, rx: 6, fill: "var(--bg)", stroke: harmonyColor(pr.h), "stroke-width": 1.5 }));
+    root.append(svg("text", { x: mx, y: my + 5, "text-anchor": "middle", "font-size": 13, "font-weight": 700, fill: "currentColor" }, String(pr.h)));
+  }
+  for (const p of m.people) {
+    const [x, y, ang] = pos[p.name], c = elColor(p.dom);
+    const g = svg("g", { "data-tip": `${p.name}\n중심 오행: ${p.dom}(${INFO[p.dom].hanja}) — ${INFO[p.dom].kw}\n다른 사람들과 평균 ${m.meanWith[p.name].toFixed(1)}점`, tabindex: 0 });
+    g.append(svg("circle", { cx: x, cy: y, r: 24, fill: c, stroke: "var(--bg)", "stroke-width": 3 }));
+    g.append(svg("text", { x, y: y + 6, "text-anchor": "middle", "font-size": 17, "font-weight": 700, fill: inkOn(c) }, INFO[p.dom].hanja));
+    const lx = x + 40 * Math.cos(ang), ly = y + 40 * Math.sin(ang) + 5;
+    const anchor = Math.abs(Math.cos(ang)) < 0.3 ? "middle" : Math.cos(ang) > 0 ? "start" : "end";
+    g.append(svg("text", { x: lx, y: ly, "text-anchor": anchor, "font-size": 14, "font-weight": 600, fill: "currentColor" }, short(p.name, 7)));
+    root.append(g);
+  }
+  const legend = el("div", { className: "legend" }, [
+    el("span", {}, [el("i", { className: "hbar" }), "선 색: 상극(주황) ↔ 상생(청록)"]),
+    el("span", {}, "선 굵기: 관계의 세기"),
+    el("span", {}, "원 안의 글자: 그 사람의 중심 오행"),
+  ]);
+  return el("section", { className: "card" }, [
+    el("h2", {}, "관계도"),
+    el("p", { className: "lede" }, "사람 사이의 선이 궁합을 나타냅니다. 선에 마우스를 올리거나 탭하면 점수가 보입니다. 숫자는 가장 잘 맞는 쌍과 가장 긴장되는 쌍입니다."),
+    legend, root,
+  ]);
+}
+
+// ---------- 3. 오행 순환도 ----------
+function renderCycle(m) {
+  const W = 360, H = 360, cx = 180, cy = 186, R = 128;
+  const P = Object.fromEntries(EL.map((e, i) => { const a = -Math.PI / 2 + (2 * Math.PI * i) / 5; return [e, [cx + R * Math.cos(a), cy + R * Math.sin(a)]]; }));
+  const maxC = Math.max(1, ...EL.map((e) => m.result.group_oheng[e]));
+  const rad = (e) => 16 + 18 * Math.sqrt(m.result.group_oheng[e] / maxC);
+  const root = svg("svg", { viewBox: `0 0 ${W} ${H}`, class: "viz", role: "img", "aria-label": "오행 순환도. 바깥 실선 화살표는 상생(목→화→토→금→수→목), 안쪽 점선 화살표는 상극(목→토→수→화→금→목). 원 크기는 그룹 안에서 각 오행이 나타난 횟수." });
+  const defs = svg("defs");
+  for (const [id, col] of [["arS", "currentColor"], ["arG", "currentColor"]]) {
+    const mk = svg("marker", { id, viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: "auto" });
+    mk.append(svg("path", { d: "M0 0L10 5L0 10z", fill: col, "fill-opacity": id === "arG" ? 0.55 : 0.85 }));
+    defs.append(mk);
+  }
+  root.append(defs);
+  const edge = (from, to, kind) => {
+    const [x1, y1] = P[from], [x2, y2] = P[to];
+    const dx = x2 - x1, dy = y2 - y1, d = Math.hypot(dx, dy), ux = dx / d, uy = dy / d;
+    const sx = x1 + ux * (rad(from) + 4), sy = y1 + uy * (rad(from) + 4), ex = x2 - ux * (rad(to) + 6), ey = y2 - uy * (rad(to) + 6);
+    if (kind === "s") {   // 상생: 바깥으로 살짝 휜 실선
+      const mx = (sx + ex) / 2, my = (sy + ey) / 2, ox = mx - cx, oy = my - cy, ol = Math.hypot(ox, oy);
+      const qx = mx + (ox / ol) * 22, qy = my + (oy / ol) * 22;
+      root.append(svg("path", { d: `M${sx},${sy} Q${qx},${qy} ${ex},${ey}`, fill: "none", stroke: "currentColor", "stroke-opacity": 0.7, "stroke-width": 2, "marker-end": "url(#arS)", "data-tip": `상생: ${from}생${to} — ${from}(${INFO[from].hanja})이 ${to}(${INFO[to].hanja})를 낳고 북돋움`, tabindex: 0 }));
+    } else {
+      root.append(svg("line", { x1: sx, y1: sy, x2: ex, y2: ey, stroke: "currentColor", "stroke-opacity": 0.4, "stroke-width": 1.5, "stroke-dasharray": "5 4", "marker-end": "url(#arG)", "data-tip": `상극: ${from}극${to} — ${from}(${INFO[from].hanja})이 ${to}(${INFO[to].hanja})를 누르고 다잡음`, tabindex: 0 }));
+    }
+  };
+  EL.forEach((e) => { edge(e, Saju.SANGSAENG[e], "s"); edge(e, Saju.SANGGEUK[e], "g"); });
+  for (const e of EL) {
+    const [x, y] = P[e], c = elColor(e), n = m.result.group_oheng[e];
+    const g = svg("g", { "data-tip": `${e}(${INFO[e].hanja}) ${n}개 — ${INFO[e].kw}\n${INFO[e].desc}`, tabindex: 0 });
+    g.append(svg("circle", { cx: x, cy: y, r: rad(e), fill: n ? c : "var(--bg)", stroke: n ? "var(--bg)" : c, "stroke-width": n ? 3 : 2, "stroke-dasharray": n ? "" : "4 3" }));
+    g.append(svg("text", { x, y: y + 6, "text-anchor": "middle", "font-size": 16, "font-weight": 700, fill: n ? inkOn(c) : "currentColor" }, `${INFO[e].hanja}${n}`));
+    root.append(g);
+  }
+  const counts = EL.map((e) => `${e} ${m.result.group_oheng[e]}`).join(" · ");
+  return el("section", { className: "card" }, [
+    el("h2", {}, "오행 순환도"),
+    el("div", { className: "two" }, [
+      root,
+      el("div", {}, [
+        el("p", {}, "사주를 이루는 여덟 글자는 각각 목(木)·화(火)·토(土)·금(金)·수(水) 다섯 기운 중 하나에 속합니다. 다섯 기운은 두 가지 방식으로 이어집니다."),
+        el("p", {}, [el("b", {}, "상생(相生) — 바깥 실선. "), "나무가 불을 키우고(목생화), 불이 재를 남겨 흙이 되고(화생토), 흙에서 쇠가 나고(토생금), 쇠에 물이 맺히고(금생수), 물이 나무를 기릅니다(수생목)."]),
+        el("p", {}, [el("b", {}, "상극(相剋) — 안쪽 점선. "), "나무는 흙을 뚫고(목극토), 흙은 물을 막고(토극수), 물은 불을 끄고(수극화), 불은 쇠를 녹이고(화극금), 쇠는 나무를 벱니다(금극목)."]),
+        el("p", { className: "lede" }, `원 크기는 이 그룹 ${m.people.length}명의 글자 ${m.total}개 가운데 각 기운이 나온 횟수입니다 (${counts}). 점선 테두리의 빈 원은 아무에게도 없는 기운입니다.`),
+      ]),
+    ]),
+  ]);
+}
+
+// ---------- 4. 그룹 오행 분포 ----------
+function renderDistribution(m) {
+  const g = m.result.group_oheng, maxC = Math.max(1, ...EL.map((e) => g[e])), even = m.total / 5;
+  const rows = EL.map((e) => el("div", { className: "bar-row" }, [
+    el("span", {}, `${e} ${INFO[e].hanja}`),
+    el("div", { className: "bar-track", "data-tip": `${e}(${INFO[e].hanja}) ${g[e]}개 · ${Math.round((100 * g[e]) / m.total)}%\n${INFO[e].desc}`, tabindex: 0 }, [
+      el("div", { className: "bar-fill", style: `width:${(100 * g[e]) / maxC}%;background:${elColor(e)}` }),
+      el("div", { className: "bar-ref", style: `left:${(100 * even) / maxC}%` }),
+    ]),
+    el("span", { className: "bar-num" }, `${g[e]}개 · ${Math.round((100 * g[e]) / m.total)}%`),
+  ]));
+  const dom = m.result.dominant_oheng, missing = m.result.missing_oheng;
+  const low = EL.filter((e) => g[e] > 0 && g[e] < even * 0.5);
+  const text = [
+    `가장 강한 기운은 ${dom}(${INFO[dom].hanja})입니다. ${INFO[dom].desc}이 그룹 전체의 분위기를 이끌기 쉽습니다.`,
+    ...missing.map((e) => `${e}(${INFO[e].hanja}, ${INFO[e].kw}) 기운은 아무에게도 없습니다. ${INFO[e].desc.split(" — ")[1]}을 의식적으로 챙겨 줄 사람이 있으면 균형이 맞춰집니다.`),
+    ...low.map((e) => `${e}(${INFO[e].hanja}) 기운은 고르게 나뉠 때보다 적습니다.`),
+  ];
+  return el("section", { className: "card" }, [
+    el("h2", {}, "그룹 오행 분포"),
+    el("p", { className: "lede" }, `모든 사람의 여덟 글자를 합친 ${m.total}개 글자의 오행 분포입니다. 세로선은 다섯 기운이 똑같이 나뉠 때의 값(${even.toFixed(1)}개)입니다.`),
+    el("div", { className: "bars" }, rows),
+    el("div", { style: "margin-top:14px" }, text.map((t) => el("p", {}, t))),
+  ]);
+}
+
+// ---------- 5. 개인별 사주 ----------
+function renderPeople(m) {
+  const legend = el("div", { className: "legend" }, STACK_ORDER.map((e) => el("span", {}, [el("i", { className: "sw", style: `background:${elColor(e)}` }), `${e} ${INFO[e].hanja}`])));
+  const cards = m.people.map((p) => {
+    const chips = p.pillars.map((pl, i) => {
+      const ge = Saju.CHEONGAN_OHENG[pl[0]], je = Saju.JIJI_OHENG[pl[1]];
+      const chip = (ch, e, role) => { const c = elColor(e); return el("div", { className: "chip", style: `background:${c};color:${inkOn(c)}`, "data-tip": `${PILLAR_LABELS[i][0]} ${role} '${ch}' → ${e}(${INFO[e].hanja})`, tabindex: 0 }, [ch, el("small", {}, e)]); };
+      return el("div", {}, [
+        el("div", { className: "lbl" }, PILLAR_LABELS[i][0]),
+        el("div", { style: "display:grid;gap:4px;margin:4px 0" }, [chip(pl[0], ge, "천간"), chip(pl[1], je, "지지")]),
+        el("div", { className: "lbl" }, PILLAR_LABELS[i][1]),
+      ]);
+    });
+    const stack = el("div", { className: "stack", role: "img", "aria-label": EL.map((e) => `${e} ${p.counts[e]}`).join(", ") },
+      STACK_ORDER.filter((e) => p.counts[e] > 0).map((e) => el("div", { style: `flex:${p.counts[e]};background:${elColor(e)}`, "data-tip": `${e}(${INFO[e].hanja}) ${p.counts[e]}개 / 8`, tabindex: 0 })));
+    const counts = EL.map((e) => `${e}${p.counts[e]}`).join(" ");
+    const dayEl = Saju.CHEONGAN_OHENG[p.dayGan];
+    return el("div", { className: "person" }, [
+      el("h4", {}, [el("span", {}, p.name), el("span", { className: "lbl", style: "font-weight:400;color:var(--muted)" }, counts)]),
+      el("div", { className: "pillars" }, chips),
+      stack,
+      el("p", { className: "desc" }, `중심 오행은 ${p.dom}(${INFO[p.dom].hanja}): ${INFO[p.dom].desc}. 일간(日干, '나'를 뜻하는 일주의 윗글자)은 ${p.dayGan}(${dayEl})입니다.`),
+    ]);
+  });
+  return el("section", { className: "card" }, [
+    el("h2", {}, "개인별 사주"),
+    el("p", { className: "lede" }, "각 기둥(柱)은 위 글자인 천간(天干)과 아래 글자인 지지(地支)로 이루어지고, 네 기둥의 여덟 글자가 그 사람의 오행 구성입니다. 아래 막대는 여덟 글자의 오행 비율입니다."),
+    legend,
+    el("div", { className: "people" }, cards),
+  ]);
+}
+
+// ---------- 6. 1:1 궁합 ----------
+function renderPairs(m) {
+  const names = m.people.map((p) => p.name);
+  const H = {};
+  for (const pr of m.pairs) { H[pr.a.name + "\u0000" + pr.b.name] = pr; H[pr.b.name + "\u0000" + pr.a.name] = pr; }
+  const head = el("tr", {}, [el("th", {}), ...names.map((n) => el("th", { title: n }, short(n, 4)))]);
+  const body = names.map((r) => el("tr", {}, [
+    el("th", { className: "rowh", title: r }, short(r, 5)),
+    ...names.map((c) => {
+      if (r === c) return el("td", { style: "color:var(--muted)" }, "—");
+      const pr = H[r + "\u0000" + c], bg = harmonyColor(pr.h);
+      return el("td", { className: "cell", style: `background:${bg};color:${inkOn(bg)}`, "data-tip": `${r} · ${c}\n궁합도 ${pr.h} (${band(pr.h).label})\n상생 ${pr.s} · 상극 ${pr.g}`, tabindex: 0 }, String(Math.round(pr.h)));
+    }),
+  ]));
+  const list = m.sorted.map((pr) => {
+    const tot = pr.s + pr.g || 1;
+    return el("li", {}, [
+      el("div", { className: "head" }, [el("span", {}, `${pr.a.name} · ${pr.b.name}`), el("span", {}, `${pr.h}점 · ${band(pr.h).label}`)]),
+      el("div", { className: "meter", role: "img", "aria-label": `상생 ${pr.s}, 상극 ${pr.g}` }, [
+        el("div", { style: `flex:${pr.s / tot};background:var(--h-pos)`, "data-tip": `상생 연결 ${pr.s}`, tabindex: 0 }),
+        el("div", { style: `flex:${pr.g / tot};background:var(--h-neg)`, "data-tip": `상극 연결 ${pr.g}`, tabindex: 0 }),
+      ]),
+      el("p", {}, `상생 ${pr.s} · 상극 ${pr.g}. ` + relationText(pr.a, pr.b)),
+    ]);
+  });
+  return el("section", { className: "card" }, [
+    el("h2", {}, "1:1 궁합"),
+    el("p", { className: "lede" }, "칸의 색이 청록에 가까울수록 상생, 주황에 가까울수록 상극이 강합니다. 아래 목록은 궁합도가 높은 순서이고, 막대는 상생(청록)과 상극(주황) 연결의 비율입니다."),
+    el("div", { className: "scroll" }, el("table", { className: "matrix" }, [el("thead", {}, head), el("tbody", {}, body)])),
+    el("h3", {}, "쌍별 해설"),
+    el("ul", { className: "pairs" }, list),
+  ]);
+}
+
+// ---------- 7. 계산 방법 ----------
+function renderMethod() {
+  return el("section", { className: "card" }, [
+    el("details", {}, [
+      el("summary", {}, "점수는 어떻게 계산되나요?"),
+      el("ol", {}, [
+        el("li", {}, "생년월일시로 연주·월주·일주·시주 네 기둥을 구합니다. 연주와 일주는 60갑자 순환, 시주는 2시간 단위 12지시와 오자둔법으로 정합니다."),
+        el("li", {}, "여덟 글자를 각각 오행으로 바꿔 사람마다 목·화·토·금·수 개수를 셉니다."),
+        el("li", {}, "두 사람의 글자를 하나씩 짝지은 64가지 조합마다, 두 오행이 상생 관계면 상생 +1, 상극 관계면 상극 +1로 셉니다 (같은 오행끼리는 세지 않음)."),
+        el("li", {}, "궁합도 = 50 + 50 × (상생 − 상극) ÷ (상생 + 상극). 100에 가까울수록 상생, 0에 가까울수록 상극이 강합니다."),
+        el("li", {}, "그룹 평균 궁합도는 모든 쌍의 궁합도 평균입니다."),
+      ]),
+      el("p", {}, "한계: 월주를 절기(節氣)가 아닌 양력 월로 근사하고 진태양시 보정을 하지 않는 간이 계산입니다. 오행의 성향 설명은 전통적인 상징 해석이며, 재미로 보는 참고용입니다."),
+    ]),
+  ]);
+}
+
+function renderResult(result) {
+  lastResult = result;
+  const m = buildModel(result);
+  const box = $("result");
+  box.replaceChildren(renderSummary(m), renderNetwork(m), renderCycle(m), renderDistribution(m), renderPeople(m), renderPairs(m), renderMethod());
+  box.hidden = false;
+}
+// 라이트/다크 전환 시 색을 다시 읽어 다시 그림
+matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", () => { if (lastResult) renderResult(lastResult); });
+
+// ---------- 분석 + 저장 ----------
 $("analyze").onsubmit = async (ev) => {
   ev.preventDefault();
   showError("error", "");
   const people = readRows();
   const valid = people.filter((p) => p.name && p.birth_date && p.birth_time);
-  if (valid.length < MIN_ROWS) {
-    showError("error", "이름, 생년월일, 태어난 시각을 모두 입력한 사람이 최소 3명 이상이어야 합니다.");
-    return;
-  }
-  if (new Set(valid.map((p) => p.name)).size !== valid.length) {
-    showError("error", "이름이 겹치면 결과를 구분할 수 없습니다. 서로 다른 이름을 입력하세요.");
-    return;
-  }
+  if (valid.length < MIN_ROWS) { showError("error", "이름, 생년월일, 태어난 시각을 모두 입력한 사람이 최소 3명 이상이어야 합니다."); return; }
+  if (new Set(valid.map((p) => p.name)).size !== valid.length) { showError("error", "이름이 겹치면 결과를 구분할 수 없습니다. 서로 다른 이름을 입력하세요."); return; }
   let result;
-  try {
-    result = Saju.analyzeGroup(valid.map((p) => Saju.computeSaju(p.name, p.birth_date, p.birth_time)));
-  } catch (e) {
-    showError("error", e.message);
-    return;
-  }
+  try { result = Saju.analyzeGroup(valid.map((p) => Saju.computeSaju(p.name, p.birth_date, p.birth_time))); }
+  catch (e) { showError("error", e.message); return; }
   renderResult(result);
-
+  $("result").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  if (demoMode) return;
   const btn = $("analyze-btn");
   btn.disabled = true;
   const { error } = await supabase.from("analyses").insert({ people: valid, result });
@@ -187,11 +565,9 @@ $("analyze").onsubmit = async (ev) => {
   else loadHistory();
 };
 
-// ---- 기록 ----
+// ---------- 기록 ----------
 async function loadHistory() {
-  const { data, error } = await supabase
-    .from("analyses").select("id, created_at, people, result")
-    .order("created_at", { ascending: false }).limit(20);
+  const { data, error } = await supabase.from("analyses").select("id, created_at, people, result").order("created_at", { ascending: false }).limit(20);
   const list = $("history");
   list.replaceChildren();
   if (error) { showError("error", "기록을 불러오지 못했습니다: " + error.message); return; }
@@ -199,9 +575,9 @@ async function loadHistory() {
   for (const row of data) {
     const when = new Date(row.created_at).toLocaleString("ko-KR");
     const names = row.people.map((p) => p.name).join(", ");
-    const open = el("a", {}, `${when} — ${names} (평균 ${row.result.average_harmony})`);
-    open.onclick = () => { setRows(row.people); renderResult(row.result); window.scrollTo(0, 0); };
-    const del = el("button", { type: "button", style: "margin-left:8px;padding:2px 8px" }, "삭제");
+    const open = el("a", { tabIndex: 0 }, `${when} — ${names} (평균 ${row.result.average_harmony})`);
+    open.onclick = () => { setRows(row.people); renderResult(row.result); $("result").scrollIntoView(); };
+    const del = el("button", { type: "button", style: "margin-left:8px;padding:2px 8px;min-height:0" }, "삭제");
     del.onclick = async () => {
       if (!confirm("이 기록을 삭제할까요?")) return;
       const { error } = await supabase.from("analyses").delete().eq("id", row.id);
@@ -211,7 +587,13 @@ async function loadHistory() {
   }
 }
 
-// ---- 로그인 / 로그아웃 ----
+// ---------- 로그인 / 예시 / 로그아웃 ----------
+const DEMO_PEOPLE = [
+  { name: "가람", birth_date: "1995-03-14", birth_time: "08:30" },
+  { name: "나래", birth_date: "1997-07-02", birth_time: "13:10" },
+  { name: "다솜", birth_date: "1994-11-23", birth_time: "22:45" },
+  { name: "라온", birth_date: "1999-01-30", birth_time: "05:20" },
+];
 $("login").onsubmit = async (ev) => {
   ev.preventDefault();
   showError("login-error", "");
@@ -220,9 +602,21 @@ $("login").onsubmit = async (ev) => {
   $("login-btn").disabled = false;
   if (error) showError("login-error", "이메일 또는 비밀번호가 올바르지 않습니다.");
 };
-$("logout").onclick = () => supabase.auth.signOut();
+$("demo-btn").onclick = () => {
+  demoMode = true;
+  $("login").hidden = true; $("app").hidden = false;
+  $("demo-badge").hidden = false; $("history-card").hidden = true;
+  $("who").textContent = "예시";
+  setRows(DEMO_PEOPLE);
+  $("analyze").requestSubmit();
+};
+$("logout").onclick = () => {
+  if (demoMode) { demoMode = false; $("demo-badge").hidden = true; $("history-card").hidden = false; render(null); return; }
+  supabase.auth.signOut();
+};
 
 function render(session) {
+  if (demoMode) return;
   const loggedIn = !!session;
   $("login").hidden = loggedIn;
   $("app").hidden = !loggedIn;
@@ -234,9 +628,11 @@ function render(session) {
   } else {
     $("result").hidden = true;
     $("rows").replaceChildren();
+    lastResult = null;
   }
 }
 supabase.auth.onAuthStateChange((_event, session) => render(session));
+if (location.hash === "#demo") $("demo-btn").click();   // 예시 바로 보기 링크: .../saju/#demo
 </script>
 </body>
 </html>

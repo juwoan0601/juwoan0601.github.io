@@ -116,7 +116,12 @@
     };
   }
 
-  var api = { computeSaju: computeSaju, analyzeGroup: analyzeGroup, OHENG_LIST: OHENG_LIST };
+  var api = {
+    computeSaju: computeSaju, analyzeGroup: analyzeGroup, OHENG_LIST: OHENG_LIST,
+    // 화면의 그래프/설명용 (계산 결과에는 영향 없음)
+    CHEONGAN_OHENG: CHEONGAN_OHENG, JIJI_OHENG: JIJI_OHENG, SANGSAENG: SANGSAENG, SANGGEUK: SANGGEUK,
+    ohengCounts: ohengCounts,
+  };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.Saju = api;
 })(typeof self !== "undefined" ? self : this);
