@@ -1,691 +1,215 @@
 <!DOCTYPE html>
-<html lang="en-us" dir="ltr">
-    <head>
-	<meta name="generator" content="Hugo 0.109.0"><meta charset='utf-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content='Welcome, I&#39;m Juwan Han.'>
-<title>Juwan Han</title>
-
-<link rel='canonical' href='https://juwanhan.com/'>
-
-<link rel="stylesheet" href="/scss/style.min.5be32ca3f6e1a997c75795c4359147cc6d4fbd34948c0acd51e31d237033978a.css"><meta property='og:title' content='Juwan Han'>
-<meta property='og:description' content='Welcome, I&#39;m Juwan Han.'>
-<meta property='og:url' content='https://juwanhan.com/'>
-<meta property='og:site_name' content='Juwan Han'>
-<meta property='og:type' content='website'><meta property='og:updated_time' content=' 2022-01-14T00:00:00&#43;00:00 '/>
-<meta name="twitter:title" content="Juwan Han">
-<meta name="twitter:description" content="Welcome, I&#39;m Juwan Han."><link rel="alternate" type="application/rss&#43;xml" href="https://juwanhan.com/index.xml">
-    <link rel="shortcut icon" href="images/favicon.ico" />
-
-    </head>
-    <body class="">
-    <script>
-        (function() {
-            const colorSchemeKey = 'StackColorScheme';
-            if(!localStorage.getItem(colorSchemeKey)){
-                localStorage.setItem(colorSchemeKey, "auto");
-            }
-        })();
-    </script><script>
-    (function() {
-        const colorSchemeKey = 'StackColorScheme';
-        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
-        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
-
-        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
-            
-
-            document.documentElement.dataset.scheme = 'dark';
-        } else {
-            document.documentElement.dataset.scheme = 'light';
-        }
-    })();
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juwan Han (한주완) — Robotics Lab, POSTECH</title>
+<meta name="description" content="Juwan Han (한주완), Ph.D. student at the Robotics Lab, Department of Mechanical Engineering, POSTECH. Biopotential (ENG, sEMG) processing, high-speed DAQ, neuro-prosthesis and neuro-exoskeleton.">
+<link rel="canonical" href="https://www.juwanhan.com/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Juwan Han (한주완)">
+<meta property="og:description" content="Ph.D. student, Robotics Lab, Mechanical Engineering, POSTECH. Biopotential processing, neuro-prosthesis and neuro-exoskeleton.">
+<meta property="og:url" content="https://www.juwanhan.com/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Juwan Han",
+  "alternateName": "한주완",
+  "jobTitle": "Ph.D. Student",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Pohang University of Science and Technology (POSTECH)",
+    "department": { "@type": "Organization", "name": "Robotics Lab., Department of Mechanical Engineering" }
+  },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Pohang University of Science and Technology (POSTECH)" },
+    { "@type": "CollegeOrUniversity", "name": "Technische Universität Berlin" }
+  ],
+  "knowsAbout": ["Electroneurogram (ENG) processing", "Surface electromyography (sEMG)", "High-speed DAQ systems", "Neuro-prosthesis", "Neuro-exoskeleton"],
+  "url": "https://www.juwanhan.com/",
+  "email": "mailto:han0601@postech.ac.kr",
+  "sameAs": [
+    "https://github.com/juwoan0601",
+    "https://www.linkedin.com/in/juwan-han-99b972184/",
+    "https://www.juwanhan.com/blog"
+  ]
+}
 </script>
-<div class="container main-container flex on-phone--column extended"><aside class="sidebar left-sidebar sticky ">
-    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="Toggle Menu">
-        <span class="hamburger-box">
-            <span class="hamburger-inner"></span>
-        </span>
-    </button>
-
-    <header>
-        
-            
-            <figure class="site-avatar">
-                <a href="/">
-                
-                    
-                    
-                    
-                        
-                        <img src="/images/profile_square_hu703fb9dff318081c89de1de4167dd036_31477_300x0_resize_q75_box.jpg" width="300"
-                            height="297" class="site-logo" loading="lazy" alt="Avatar">
-                    
-                
-                </a>
-                
-                    <span class="emoji">🍭</span>
-                
-            </figure>
-            
-        
-        
-        <div class="site-meta">
-            <h1 class="site-name"><a href="/">Juwan Han</a></h1>
-            <h2 class="site-description">Welcome, I&#39;m Juwan Han.</h2>
-        </div>
-    </header><ol class="menu" id="main-menu">
-        
-        
-        
-        <li >
-            <a href='/' >
-                
-                
-                    
-                
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <polyline points="5 12 3 12 12 3 21 12 19 12" />
-  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
-  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
-</svg>
-
-
-
-                
-                <span>Home</span>
-            </a>
-        </li>
-        
-        
-        <li >
-            <a href='/about/' >
-                
-                
-                    
-                
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="12" cy="7" r="4" />
-  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
-</svg>
-
-
-
-                
-                <span>About</span>
-            </a>
-        </li>
-        
-        
-        <li >
-            <a href='/archives/' >
-                
-                
-                    
-                
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <rect x="3" y="4" width="18" height="4" rx="2" />
-  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
-  <line x1="10" y1="12" x2="14" y2="12" />
-</svg>
-
-
-
-                
-                <span>Archives</span>
-            </a>
-        </li>
-        
-        
-        <li >
-            <a href='/search/' >
-                
-                
-                    
-                
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="10" cy="10" r="7" />
-  <line x1="21" y1="21" x2="15" y2="15" />
-</svg>
-
-
-
-                
-                <span>Search</span>
-            </a>
-        </li>
-        
-
-        <div class="menu-bottom-section">
-            
-            
-                <li id="dark-mode-toggle">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="8" cy="12" r="2" />
-  <rect x="2" y="6" width="20" height="12" rx="6" />
-</svg>
-
-
-
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="16" cy="12" r="2" />
-  <rect x="2" y="6" width="20" height="12" rx="6" />
-</svg>
-
-
-
-                    <span>Dark Mode</span>
-                </li>
-            
-        </div>
-    </ol>
-</aside>
-
-    
-
-            <main class="main full-width">
-    
-    
-    
-    
-
-    <section class="article-list">
-        
-            
-<article class="has-image">
-    <header class="article-header">
-        <div class="article-image">
-            <a href="/p/coc-campus-metaverse-campus-contest/">
-                <img src="/p/coc-campus-metaverse-campus-contest/coccampus_hu703fb9dff318081c89de1de4167dd036_118058_800x0_resize_q75_box.JPG"
-                        srcset="/p/coc-campus-metaverse-campus-contest/coccampus_hu703fb9dff318081c89de1de4167dd036_118058_800x0_resize_q75_box.JPG 800w, /p/coc-campus-metaverse-campus-contest/coccampus_hu703fb9dff318081c89de1de4167dd036_118058_1600x0_resize_q75_box.JPG 1600w"
-                        width="800" 
-                        height="450" 
-                        loading="lazy"
-                        alt="Featured image of post COC CAMPUS - Metaverse Campus Contest" />
-                
-            </a>
-        </div>
-    
-
-    <div class="article-details">
-    
-    <header class="article-category">
-        
-            <a href="/categories/achievement/" style="background-color: #2a9d8f; color: #fff;">
-                Achievement
-            </a>
-        
-            <a href="/categories/award/" style="background-color: #e8e069; color: #fff;">
-                Award
-            </a>
-        
-    </header>
-    
-
-    <div class="article-title-wrapper">
-        <h2 class="article-title">
-            <a href="/p/coc-campus-metaverse-campus-contest/">COC CAMPUS - Metaverse Campus Contest</a>
-        </h2>
-    
-        
-        <h3 class="article-subtitle">
-            Metaverse campus for Next Generation with ZEPETO
-        </h3>
-        
-    </div>
-
-    
-    
-    
-    
-    <footer class="article-time">
-        
-            <div>
-                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
-  <circle cx="18" cy="18" r="4" />
-  <path d="M15 3v4" />
-  <path d="M7 3v4" />
-  <path d="M3 11h16" />
-  <path d="M18 16.496v1.504l1 1" />
-</svg>
-                <time class="article-time--published">Jan 14, 141412</time>
-            </div>
-        
-
-        
-            <div>
-                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="12" cy="12" r="9" />
-  <polyline points="12 7 12 12 15 15" />
-</svg>
-
-
-
-                <time class="article-time--reading">
-                    1 minute read
-                </time>
-            </div>
-        
-    </footer>
-    
-
-    
-</div>
-
-</header>
-</article>
-        
-            
-<article class="has-image">
-    <header class="article-header">
-        <div class="article-image">
-            <a href="/p/the-project-white-baton-2021-yehs-idea-hackathon/">
-                <img src="/p/the-project-white-baton-2021-yehs-idea-hackathon/whitebaton_hu703fb9dff318081c89de1de4167dd036_25734_800x0_resize_q75_box.JPG"
-                        srcset="/p/the-project-white-baton-2021-yehs-idea-hackathon/whitebaton_hu703fb9dff318081c89de1de4167dd036_25734_800x0_resize_q75_box.JPG 800w, /p/the-project-white-baton-2021-yehs-idea-hackathon/whitebaton_hu703fb9dff318081c89de1de4167dd036_25734_1600x0_resize_q75_box.JPG 1600w"
-                        width="800" 
-                        height="409" 
-                        loading="lazy"
-                        alt="Featured image of post The Project White Baton - 2021 YEHS Idea Hackathon" />
-                
-            </a>
-        </div>
-    
-
-    <div class="article-details">
-    
-    <header class="article-category">
-        
-            <a href="/categories/achievement/" style="background-color: #2a9d8f; color: #fff;">
-                Achievement
-            </a>
-        
-            <a href="/categories/award/" style="background-color: #e8e069; color: #fff;">
-                Award
-            </a>
-        
-    </header>
-    
-
-    <div class="article-title-wrapper">
-        <h2 class="article-title">
-            <a href="/p/the-project-white-baton-2021-yehs-idea-hackathon/">The Project White Baton - 2021 YEHS Idea Hackathon</a>
-        </h2>
-    
-        
-        <h3 class="article-subtitle">
-            A non-face-to-face home training service to solve the decrease in daily sports for the visually impaired.
-        </h3>
-        
-    </div>
-
-    
-    
-    
-    
-    <footer class="article-time">
-        
-            <div>
-                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
-  <circle cx="18" cy="18" r="4" />
-  <path d="M15 3v4" />
-  <path d="M7 3v4" />
-  <path d="M3 11h16" />
-  <path d="M18 16.496v1.504l1 1" />
-</svg>
-                <time class="article-time--published">Aug 28, 282812</time>
-            </div>
-        
-
-        
-            <div>
-                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="12" cy="12" r="9" />
-  <polyline points="12 7 12 12 15 15" />
-</svg>
-
-
-
-                <time class="article-time--reading">
-                    1 minute read
-                </time>
-            </div>
-        
-    </footer>
-    
-
-    
-</div>
-
-</header>
-</article>
-        
-            
-<article class="has-image">
-    <header class="article-header">
-        <div class="article-image">
-            <a href="/p/meta-verse-for-engineer-meta-smith/">
-                <img src="/p/meta-verse-for-engineer-meta-smith/metaSmith_hu703fb9dff318081c89de1de4167dd036_99687_800x0_resize_q75_box.JPG"
-                        srcset="/p/meta-verse-for-engineer-meta-smith/metaSmith_hu703fb9dff318081c89de1de4167dd036_99687_800x0_resize_q75_box.JPG 800w, /p/meta-verse-for-engineer-meta-smith/metaSmith_hu703fb9dff318081c89de1de4167dd036_99687_1600x0_resize_q75_box.JPG 1600w"
-                        width="800" 
-                        height="512" 
-                        loading="lazy"
-                        alt="Featured image of post Meta-verse for Engineer - Meta-Smith" />
-                
-            </a>
-        </div>
-    
-
-    <div class="article-details">
-    
-    <header class="article-category">
-        
-            <a href="/categories/achievement/" style="background-color: #2a9d8f; color: #fff;">
-                Achievement
-            </a>
-        
-            <a href="/categories/award/" style="background-color: #e8e069; color: #fff;">
-                Award
-            </a>
-        
-    </header>
-    
-
-    <div class="article-title-wrapper">
-        <h2 class="article-title">
-            <a href="/p/meta-verse-for-engineer-meta-smith/">Meta-verse for Engineer - Meta-Smith</a>
-        </h2>
-    
-        
-        <h3 class="article-subtitle">
-            Meta-verse for Engineer - Meta-Smith
-        </h3>
-        
-    </div>
-
-    
-    
-    
-    
-    <footer class="article-time">
-        
-            <div>
-                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
-  <circle cx="18" cy="18" r="4" />
-  <path d="M15 3v4" />
-  <path d="M7 3v4" />
-  <path d="M3 11h16" />
-  <path d="M18 16.496v1.504l1 1" />
-</svg>
-                <time class="article-time--published">May 30, 303012</time>
-            </div>
-        
-
-        
-            <div>
-                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="12" cy="12" r="9" />
-  <polyline points="12 7 12 12 15 15" />
-</svg>
-
-
-
-                <time class="article-time--reading">
-                    1 minute read
-                </time>
-            </div>
-        
-    </footer>
-    
-
-    
-</div>
-
-</header>
-</article>
-        
-            
-<article class="has-image">
-    <header class="article-header">
-        <div class="article-image">
-            <a href="/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc./">
-                <img src="/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc./restaurantCO_hu703fb9dff318081c89de1de4167dd036_25586_800x0_resize_q75_box.JPG"
-                        srcset="/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc./restaurantCO_hu703fb9dff318081c89de1de4167dd036_25586_800x0_resize_q75_box.JPG 800w, /p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc./restaurantCO_hu703fb9dff318081c89de1de4167dd036_25586_1600x0_resize_q75_box.JPG 1600w"
-                        width="800" 
-                        height="518" 
-                        loading="lazy"
-                        alt="Featured image of post What if I could be the owner of a good restaurant? - Famous restaurants, Inc." />
-                
-            </a>
-        </div>
-    
-
-    <div class="article-details">
-    
-    <header class="article-category">
-        
-            <a href="/categories/achievement/" style="background-color: #2a9d8f; color: #fff;">
-                Achievement
-            </a>
-        
-    </header>
-    
-
-    <div class="article-title-wrapper">
-        <h2 class="article-title">
-            <a href="/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc./">What if I could be the owner of a good restaurant? - Famous restaurants, Inc.</a>
-        </h2>
-    
-        
-        <h3 class="article-subtitle">
-            What if I could be the owner of a good restaurant? - Famous restaurants, Inc.
-        </h3>
-        
-    </div>
-
-    
-    
-    
-    
-    <footer class="article-time">
-        
-            <div>
-                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
-  <circle cx="18" cy="18" r="4" />
-  <path d="M15 3v4" />
-  <path d="M7 3v4" />
-  <path d="M3 11h16" />
-  <path d="M18 16.496v1.504l1 1" />
-</svg>
-                <time class="article-time--published">Feb 01, 10112</time>
-            </div>
-        
-
-        
-            <div>
-                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="12" cy="12" r="9" />
-  <polyline points="12 7 12 12 15 15" />
-</svg>
-
-
-
-                <time class="article-time--reading">
-                    1 minute read
-                </time>
-            </div>
-        
-    </footer>
-    
-
-    
-</div>
-
-</header>
-</article>
-        
-            
-<article class="has-image">
-    <header class="article-header">
-        <div class="article-image">
-            <a href="/p/the-cam-less-blackbox-project-scooker/">
-                <img src="/p/the-cam-less-blackbox-project-scooker/SCOOKER_hu703fb9dff318081c89de1de4167dd036_69279_800x0_resize_q75_box.JPG"
-                        srcset="/p/the-cam-less-blackbox-project-scooker/SCOOKER_hu703fb9dff318081c89de1de4167dd036_69279_800x0_resize_q75_box.JPG 800w, /p/the-cam-less-blackbox-project-scooker/SCOOKER_hu703fb9dff318081c89de1de4167dd036_69279_1600x0_resize_q75_box.JPG 1600w"
-                        width="800" 
-                        height="448" 
-                        loading="lazy"
-                        alt="Featured image of post The Cam-less Blackbox Project - SCOOKER" />
-                
-            </a>
-        </div>
-    
-
-    <div class="article-details">
-    
-    <header class="article-category">
-        
-            <a href="/categories/achievement/" style="background-color: #2a9d8f; color: #fff;">
-                Achievement
-            </a>
-        
-            <a href="/categories/award/" style="background-color: #e8e069; color: #fff;">
-                Award
-            </a>
-        
-    </header>
-    
-
-    <div class="article-title-wrapper">
-        <h2 class="article-title">
-            <a href="/p/the-cam-less-blackbox-project-scooker/">The Cam-less Blackbox Project - SCOOKER</a>
-        </h2>
-    
-        
-        <h3 class="article-subtitle">
-            We wish all the deliverymen a safe delivery.
-        </h3>
-        
-    </div>
-
-    
-    
-    
-    
-    <footer class="article-time">
-        
-            <div>
-                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
-  <circle cx="18" cy="18" r="4" />
-  <path d="M15 3v4" />
-  <path d="M7 3v4" />
-  <path d="M3 11h16" />
-  <path d="M18 16.496v1.504l1 1" />
-</svg>
-                <time class="article-time--published">Nov 12, 121212</time>
-            </div>
-        
-
-        
-            <div>
-                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="12" cy="12" r="9" />
-  <polyline points="12 7 12 12 15 15" />
-</svg>
-
-
-
-                <time class="article-time--reading">
-                    1 minute read
-                </time>
-            </div>
-        
-    </footer>
-    
-
-    
-</div>
-
-</header>
-</article>
-        
-    </section>
-    <nav class='pagination'>
-        
-        
-
-        
-            
-                <span class='page-link current'>1</span>
-                
-            
-            
-                    <a class='page-link' href='/page/2/'>2</a>
-                
-            
-            
-                    <a class='page-link' href='/page/3/'>3</a>
-                
-            
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #5f6368;
+    --accent: #2563eb;
+    --border: #e5e5e5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14161a; --fg: #eaeaea; --muted: #9a9a9a; --accent: #6ea8fe; --border: #2a2d33; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Pretendard, "Noto Sans KR", sans-serif; line-height: 1.6; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  a { color: var(--accent); }
+  header h1 { font-size: 2rem; margin: 0 0 4px; }
+  header h1 .ko { font-size: 1.1rem; color: var(--muted); font-weight: 400; margin-left: 6px; }
+  .tagline { margin: 0; }
+  .affil { color: var(--muted); margin: 0 0 16px; }
+  nav.links { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 36px; }
+  nav.links a { text-decoration: none; font-size: 0.95rem; }
+  nav.links a:hover { text-decoration: underline; }
+  section { margin-bottom: 36px; }
+  h2 { font-size: 1.1rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin: 0 0 14px; }
+  h3 { font-size: 0.95rem; margin: 18px 0 8px; color: var(--muted); font-weight: 600; }
+  .entry { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 4px 16px; padding: 5px 0; }
+  .entry .when { color: var(--muted); font-size: 0.88rem; font-variant-numeric: tabular-nums; padding-top: 1px; }
+  .entry .what p { margin: 2px 0 0; color: var(--muted); font-size: 0.92rem; }
+  .entry .what b { font-weight: 600; }
+  ol.pubs { margin: 0; padding-left: 1.4em; }
+  ol.pubs li { margin-bottom: 10px; font-size: 0.95rem; }
+  ol.pubs .venue { font-style: italic; color: var(--muted); }
+  .me { font-weight: 600; }
+  .highlight { display: inline-block; font-size: 0.72rem; border: 1px solid var(--accent); color: var(--accent); border-radius: 999px; padding: 0 8px; margin-left: 6px; vertical-align: 1px; }
+  ul.tags { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  ul.tags li { border: 1px solid var(--border); border-radius: 999px; padding: 3px 12px; font-size: 0.85rem; color: var(--muted); }
+  ul.plain { margin: 0; padding-left: 1.2em; }
+  ul.plain li { margin-bottom: 4px; }
+  footer { color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); padding-top: 16px; }
+  @media (max-width: 560px) { .entry { grid-template-columns: minmax(0, 1fr); gap: 0; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Juwan Han <span class="ko">한주완</span></h1>
+    <p class="tagline">Ph.D. Student, Robotics Lab., Department of Mechanical Engineering</p>
+    <p class="affil">Pohang University of Science and Technology (POSTECH) · Advisor: Prof. Keehoon Kim</p>
+    <nav class="links">
+      <a href="https://march.postech.ac.kr/wp-content/uploads/2026/10/CV_Juwan_Han_2026-07.pdf">CV (PDF)</a>
+      <a href="https://www.juwanhan.com/blog">Blog</a>
+      <a href="https://www.juwanhan.com/projects">Projects</a>
+      <a href="https://github.com/juwoan0601">GitHub</a>
+      <a href="https://www.linkedin.com/in/juwan-han-99b972184/">LinkedIn</a>
+      <a href="mailto:han0601@postech.ac.kr">han0601@postech.ac.kr</a>
     </nav>
+  </header>
 
-<footer class="site-footer">
-    <section class="copyright">
-        &copy; 
-        
-            2020 - 
-        
-        2023 Juwan Han
-    </section>
-    
-    <section class="powerby">
-        
-            Carpe diem, And if not now, when? <br/>
-        Built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> <br />
-        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="3.16.0">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
-    </section>
-</footer>
+  <section id="research">
+    <h2>Research Interests</h2>
+    <p>Biopotential processing (electroneurogram (ENG), surface electromyogram (sEMG)), high-speed DAQ systems, neuro-prosthesis and neuro-exoskeleton.</p>
+  </section>
 
-            </main>
-        </div>
-        <script 
-                src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
-                
-                >
-            </script><script type="text/javascript" src="/ts/main.js" defer></script>
+  <section id="education">
+    <h2>Education</h2>
+    <div class="entry"><div class="when">2025.03 – present</div><div class="what"><b>Ph.D.</b>, Mechanical Engineering, POSTECH<p>Advisor: Prof. Keehoon Kim</p></div></div>
+    <div class="entry"><div class="when">2023.03 – 2025.02</div><div class="what"><b>M.S.</b>, Mechanical Engineering, POSTECH<p>Thesis: Development of Peripheral Nerve Stimulation System with Gait Analysis for Sensory Function Restoration</p></div></div>
+    <div class="entry"><div class="when">2022.03 – 2022.09</div><div class="what">Exchange student, Technische Universität Berlin (TU Berlin), Germany</div></div>
+    <div class="entry"><div class="when">2018.03 – 2023.02</div><div class="what"><b>B.S.</b>, Mechanical Engineering, POSTECH</div></div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="entry"><div class="when">2020.12 – 2022.01</div><div class="what">Researcher, PACE</div></div>
+    <div class="entry"><div class="when">2019.06 – 2019.09</div><div class="what">Intern, MiDas HnT</div></div>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <h3>International Conference Papers</h3>
+    <ol class="pubs">
+      <li>Yunseo Park, <span class="me">Juwan Han</span>, Seoyoung Choi and Keehoon Kim, “A Shared Control Framework for Prosthetic Hand Control: Fusing sEMG Intent with Vision-Based Autonomous Motion Planning,” <span class="venue">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</span>, 2026.</li>
+      <li><span class="me">Juwan Han</span>, Yeoeun Kim and Keehoon Kim, “Muscle Synergy Shifts via Real-Time sEMG-Based Vibrotactile Biofeedback,” <span class="venue">Work-in-progress, IEEE World Haptics Conference (WHC)</span>, 2025.</li>
+      <li><span class="me">Juwan Han</span>, Seunghyeon Park and Keehoon Kim, “In-Vivo Cable-Driven Rodent Ankle Exoskeleton System for Sensorimotor Rehabilitation,” <span class="venue">IEEE International Conference on Robotics and Automation (ICRA)</span>, 2025.<span class="highlight">Best Paper Award in Medical Robotics</span></li>
+    </ol>
+    <h3>Domestic Journal</h3>
+    <ol class="pubs">
+      <li><span class="me">Juwan Han</span>, Seong Hyun Park, Chae Hyeon Sim and Ju Won Whang, “Development of Smart Driving Monitoring Device for Personal Mobility through Confusion Matrix Verification,” <span class="venue">Journal of The Korea Society of Computer and Information (JKSCI)</span>, 2022.</li>
+    </ol>
+    <h3>Domestic Conference</h3>
+    <ol class="pubs">
+      <li><span class="me">Juwan Han</span> and Keehoon Kim, “Decoding Proprioceptive Information from Peripheral Nerve Activity via Spike Sorting Feature,” <span class="venue">The 21st Korea Robotics Society Annual Conference (KRoC)</span>, 2026.</li>
+      <li>Yunseo Park, <span class="me">Juwan Han</span> and Keehoon Kim, “Real-Time Validation of Temporal-History EMG Processing for Stable Prosthetic Hand Control,” <span class="venue">The 21st Korea Robotics Society Annual Conference (KRoC)</span>, 2026.</li>
+      <li><span class="me">Juwan Han</span> and Keehoon Kim, “Hybrid Color-based Small Animal Gait Analysis System and its Application in Sensory Nerve Impaired Model,” <span class="venue">The 20th Korea Robotics Society Annual Conference (KRoC)</span>, 2025.</li>
+      <li><span class="me">Juwan Han</span>, Seoyoung Choi and Keehoon Kim, “Detection of Compound Action Potential in Peripheral Nerve Using Time-Domain Features,” <span class="venue">The 19th Korea Robotics Society Annual Conference (KRoC)</span>, 2024.</li>
+    </ol>
+  </section>
+
+  <section id="patents">
+    <h2>Patents (Pending)</h2>
+    <ol class="pubs">
+      <li>A Device for Providing Electromyography Feedback, Electromyography-Based Feedback Providing System Using the Same, and Electromyography-Based Feedback Providing Method (근전도 피드백 제공 디바이스, 이를 이용한 근전도 기반 피드백 제공 시스템 및 근전도 기반 피드백 제공 방법). <span class="venue">KR 10-2025-0073079</span></li>
+      <li>An Exercise Analysis System and a Method to Analyze Exercise Using the Graphical User Interface (운동 분석 시스템 및 그래픽 유저 인터페이스를 활용하여 운동을 분석하는 방법). <span class="venue">KR 10-2024-0167769, PCT/KR2025/019267</span></li>
+    </ol>
+  </section>
+
+  <section id="awards">
+    <h2>Awards &amp; Honors</h2>
+    <div class="entry"><div class="when">2026.06 – present</div><div class="what">Merit-based Scholarship for Science and Engineering (Doctoral), Korea Student Aid Foundation, Ministry of Education</div></div>
+    <div class="entry"><div class="when">2025.11</div><div class="what">POSTECHIAN Fellowship, Creative Field, POSTECH</div></div>
+    <div class="entry"><div class="when">2025.05</div><div class="what"><b>Best Paper Award in Medical Robotics</b>, IEEE International Conference on Robotics and Automation (ICRA)</div></div>
+    <div class="entry"><div class="when">2025.02</div><div class="what">Excellence Award, 20th Robot Engineering and Design Show (RED SHOW), KRoC 2025, KIRIA</div></div>
+    <div class="entry"><div class="when">2023.11</div><div class="what">POSTECHIAN Fellowship, Creative Field, POSTECH</div></div>
+    <div class="entry"><div class="when">2023.06</div><div class="what">Best Project, MECH701 Complex System Design, POSTECH</div></div>
+    <div class="entry"><div class="when">2022.12</div><div class="what">Best Student Award, Department of Mechanical Engineering, POSTECH</div></div>
+    <div class="entry"><div class="when">2022.10</div><div class="what">Participation Award, 11th G-Star Student Startup Competition, Eastern Region (제11회 G-Star 대학생 창업경진대회 동부권)</div></div>
+    <div class="entry"><div class="when">2021.12</div><div class="what">President’s Award, National Research Foundation of Korea (연구재단이사장상), 8th Korea SW Convergence Hackathon (제8회 대한민국 SW융합 해커톤 대회)</div></div>
+    <div class="entry"><div class="when">2021.10</div><div class="what">Mayor’s Award, Daejeon Metropolitan City (대전광역시장상), Digital Innovation Sharing University Metaverse Competition (디지털 혁신공유대학 메타버스 경진대회)</div></div>
+    <div class="entry"><div class="when">2021.02</div><div class="what">Grand Award, POSTECH Undergraduate Group Research Program (UGRP)</div></div>
+    <div class="entry"><div class="when">2020.12</div><div class="what">Participation Award (GIST 과학기술응용연구단장상), Joint Startup Competition of Science and Technology Specialized Universities (과기특성화대 공동창업경진대회)</div></div>
+    <div class="entry"><div class="when">2020.11</div><div class="what">Grand Prize, 10th POSTECH Technology Startup Competition (제10회 과하게 매력적인 기술창업 경진대회)</div></div>
+    <div class="entry"><div class="when">2020.10</div><div class="what">Track Winner, <a href="https://www.juwanhan.com/blog/p/show-your-avater-in-zepeto-world-cup-junction-x-seoul-2020/">Junction X Seoul 2020</a></div></div>
+    <div class="entry"><div class="when">2020.01</div><div class="what">Grand Award, POSTECH Undergraduate Group Research Program (UGRP)</div></div>
+    <div class="entry"><div class="when">2020.03 – 2023.02</div><div class="what">National Presidential Science Scholarship, Korea Student Aid Foundation, Ministry of Education</div></div>
+    <div class="entry"><div class="when">2018.03 – 2020.02</div><div class="what">Full-tuition Jigok Scholarship, POSTECH</div></div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <h3>Research</h3>
+    <ul class="tags"><li>Peripheral nerve signal processing</li><li>sEMG signal processing</li><li>Vision-based motion capture</li></ul>
+    <h3>Software</h3>
+    <ul class="tags"><li>MATLAB</li><li>C/C++</li><li>Python</li><li>LaTeX</li><li>OpenFOAM</li><li>SolidWorks</li><li>Inventor</li><li>Altium</li><li>Illustrator</li><li>Premiere Pro</li></ul>
+    <h3>Hardware</h3>
+    <ul class="tags"><li>Embedded (Arduino, STM)</li><li>PCB circuit design</li><li>3D printing</li><li>Laser cutting</li></ul>
+    <h3>Languages</h3>
+    <ul class="tags"><li>Korean (native)</li><li>English (intermediate)</li><li>German (beginner)</li></ul>
+  </section>
+
+  <section id="projects">
+    <h2>Hackathon &amp; Side Projects</h2>
+    <ul class="plain">
+      <li><a href="https://www.juwanhan.com/blog/p/coc-campus-metaverse-campus-contest/">COC CAMPUS — Metaverse Campus Contest</a> (2022)</li>
+      <li><a href="https://www.juwanhan.com/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/">The Project White Baton — 2021 YEHS Idea Hackathon</a> (2021)</li>
+      <li><a href="https://www.juwanhan.com/blog/p/meta-verse-for-engineer-meta-smith/">Meta-Smith — Metaverse for Engineers</a> (2021)</li>
+      <li><a href="https://www.juwanhan.com/blog/p/the-cam-less-blackbox-project-scooker/">SCOOKER — The Cam-less Blackbox Project</a> (2020)</li>
+      <li><a href="https://www.juwanhan.com/blog/p/lets-color-the-clouds-postech-library-union-laon-idea-hackathon/">Let’s Color the Clouds — POSTECH Library LAON Idea Hackathon</a> (2020)</li>
+      <li><a href="https://www.juwanhan.com/projects/climbsheep/">ClimbSheep</a> — browser mini game (demo)</li>
+    </ul>
+  </section>
+
+  <section id="activities">
+    <h2>Activities</h2>
+    <ul class="plain">
+      <li>NAEK Young Engineers Honor Society (YEHS)</li>
+      <li>POSTECH Robotics Club (POWER-ON)</li>
+      <li>POSTECH Broadcast System (PBS)</li>
+      <li>Association of POSTECH Grown Companies (APGC) Lab</li>
+    </ul>
+    <h3>Media</h3>
+    <ul class="plain">
+      <li>D. Patel, “Mastering Research—Part 1/3: Choose Smart, Read Smarter! [Student’s Corner],” <i>IEEE Robotics &amp; Automation Magazine</i>, vol. 32, no. 3, pp. 210–212, Sept. 2025.</li>
+      <li>한주완, “당신의 사소한 도전을 응원합니다!” <i>POSTECHIAN</i>, no. 167, pp. 54–55, Jul. 2020.</li>
+    </ul>
+  </section>
+
+  <footer>
+    &copy; <span id="year"></span> Juwan Han · Last updated 2026-07
+  </footer>
+</main>
 <script>
-    (function () {
-        const customFont = document.createElement('link');
-        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
-
-        customFont.type = "text/css";
-        customFont.rel = "stylesheet";
-
-        document.head.appendChild(customFont);
-    }());
+  document.getElementById('year').textContent = new Date().getFullYear();
 </script>
-
-    </body>
+</body>
 </html>
