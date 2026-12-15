@@ -341,11 +341,15 @@ function renderNetwork(m) {
   });
   const root = svg("svg", { viewBox: `0 0 ${W} ${H}`, class: "viz", role: "img", "aria-label": "사람 사이의 궁합 관계도. 선이 굵고 청록색일수록 상생, 굵고 주황색일수록 상극이 강합니다." });
   const best = m.sorted[0], worst = m.sorted[m.sorted.length - 1];
-  for (const pr of m.pairs) {
+  // 선 굵기: 이 그룹 안에서 가장 약한 관계 = 1.5px, 가장 센 관계 = 14px (상대 비교가 눈에 띄도록)
+  const strength = (pr) => Math.abs(pr.h - 50);
+  const sMin = Math.min(...m.pairs.map(strength)), sMax = Math.max(...m.pairs.map(strength));
+  const lineW = (pr) => sMax - sMin < 1 ? 5 : 2 + 12 * (strength(pr) - sMin) / (sMax - sMin);
+  for (const pr of [...m.pairs].sort((a, b) => strength(a) - strength(b))) {   // 굵은 선이 위에 오도록
     const [x1, y1] = pos[pr.a.name], [x2, y2] = pos[pr.b.name];
-    const w = 1.5 + 6 * Math.abs(pr.h - 50) / 50;
+    const w = lineW(pr);
     const t = `${pr.a.name} · ${pr.b.name}\n궁합도 ${pr.h} (${band(pr.h).label})\n상생 연결 ${pr.s} · 상극 연결 ${pr.g}`;
-    root.append(svg("line", { x1, y1, x2, y2, stroke: harmonyColor(pr.h), "stroke-width": w, "stroke-linecap": "round" }));
+    root.append(svg("line", { x1, y1, x2, y2, stroke: harmonyColor(pr.h), "stroke-width": w, "stroke-linecap": "round", "stroke-opacity": 0.75 + 0.25 * (w - 1.5) / 12.5 }));
     root.append(svg("line", { x1, y1, x2, y2, stroke: "transparent", "stroke-width": 16, "data-tip": t, tabindex: 0, style: "cursor:pointer" }));
   }
   for (const pr of [best, worst]) {   // 선택적 직접 라벨: 최고·최저 쌍만
@@ -367,7 +371,7 @@ function renderNetwork(m) {
   }
   const legend = el("div", { className: "legend" }, [
     el("span", {}, [el("i", { className: "hbar" }), "선 색: 상극(주황) ↔ 상생(청록)"]),
-    el("span", {}, "선 굵기: 관계의 세기"),
+    el("span", {}, "선 굵기: 이 그룹 안에서 관계가 셀수록 굵게"),
     el("span", {}, "원 안의 글자: 그 사람의 중심 오행"),
   ]);
   return el("section", { className: "card" }, [
@@ -382,7 +386,8 @@ function renderCycle(m) {
   const W = 360, H = 360, cx = 180, cy = 186, R = 128;
   const P = Object.fromEntries(EL.map((e, i) => { const a = -Math.PI / 2 + (2 * Math.PI * i) / 5; return [e, [cx + R * Math.cos(a), cy + R * Math.sin(a)]]; }));
   const maxC = Math.max(1, ...EL.map((e) => m.result.group_oheng[e]));
-  const rad = (e) => 16 + 18 * Math.sqrt(m.result.group_oheng[e] / maxC);
+  // 원 크기: 개수에 정비례(반지름), 가장 많은 오행 = 46px, 없는 오행 = 점선 빈 원 14px
+  const rad = (e) => { const n = m.result.group_oheng[e]; return n ? 12 + 34 * n / maxC : 14; };
   const root = svg("svg", { viewBox: `0 0 ${W} ${H}`, class: "viz", role: "img", "aria-label": "오행 순환도. 바깥 실선 화살표는 상생(목→화→토→금→수→목), 안쪽 점선 화살표는 상극(목→토→수→화→금→목). 원 크기는 그룹 안에서 각 오행이 나타난 횟수." });
   const defs = svg("defs");
   for (const [id, col] of [["arS", "currentColor"], ["arG", "currentColor"]]) {
@@ -408,7 +413,8 @@ function renderCycle(m) {
     const [x, y] = P[e], c = elColor(e), n = m.result.group_oheng[e];
     const g = svg("g", { "data-tip": `${e}(${INFO[e].hanja}) ${n}개 — ${INFO[e].kw}\n${INFO[e].desc}`, tabindex: 0 });
     g.append(svg("circle", { cx: x, cy: y, r: rad(e), fill: n ? c : "var(--bg)", stroke: n ? "var(--bg)" : c, "stroke-width": n ? 3 : 2, "stroke-dasharray": n ? "" : "4 3" }));
-    g.append(svg("text", { x, y: y + 6, "text-anchor": "middle", "font-size": 16, "font-weight": 700, fill: n ? inkOn(c) : "currentColor" }, `${INFO[e].hanja}${n}`));
+    const inside = n && rad(e) >= 22;   // 작은 원은 글자를 원 아래에 적음
+    g.append(svg("text", { x, y: inside ? y + 6 : y + rad(e) + 17, "text-anchor": "middle", "font-size": 16, "font-weight": 700, fill: inside ? inkOn(c) : "currentColor" }, `${INFO[e].hanja}${n}`));
     root.append(g);
   }
   const counts = EL.map((e) => `${e} ${m.result.group_oheng[e]}`).join(" · ");
