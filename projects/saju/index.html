@@ -117,6 +117,59 @@
   a.back { display:inline-flex; align-items:center; min-height:40px; color:var(--accent); text-decoration:none; font-size:0.9rem; margin-bottom:4px; }
   a.back:hover { text-decoration:underline; }
   .demo-badge { display:inline-block; font-size:0.75rem; padding:2px 8px; border-radius:999px; border:1px solid var(--border); color:var(--muted); }
+
+  /* 흐름(장) */
+  html { scroll-behavior:smooth; }
+  .toc { display:flex; flex-wrap:wrap; gap:6px; margin-top:14px; }
+  .toc a { display:inline-flex; align-items:center; min-height:36px; padding:0 12px; border:1px solid var(--border); border-radius:999px; color:var(--fg); text-decoration:none; font-size:0.85rem; }
+  .toc a:hover { border-color:var(--accent); color:var(--accent); }
+  .chap { position:relative; }
+  .chap::before { content:""; position:absolute; left:33px; top:-21px; height:20px; width:2px; background:var(--border); }
+  .chap-head { display:flex; gap:12px; align-items:flex-start; margin-bottom:10px; }
+  .chap-no { flex:none; width:28px; height:28px; border-radius:50%; background:var(--fg); color:var(--bg); display:grid; place-items:center; font-weight:700; font-size:0.9rem; margin-top:1px; }
+  .bridge { color:var(--muted); font-size:0.92rem; margin:2px 0 0; }
+  .tile .v.sm { font-size:1.15rem; padding:6px 0 2px; }
+  .person h4 .role { font-size:0.75rem; font-weight:600; padding:2px 8px; border-radius:999px; background:var(--bg); border:1px solid var(--border); white-space:nowrap; }
+  .kv { display:grid; grid-template-columns:auto minmax(0,1fr); gap:6px 10px; align-items:center; font-size:0.85rem; margin:8px 0; }
+  .kk { color:var(--muted); font-size:0.78rem; }
+  .meter1 { position:relative; height:8px; border-radius:4px; background:var(--border); display:block; }
+  .meter1 i { position:absolute; left:0; top:0; bottom:0; border-radius:4px; background:var(--fg); opacity:0.75; }
+  .meter1 b { position:absolute; top:-3px; bottom:-3px; width:2px; background:var(--accent); }
+  .elchip { display:inline-flex; align-items:center; gap:4px; border:1.5px solid; border-radius:6px; padding:0 6px; margin-right:4px; font-weight:700; font-size:0.85rem; }
+  .badges { display:flex; flex-wrap:wrap; gap:4px; margin:6px 0 8px; }
+  .badge { font-size:0.75rem; padding:2px 8px; border-radius:999px; border:1px solid var(--border); background:var(--bg); cursor:default; }
+  .badge.sal { border-style:dashed; }
+  ul.plain { padding-left:18px; margin:6px 0 10px; }
+  ul.plain li { font-size:0.9rem; margin-bottom:6px; }
+  .forms { display:grid; gap:12px; margin:10px 0; }
+  .form { display:grid; grid-template-columns:auto minmax(0,1fr); gap:14px; align-items:center; background:var(--panel); border-radius:12px; padding:12px 14px; }
+  @media (max-width:560px) { .form { grid-template-columns:minmax(0,1fr); } }
+  .frow { display:flex; align-items:flex-start; gap:6px; }
+  .fb { width:52px; text-align:center; }
+  .fwho { font-size:0.7rem; color:var(--muted); white-space:pre-line; line-height:1.3; margin-top:4px; }
+  .farrow { align-self:center; margin-top:-18px; color:var(--muted); font-weight:700; }
+  .fres { width:52px; border-radius:8px; padding:8px 0; text-align:center; font-weight:700; margin-top:0; }
+  .fres.tense { background:var(--h-neg); color:#fff; }
+  .strip { position:relative; height:22px; margin:8px 0 2px; border-bottom:1px solid var(--border); }
+  .strip i { position:absolute; bottom:2px; width:10px; height:10px; border-radius:50%; transform:translateX(-5px); box-shadow:0 0 0 2px var(--bg); }
+  .parts { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:4px 12px; margin:8px 0 4px; max-width:620px; }
+  .part { display:grid; grid-template-columns:5.6em minmax(0,1fr); gap:6px; align-items:center; font-size:0.74rem; color:var(--muted); }
+  .ptrack { position:relative; height:8px; }
+  .ptrack b { position:absolute; left:50%; top:-2px; bottom:-2px; width:1px; background:var(--muted); }
+  .ptrack i { position:absolute; top:0; bottom:0; border-radius:2px; }
+  .hm { display:grid; gap:3px; min-width:520px; margin:8px 0 14px; }
+  .hm-row { display:grid; gap:3px; align-items:center; }
+  .hm-y { text-align:center; font-size:0.75rem; color:var(--muted); line-height:1.15; }
+  .hm-y small { display:block; font-size:0.62rem; }
+  .hm-y.pk { color:var(--fg); font-weight:700; }
+  .hm-n { font-size:0.82rem; font-weight:600; padding-right:6px; }
+  .hm-c { height:30px; border-radius:4px; display:grid; place-items:center; font-size:0.85rem; font-weight:700; cursor:default; }
+  .hm-row.grp { margin-top:6px; }
+  .hm-row.grp .hm-c { height:34px; }
+  ol.flow { list-style:none; padding:0; margin:0; counter-reset:f; }
+  ol.flow li { display:grid; grid-template-columns:4em minmax(0,1fr); gap:12px; padding:10px 0; border-bottom:1px solid var(--border); font-size:0.95rem; }
+  ol.flow li:last-child { border-bottom:none; }
+  .fk { font-weight:700; color:var(--accent); text-decoration:none; }
   @media (prefers-reduced-motion: no-preference) { .bar-fill, .gauge i { transition:width .4s ease, left .4s ease; } }
 </style>
 </head>
@@ -126,7 +179,7 @@
   <!-- 로그인 화면: 계정은 Supabase 대시보드에서만 만든다 (회원가입 폼 없음) -->
   <form id="login" hidden>
     <h1 style="margin-bottom:8px">집단 사주 궁합 분석</h1>
-    <p class="lede">3~8명의 생년월일시로 오행(五行)의 상생·상극 관계를 그림으로 분석합니다.</p>
+    <p class="lede">3~8명의 생년월일시로 그룹의 기운, 각자의 자리와 살(殺), 셋 이상이 모여 생기는 구조, 1:1 관계, 함께 잘 되는 시기를 한 흐름으로 분석합니다.</p>
     <div class="error" id="login-error" hidden></div>
     <label for="email">이메일</label>
     <input type="email" id="email" autocomplete="username" required>
@@ -172,6 +225,7 @@
 
 <script src="config.js"></script>
 <script src="saju.js"></script>
+<script src="saju-deep.js"></script>
 <script type="module">
 import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
 
@@ -202,11 +256,6 @@ const inkOn = (hex) => (lum(hex) > 0.36 ? "#1a1a1a" : "#ffffff");
 function mix(a, b, t) { const x = hexToRgb(a), y = hexToRgb(b); return "#" + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, "0")).join(""); }
 // 궁합도 0~100 → 발산 색 (50 = 회색)
 function harmonyColor(h) { const t = Math.max(-1, Math.min(1, (h - 50) / 50)); return mix(css("--h-mid"), css(t >= 0 ? "--h-pos" : "--h-neg"), Math.abs(t)); }
-function band(h) {
-  if (h >= 60) return { label: "상생 우세", text: "서로 북돋는 흐름이 강한 관계" };
-  if (h >= 45) return { label: "균형", text: "북돋는 흐름과 긴장이 비슷하게 섞인 관계" };
-  return { label: "상극 우세", text: "서로 자극하고 견제하는 긴장이 많은 관계" };
-}
 const dominantOf = (counts) => EL.reduce((d, o) => (counts[o] > counts[d] ? o : d), EL[0]);
 
 // ---------- DOM 도우미 (사용자 입력은 전부 textContent) ----------
@@ -267,104 +316,262 @@ $("add-row").onclick = () => addRow();
 $("remove-row").onclick = () => { const r = $("rows"); if (r.children.length > MIN_ROWS) r.lastElementChild.remove(); };
 
 // ---------- 분석 결과 → 화면용 모델 ----------
+// 저장된 결과(네 기둥)에서 심화 분석을 다시 계산한다 — 옛 기록도 그대로 열린다.
 function buildModel(result) {
-  const people = result.members.map((name) => {
-    const pillars = result.pillars[name];
-    const counts = Saju.ohengCounts(pillars);
-    return { name, pillars, counts, dom: dominantOf(counts), dayGan: pillars[2][0] };
-  });
-  const byName = Object.fromEntries(people.map((p) => [p.name, p]));
-  const pairs = result.pair_results.map((r) => ({ a: byName[r.pair[0]], b: byName[r.pair[1]], s: r.saeng_score, g: r.geuk_score, h: r.harmony }));
-  const total = EL.reduce((a, o) => a + result.group_oheng[o], 0);
-  // 각자 다른 사람들과의 평균 궁합도 → '연결 고리' 역할
-  const meanWith = Object.fromEntries(people.map((p) => {
-    const hs = pairs.filter((x) => x.a === p || x.b === p).map((x) => x.h);
-    return [p.name, hs.reduce((a, v) => a + v, 0) / hs.length];
-  }));
-  const sorted = [...pairs].sort((x, y) => y.h - x.h);
-  return { result, people, pairs, sorted, total, meanWith };
+  const D = SajuDeep.analyze(result);
+  const sorted = [...D.pairs].sort((x, y) => y.score - x.score);
+  const total = EL.reduce((a, o) => a + D.group.counts[o], 0);
+  const peak = [...D.groupLuck].sort((a, b) => b.avg - a.avg || b.good - a.good)[0];
+  const low = [...D.groupLuck].sort((a, b) => a.avg - b.avg)[0];
+  const best = sorted[0], worst = sorted[sorted.length - 1];
+  return { result, D, people: D.people, pairs: D.pairs, sorted, best, worst, total, peak, low };
 }
-
-// 두 사람의 중심 오행 관계를 문장으로
-function relationText(a, b) {
-  const ea = a.dom, eb = b.dom, S = Saju.SANGSAENG, G = Saju.SANGGEUK;
-  const A = `${a.name}(${ea})`, B = `${b.name}(${eb})`;
-  if (ea === eb) return `둘 다 ${ea}(${INFO[ea].hanja}) 기운이 중심인 비화(比和) 관계입니다. 성향이 비슷해 공감이 빠르지만, 같은 방향으로만 쏠리기 쉽습니다.`;
-  if (S[ea] === eb) return `${A}가 ${B}를 생(生)하는 ${ea}생${eb} 흐름입니다. ${a.name}이(가) ${b.name}에게 힘을 실어 주는 관계입니다.`;
-  if (S[eb] === ea) return `${B}가 ${A}를 생(生)하는 ${eb}생${ea} 흐름입니다. ${b.name}이(가) ${a.name}에게 힘을 실어 주는 관계입니다.`;
-  if (G[ea] === eb) return `${A}가 ${B}를 극(剋)하는 ${ea}극${eb} 관계입니다. ${a.name}이(가) ${b.name}을(를) 다잡거나 자극하는 긴장이 있지만, 서로를 다듬어 주는 관계가 될 수도 있습니다.`;
-  return `${B}가 ${A}를 극(剋)하는 ${eb}극${ea} 관계입니다. ${b.name}이(가) ${a.name}을(를) 다잡거나 자극하는 긴장이 있지만, 서로를 다듬어 주는 관계가 될 수도 있습니다.`;
+function band(h) {
+  if (h >= 65) return { label: "잘 맞음", text: "서로 북돋는 흐름이 뚜렷한" };
+  if (h >= 35) return { label: "균형", text: "북돋는 흐름과 긴장이 섞인" };
+  return { label: "긴장", text: "서로 자극하고 부딪히는 힘이 큰" };
 }
+const pct = (v) => `${Math.round(v)}`;
+const hj = (e) => `${e}(${INFO[e].hanja})`;
 
-// ---------- 1. 요약 ----------
-function renderSummary(m) {
-  const avg = m.result.average_harmony, b = band(avg);
-  const best = m.sorted[0], worst = m.sorted[m.sorted.length - 1];
-  const hub = m.people.reduce((x, p) => (m.meanWith[p.name] > m.meanWith[x.name] ? p : x), m.people[0]);
-  const dom = m.result.dominant_oheng, missing = m.result.missing_oheng;
-  const gauge = el("div", { className: "gauge", role: "img", "aria-label": `그룹 평균 궁합도 ${avg} / 100` }, el("i", { style: `left:${avg}%` }));
-  const verdict = [
-    `이 그룹의 평균 궁합도는 ${avg}점으로 '${b.label}' — ${b.text}입니다.`,
-    `가장 잘 맞는 쌍은 ${best.a.name}·${best.b.name}(${best.h}점), 가장 긴장되는 쌍은 ${worst.a.name}·${worst.b.name}(${worst.h}점)입니다.`,
-    `다른 사람들과의 평균 궁합이 가장 높은 ${hub.name}(${m.meanWith[hub.name].toFixed(1)}점)이 그룹의 연결 고리 역할을 하기 좋습니다.`,
-    `그룹 전체로는 ${dom}(${INFO[dom].hanja}, ${INFO[dom].kw}) 기운이 가장 강하고` + (missing.length ? `, ${missing.join("·")} 기운은 아무에게도 없습니다.` : ", 다섯 오행이 모두 한 번 이상 나타납니다."),
+// 장 머리: 번호 · 제목 · 앞 장과 이어 주는 한 줄
+const CHAPTERS = [
+  ["ch1", "기운", "이 그룹이 가진 재료"],
+  ["ch2", "사람", "각자의 자리와 살(殺)"],
+  ["ch3", "구조", "셋 이상이 모여야 보이는 것"],
+  ["ch4", "관계", "구조가 1:1로 드러나는 방식"],
+  ["ch5", "시기", "언제 함께 잘 되는가"],
+  ["ch6", "정리", "한 흐름으로 다시 보기"],
+];
+function chapter(i, bridge, children) {
+  const [id, name, sub] = CHAPTERS[i];
+  return el("section", { className: "card chap", id }, [
+    el("div", { className: "chap-head" }, [
+      el("span", { className: "chap-no" }, String(i + 1)),
+      el("div", {}, [el("h2", {}, `${name} — ${sub}`), bridge ? el("p", { className: "bridge" }, bridge) : null]),
+    ]),
+    ...children,
+  ]);
+}
+function gaugeTile(k, v, sub) {
+  return el("div", { className: "tile" }, [
+    el("div", { className: "k" }, k),
+    el("div", { className: "v" }, [pct(v), el("small", {}, " / 100")]),
+    el("div", { className: "gauge", role: "img", "aria-label": `${k} ${pct(v)} / 100` }, el("i", { style: `left:${v}%` })),
+    el("div", { className: "gauge-scale" }, [el("span", {}, "0 긴장"), el("span", {}, "50"), el("span", {}, "잘 맞음 100")]),
+    el("div", { className: "s" }, sub),
+  ]);
+}
+function formText(f) { return f.kind === "삼형" ? f.text : `${hj(f.el)} 기운이 새로 생겨 그룹이 한 방향으로 모이는 힘`; }
+
+// ---------- 0. 요약 + 목차 ----------
+function renderHero(m) {
+  const { D, best, worst, peak } = m;
+  const g = D.group.score, b = band(g);
+  const posForms = D.forms.filter((f) => f.kind !== "삼형"), negForms = D.forms.filter((f) => f.kind === "삼형");
+  const structLine = posForms.length ? posForms.map((f) => f.name.split(" ")[0]).join(", ") : negForms.length ? negForms[0].name : "없음";
+  const nav = el("nav", { className: "toc", "aria-label": "분석 순서" }, CHAPTERS.map(([id, name], i) => el("a", { href: "#" + id }, `${i + 1} ${name}`)));
+  const lines = [
+    `${m.people.length}명의 그룹 궁합 지수는 ${pct(g)}점, ${b.text} 그룹입니다. 그룹 전체로는 ${hj(D.gdom)} 기운이 가장 강하고 ${hj(D.weakest)} 기운이 가장 약합니다.`,
+    posForms.length ? `특히 ${posForms.map((f) => f.name).join(", ")}이(가) 여러 사람의 글자로 완성됩니다 — 1:1로는 보이지 않고 이 사람들이 함께 있어야 생기는 힘입니다.` : negForms.length ? `${negForms[0].name}이(가) 완성되어, 함께 있을 때 부딪히는 힘이 생깁니다.` : "여러 사람이 모여 새로 완성되는 합(合)·형(刑) 구조는 없어서, 관계는 주로 1:1 궁합으로 결정됩니다.",
+    `가장 잘 맞는 쌍은 ${best.a.name}·${best.b.name}(${pct(best.score)}점), 가장 부딪히는 쌍은 ${worst.a.name}·${worst.b.name}(${pct(worst.score)}점)이고, 그룹이 함께 좋은 해는 ${peak.year}년(${peak.ganji}년)입니다.`,
   ];
   return el("section", { className: "card" }, [
     el("h2", {}, "한눈에 보기"),
     el("div", { className: "tiles" }, [
-      el("div", { className: "tile" }, [
-        el("div", { className: "k" }, "그룹 평균 궁합도"),
-        el("div", { className: "v" }, [String(avg), el("small", {}, " / 100")]),
-        gauge,
-        el("div", { className: "gauge-scale" }, [el("span", {}, "0 상극 우세"), el("span", {}, "50"), el("span", {}, "상생 우세 100")]),
-        el("div", { className: "s" }, b.label),
-      ]),
-      el("div", { className: "tile" }, [
-        el("div", { className: "k" }, "가장 잘 맞는 쌍"),
-        el("div", { className: "v" }, [String(best.h), el("small", {}, " 점")]),
-        el("div", { className: "s" }, `${best.a.name} · ${best.b.name}`),
-      ]),
-      el("div", { className: "tile" }, [
-        el("div", { className: "k" }, "가장 긴장되는 쌍"),
-        el("div", { className: "v" }, [String(worst.h), el("small", {}, " 점")]),
-        el("div", { className: "s" }, `${worst.a.name} · ${worst.b.name}`),
-      ]),
+      gaugeTile("그룹 궁합 지수", g, b.label),
+      el("div", { className: "tile" }, [el("div", { className: "k" }, "그룹을 묶는 구조"), el("div", { className: "v sm" }, structLine), el("div", { className: "s" }, posForms.length ? "여러 사람이 함께 완성하는 합(合)" : negForms.length ? "함께 있을 때 생기는 형(刑)" : "1:1 관계 중심")]),
+      el("div", { className: "tile" }, [el("div", { className: "k" }, "함께 잘 되는 해"), el("div", { className: "v" }, [String(peak.year), el("small", {}, ` ${peak.ganji}년`)]), el("div", { className: "s" }, `평균 ${pct(peak.avg)}점 · ${peak.good}명이 상승기`)]),
     ]),
-    ...verdict.map((t) => el("p", {}, t)),
+    ...lines.map((t) => el("p", {}, t)),
+    nav,
   ]);
 }
 
-// ---------- 2. 관계도 (네트워크) ----------
-function renderNetwork(m) {
+// ---------- 1. 기운: 오행 순환도 위에 사람을 올린 그림 ----------
+function renderCh1(m) {
+  const { D } = m, gc = D.group.counts;
+  const W = 400, H = 400, cx = 200, cy = 205, R = 132;
+  const P = Object.fromEntries(EL.map((e, i) => { const a = -Math.PI / 2 + (2 * Math.PI * i) / 5; return [e, [cx + R * Math.cos(a), cy + R * Math.sin(a), a]]; }));
+  const maxC = Math.max(1, ...EL.map((e) => gc[e]));
+  const rad = (e) => (gc[e] ? 12 + 34 * gc[e] / maxC : 14);
+  const root = svg("svg", { viewBox: `0 0 ${W} ${H}`, class: "viz", role: "img", "aria-label": "오행 순환도. 원 크기는 그룹 안 각 오행의 개수, 원 옆 이름은 그 오행이 중심인 사람." });
+  const defs = svg("defs");
+  for (const id of ["arS", "arG"]) {
+    const mk = svg("marker", { id, viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: "auto" });
+    mk.append(svg("path", { d: "M0 0L10 5L0 10z", fill: "currentColor", "fill-opacity": id === "arG" ? 0.55 : 0.85 }));
+    defs.append(mk);
+  }
+  root.append(defs);
+  const edge = (from, to, kind) => {
+    const [x1, y1] = P[from], [x2, y2] = P[to];
+    const dx = x2 - x1, dy = y2 - y1, d = Math.hypot(dx, dy), ux = dx / d, uy = dy / d;
+    const sx = x1 + ux * (rad(from) + 4), sy = y1 + uy * (rad(from) + 4), ex = x2 - ux * (rad(to) + 6), ey = y2 - uy * (rad(to) + 6);
+    if (kind === "s") {
+      const mx = (sx + ex) / 2, my = (sy + ey) / 2, ox = mx - cx, oy = my - cy, ol = Math.hypot(ox, oy);
+      root.append(svg("path", { d: `M${sx},${sy} Q${mx + (ox / ol) * 22},${my + (oy / ol) * 22} ${ex},${ey}`, fill: "none", stroke: "currentColor", "stroke-opacity": 0.7, "stroke-width": 2, "marker-end": "url(#arS)", "data-tip": `상생: ${from}생${to}`, tabindex: 0 }));
+    } else {
+      root.append(svg("line", { x1: sx, y1: sy, x2: ex, y2: ey, stroke: "currentColor", "stroke-opacity": 0.4, "stroke-width": 1.5, "stroke-dasharray": "5 4", "marker-end": "url(#arG)", "data-tip": `상극: ${from}극${to}`, tabindex: 0 }));
+    }
+  };
+  EL.forEach((e) => { edge(e, Saju.SANGSAENG[e], "s"); edge(e, Saju.SANGGEUK[e], "g"); });
+  for (const e of EL) {
+    const [x, y, a] = P[e], c = elColor(e), n = gc[e];
+    const who = m.people.filter((p) => p.dom === e).map((p) => p.name);
+    const g = svg("g", { "data-tip": `${hj(e)} ${n}개 — ${INFO[e].kw}\n${INFO[e].desc}` + (who.length ? `\n중심인 사람: ${who.join(", ")}` : ""), tabindex: 0 });
+    g.append(svg("circle", { cx: x, cy: y, r: rad(e), fill: n ? c : "var(--bg)", stroke: n ? "var(--bg)" : c, "stroke-width": n ? 3 : 2, "stroke-dasharray": n ? "" : "4 3" }));
+    const inside = n && rad(e) >= 22;
+    g.append(svg("text", { x, y: inside ? y + 6 : y + rad(e) + 17, "text-anchor": "middle", "font-size": 16, "font-weight": 700, fill: inside ? inkOn(c) : "currentColor" }, `${INFO[e].hanja}${n}`));
+    // 이 오행이 중심인 사람 이름을 원 바깥쪽에
+    if (who.length) {
+      const ox = Math.cos(a), oy = Math.sin(a), r0 = rad(e) + 10;
+      const lx = x + ox * r0, ly = y + oy * r0 + (oy > 0.3 ? 14 : oy < -0.3 ? -4 - 15 * (who.length - 1) : 5 - 7 * (who.length - 1));
+      const anchor = Math.abs(ox) < 0.3 ? "middle" : ox > 0 ? "start" : "end";
+      who.forEach((nm, k) => g.append(svg("text", { x: lx + (Math.abs(ox) < 0.3 ? 0 : ox > 0 ? 4 : -4), y: ly + 15 * k, "text-anchor": anchor, "font-size": 13, "font-weight": 600, fill: "currentColor" }, short(nm, 6))));
+    }
+    root.append(g);
+  }
+  const even = m.total / 5;
+  const bars = EL.map((e) => el("div", { className: "bar-row" }, [
+    el("span", {}, `${e} ${INFO[e].hanja}`),
+    el("div", { className: "bar-track", "data-tip": `${hj(e)} ${gc[e]}개 · ${Math.round((100 * gc[e]) / m.total)}%`, tabindex: 0 }, [
+      el("div", { className: "bar-fill", style: `width:${(100 * gc[e]) / maxC}%;background:${elColor(e)}` }),
+      el("div", { className: "bar-ref", style: `left:${(100 * even) / maxC}%` }),
+    ]),
+    el("span", { className: "bar-num" }, `${gc[e]}개 · ${Math.round((100 * gc[e]) / m.total)}%`),
+  ]));
+  const missing = EL.filter((e) => !gc[e]);
+  return chapter(0, "모든 이야기의 출발점입니다. 그룹 전체의 여덟 글자를 다섯 기운으로 나누면, 이 그룹이 어떤 재료로 이루어졌는지 보입니다.", [
+    el("div", { className: "two" }, [
+      root,
+      el("div", {}, [
+        el("p", {}, [el("b", {}, "그림 읽는 법. "), "원 크기는 그룹 안 그 기운의 개수, 원 옆 이름은 그 기운이 중심인 사람입니다. 바깥 실선은 상생(목→화→토→금→수→목), 안쪽 점선은 상극입니다."]),
+        el("p", {}, `가장 강한 ${hj(D.gdom)}: ${INFO[D.gdom].desc}. 이 기운이 그룹의 기본 분위기를 만듭니다.`),
+        el("p", {}, missing.length ? `${missing.map(hj).join("·")} 기운은 아무에게도 없습니다 — 순환의 고리가 끊긴 곳이라, 그 역할(${missing.map((e) => INFO[e].kw).join(", ")})을 의식적으로 챙겨야 합니다.` : `가장 약한 ${hj(D.weakest)} 기운(${INFO[D.weakest].kw})이 그룹의 빈틈입니다. 다음 장에서 이 빈틈을 누가 메우는지 봅니다.`),
+        el("div", { className: "bars", style: "margin-top:10px" }, bars),
+        el("p", { className: "note" }, `세로선 = 다섯 기운이 똑같이 나뉠 때(${even.toFixed(1)}개)`),
+      ]),
+    ]),
+  ]);
+}
+
+// ---------- 2. 사람: 역할 · 강약 · 필요한 기운 · 신살 ----------
+function renderCh2(m) {
+  const { D } = m;
+  const legend = el("div", { className: "legend" }, STACK_ORDER.map((e) => el("span", {}, [el("i", { className: "sw", style: `background:${elColor(e)}` }), `${e} ${INFO[e].hanja}`])));
+  const cards = m.people.map((p) => {
+    const chips = p.pillars.map((pl, i) => {
+      const ge = Saju.CHEONGAN_OHENG[pl[0]], je = Saju.JIJI_OHENG[pl[1]];
+      const chip = (ch, e, role) => { const c = elColor(e); return el("div", { className: "chip", style: `background:${c};color:${inkOn(c)}`, "data-tip": `${PILLAR_LABELS[i][0]} ${role} '${ch}' → ${hj(e)}`, tabindex: 0 }, [ch, el("small", {}, e)]); };
+      return el("div", {}, [el("div", { className: "lbl" }, PILLAR_LABELS[i][0]), el("div", { style: "display:grid;gap:4px;margin:4px 0" }, [chip(pl[0], ge, "천간"), chip(pl[1], je, "지지")])]);
+    });
+    const stack = el("div", { className: "stack", role: "img", "aria-label": EL.map((e) => `${e} ${p.counts[e]}`).join(", ") },
+      STACK_ORDER.filter((e) => p.counts[e] > 0).map((e) => el("div", { style: `flex:${p.counts[e]};background:${elColor(e)}`, "data-tip": `${hj(e)} ${p.counts[e]}개 / 8`, tabindex: 0 })));
+    const roles = D.roles[p.name];
+    const strengthPct = Math.round(p.ratio * 100);
+    return el("div", { className: "person" }, [
+      el("h4", {}, [el("span", {}, p.name), el("span", { className: "role" }, roles[0].k)]),
+      el("div", { className: "pillars" }, chips),
+      stack,
+      el("div", { className: "kv" }, [
+        el("span", { className: "kk" }, "일간"), el("span", {}, `${p.dayGan}(${p.dayEl}) · ${p.strong ? "신강(身强)" : "신약(身弱)"}`),
+        el("span", { className: "kk" }, "강약"),
+        el("span", { className: "meter1", "data-tip": `나를 돕는 기운(같은 오행·나를 생하는 오행) ${strengthPct}%\n50% 이상이면 신강`, tabindex: 0 }, [el("i", { style: `width:${strengthPct}%` }), el("b", { style: "left:50%" })]),
+        el("span", { className: "kk" }, "필요한 기운"),
+        el("span", {}, p.fav.map((e, k) => el("span", { className: "elchip", style: `border-color:${elColor(e)}`, "data-tip": `${hj(e)} ${k === 0 ? "— 가장 필요 (지금 가장 부족함)" : ""}\n${INFO[e].kw}`, tabindex: 0 }, [el("i", { className: "sw", style: `background:${elColor(e)}` }), INFO[e].hanja]))),
+      ]),
+      el("div", { className: "badges" }, [
+        ...roles.slice(1).map((r) => el("span", { className: "badge", "data-tip": r.t, tabindex: 0 }, r.k)),
+        ...p.sal.map((s) => el("span", { className: "badge sal", "data-tip": `${s.key}(${SajuDeep.SAL_INFO[s.key].hanja}) — ${s.where.join("·")}\n${SajuDeep.SAL_INFO[s.key].text}`, tabindex: 0 }, `${s.key}살`.replace("귀인살", "귀인").replace("문창살", "문창귀인"))),
+      ]),
+      el("p", { className: "desc" }, `${roles[0].t}. ${p.strong ? "스스로의 힘이 넉넉해 쏟아낼 곳(" + p.fav.map((e) => e).join("·") + ")이 필요합니다." : "힘을 보태 줄 기운(" + p.fav.join("·") + ")이 곁에 있을 때 잘 풀립니다."}`),
+    ]);
+  });
+  // 그룹 안에서 겹치는 살
+  const salLines = Object.entries(D.salCount).sort((a, b) => b[1].length - a[1].length).filter(([, v]) => v.length >= 2)
+    .map(([k, v]) => `${k}(${SajuDeep.SAL_INFO[k].hanja}) ${v.length}명(${v.join(", ")}) — ${SajuDeep.SAL_INFO[k].text}`);
+  const filler = m.people.filter((p) => p.fav.includes(D.weakest));
+  return chapter(1, `1장의 재료를 누가 쥐고 있는지 봅니다. 각자의 중심 기운이 그룹의 중심인 ${hj(D.gdom)}과 어떤 관계인지가 그 사람의 '자리'가 됩니다.`, [
+    legend,
+    el("div", { className: "people" }, cards),
+    el("h3", {}, "그룹에 겹쳐 있는 살(殺)"),
+    salLines.length ? el("ul", { className: "plain" }, salLines.map((t) => el("li", {}, t))) : el("p", { className: "lede" }, "두 명 이상에게 겹치는 신살은 없습니다. 각자의 살이 개인 성향으로만 작용합니다."),
+    el("p", { className: "lede" }, `빈틈 메우기: 그룹에서 가장 약한 ${hj(D.weakest)}은(는) ${filler.length ? filler.map((p) => p.name).join(", ") + "에게 '필요한 기운'이기도 해서, 이 빈틈이 채워지는 시기(5장)에 이 사람들이 함께 살아납니다." : "누구에게도 꼭 필요한 기운은 아니라 큰 약점으로 작용하지는 않습니다."}`),
+  ]);
+}
+
+// ---------- 3. 구조: 3인 이상 ----------
+function branchChip(b, who) {
+  const e = Saju.JIJI_OHENG[b], c = elColor(e);
+  return el("div", { className: "fb" }, [
+    el("div", { className: "chip", style: `background:${c};color:${inkOn(c)}` }, [b, el("small", {}, e)]),
+    el("div", { className: "fwho" }, who.map((n) => short(n, 5)).join("\n")),
+  ]);
+}
+function renderCh3(m) {
+  const { D } = m;
+  const forms = D.forms.map((f) => {
+    const res = f.kind === "삼형" ? el("div", { className: "fres tense" }, "형(刑)") : el("div", { className: "fres", style: `background:${elColor(f.el)};color:${inkOn(elColor(f.el))}` }, `${INFO[f.el].hanja}局`);
+    return el("div", { className: "form" }, [
+      el("div", { className: "frow" }, [...f.set.map((b, k) => branchChip(b, f.who[k])), el("div", { className: "farrow" }, "→"), res]),
+      el("div", {}, [el("b", {}, f.name), el("p", { className: "lede", style: "margin:2px 0 0" }, formText(f))]),
+    ]);
+  });
+  const trioCard = (t, label) => el("div", { className: "tile" }, [
+    el("div", { className: "k" }, label),
+    el("div", { className: "v" }, [pct(t.score), el("small", {}, " 점")]),
+    el("div", { className: "s" }, t.names.join(" · ")),
+    el("div", { className: "note", style: "margin-top:6px" }, [
+      `쌍 점수 ${t.pairs.map((p) => pct(p.score)).join(" / ")}`,
+      t.forms.length ? ` · ${t.forms.map((f) => f.name.split(" ")[0] + (f.kind === "삼형" ? " 형" : " 합")).join(", ")}` : "",
+      t.cover === 5 ? " · 다섯 기운이 모두 있음" : "",
+    ]),
+  ]);
+  const n = m.people.length, trios = D.trios;
+  const body = [
+    el("p", {}, "합(合)과 형(刑) 가운데는 세 글자가 모여야 완성되는 것이 있습니다. 한 사람의 사주만 봐서는 없던 힘이, 이 사람들이 함께 있을 때 새로 생깁니다. 아래는 각자의 연지(띠)와 일지가 모여 완성되는 구조입니다."),
+    forms.length ? el("div", { className: "forms" }, forms) : el("p", { className: "lede" }, "이 그룹에서는 세 글자가 모여 완성되는 합·형 구조가 없습니다. 그래서 그룹의 분위기는 다음 장의 1:1 관계들이 합쳐진 결과에 가깝습니다."),
+  ];
+  if (n >= 4) {
+    body.push(el("h3", {}, "3인 조합"));
+    body.push(el("p", { className: "lede" }, `${n}명에서 나올 수 있는 3인 조합 ${trios.length}개를 모두 비교했습니다. 세 쌍의 궁합에 셋이 함께 완성하는 합·형, 다섯 기운을 모두 갖췄는지를 더해 점수를 냅니다.`));
+    body.push(el("div", { className: "tiles" }, [trioCard(trios[0], "가장 잘 맞는 3인"), trioCard(trios[trios.length - 1], "가장 부딪히는 3인")]));
+    // 모든 3인 조합 점수 띠
+    const strip = el("div", { className: "strip", role: "img", "aria-label": "모든 3인 조합 점수" }, trios.map((t) => el("i", { style: `left:${t.score}%;background:${harmonyColor(t.score)}`, "data-tip": `${t.names.join(" · ")}\n${pct(t.score)}점`, tabindex: 0 })));
+    body.push(el("div", {}, [strip, el("div", { className: "gauge-scale" }, [el("span", {}, "0"), el("span", {}, "50"), el("span", {}, "100")])]));
+  } else {
+    body.push(el("p", { className: "lede" }, `3명이라 이 그룹 자체가 하나의 3인 조합입니다 — 그룹 궁합 지수 ${pct(D.group.score)}점.`));
+  }
+  return chapter(2, "2장에서 본 개인의 글자들이 서로 만나면 1:1 궁합으로는 보이지 않는 구조가 생깁니다. 집단 사주의 핵심입니다.", body);
+}
+
+// ---------- 4. 관계 ----------
+function partBars(pr) {
+  return el("div", { className: "parts" }, pr.parts.map((x) => el("div", { className: "part", "data-tip": `${x.k}: ${x.t}\n기여 ${x.v >= 0 ? "+" : ""}${x.v.toFixed(2)}`, tabindex: 0 }, [
+    el("span", { className: "pk" }, x.k),
+    el("span", { className: "ptrack" }, [el("b", {}), el("i", { style: `${x.v >= 0 ? "left:50%" : `left:${50 - Math.min(50, Math.abs(x.v) * 50)}%`};width:${Math.min(50, Math.abs(x.v) * 50)}%;background:var(${x.v >= 0 ? "--h-pos" : "--h-neg"})` })]),
+  ])));
+}
+function renderCh4(m) {
   const W = 560, H = 400, cx = W / 2, cy = H / 2, R = Math.min(150, 70 + m.people.length * 12);
   const pos = {};
-  m.people.forEach((p, i) => {
-    const ang = -Math.PI / 2 + (2 * Math.PI * i) / m.people.length;
-    pos[p.name] = [cx + R * Math.cos(ang), cy + R * Math.sin(ang), ang];
-  });
-  const root = svg("svg", { viewBox: `0 0 ${W} ${H}`, class: "viz", role: "img", "aria-label": "사람 사이의 궁합 관계도. 선이 굵고 청록색일수록 상생, 굵고 주황색일수록 상극이 강합니다." });
-  const best = m.sorted[0], worst = m.sorted[m.sorted.length - 1];
-  // 선 굵기: 이 그룹 안에서 가장 약한 관계 = 1.5px, 가장 센 관계 = 14px (상대 비교가 눈에 띄도록)
-  const strength = (pr) => Math.abs(pr.h - 50);
-  const sMin = Math.min(...m.pairs.map(strength)), sMax = Math.max(...m.pairs.map(strength));
-  const lineW = (pr) => sMax - sMin < 1 ? 5 : 2 + 12 * (strength(pr) - sMin) / (sMax - sMin);
-  for (const pr of [...m.pairs].sort((a, b) => strength(a) - strength(b))) {   // 굵은 선이 위에 오도록
-    const [x1, y1] = pos[pr.a.name], [x2, y2] = pos[pr.b.name];
-    const w = lineW(pr);
-    const t = `${pr.a.name} · ${pr.b.name}\n궁합도 ${pr.h} (${band(pr.h).label})\n상생 연결 ${pr.s} · 상극 연결 ${pr.g}`;
-    root.append(svg("line", { x1, y1, x2, y2, stroke: harmonyColor(pr.h), "stroke-width": w, "stroke-linecap": "round", "stroke-opacity": 0.75 + 0.25 * (w - 1.5) / 12.5 }));
-    root.append(svg("line", { x1, y1, x2, y2, stroke: "transparent", "stroke-width": 16, "data-tip": t, tabindex: 0, style: "cursor:pointer" }));
+  m.people.forEach((p, i) => { const ang = -Math.PI / 2 + (2 * Math.PI * i) / m.people.length; pos[p.name] = [cx + R * Math.cos(ang), cy + R * Math.sin(ang), ang]; });
+  const root = svg("svg", { viewBox: `0 0 ${W} ${H}`, class: "viz", role: "img", "aria-label": "관계도. 선이 굵을수록 관계가 강하고, 청록은 잘 맞음, 주황은 부딪힘." });
+  const strength = (pr) => Math.abs(pr.score - 50);
+  for (const pr of [...m.pairs].sort((a, b) => strength(a) - strength(b))) {
+    const [x1, y1] = pos[pr.a.name], [x2, y2] = pos[pr.b.name], w = 1.5 + 13 * strength(pr) / 50;
+    root.append(svg("line", { x1, y1, x2, y2, stroke: harmonyColor(pr.score), "stroke-width": w, "stroke-linecap": "round", "stroke-opacity": 0.8 + 0.2 * strength(pr) / 50 }));
+    root.append(svg("line", { x1, y1, x2, y2, stroke: "transparent", "stroke-width": 16, "data-tip": `${pr.a.name} · ${pr.b.name}\n${pct(pr.score)}점 (${band(pr.score).label})\n` + pr.parts.map((x) => `${x.k} ${x.v >= 0 ? "+" : ""}${x.v.toFixed(2)}`).join("\n"), tabindex: 0, style: "cursor:pointer" }));
   }
-  for (const pr of [best, worst]) {   // 선택적 직접 라벨: 최고·최저 쌍만
-    if (pr === worst && worst === best) continue;
-    const [x1, y1] = pos[pr.a.name], [x2, y2] = pos[pr.b.name];
-    const mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
-    root.append(svg("rect", { x: mx - 20, y: my - 11, width: 40, height: 22, rx: 6, fill: "var(--bg)", stroke: harmonyColor(pr.h), "stroke-width": 1.5 }));
-    root.append(svg("text", { x: mx, y: my + 5, "text-anchor": "middle", "font-size": 13, "font-weight": 700, fill: "currentColor" }, String(pr.h)));
+  for (const pr of [m.best, m.worst]) {
+    if (pr === m.worst && m.worst === m.best) continue;
+    const [x1, y1] = pos[pr.a.name], [x2, y2] = pos[pr.b.name], mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+    root.append(svg("rect", { x: mx - 18, y: my - 11, width: 36, height: 22, rx: 6, fill: "var(--bg)", stroke: harmonyColor(pr.score), "stroke-width": 1.5 }));
+    root.append(svg("text", { x: mx, y: my + 5, "text-anchor": "middle", "font-size": 13, "font-weight": 700, fill: "currentColor" }, pct(pr.score)));
   }
   for (const p of m.people) {
     const [x, y, ang] = pos[p.name], c = elColor(p.dom);
-    const g = svg("g", { "data-tip": `${p.name}\n중심 오행: ${p.dom}(${INFO[p.dom].hanja}) — ${INFO[p.dom].kw}\n다른 사람들과 평균 ${m.meanWith[p.name].toFixed(1)}점`, tabindex: 0 });
+    const g = svg("g", { "data-tip": `${p.name} — ${m.D.roles[p.name][0].k}\n다른 사람들과 평균 ${m.D.mean[p.name].toFixed(1)}점`, tabindex: 0 });
     g.append(svg("circle", { cx: x, cy: y, r: 24, fill: c, stroke: "var(--bg)", "stroke-width": 3 }));
     g.append(svg("text", { x, y: y + 6, "text-anchor": "middle", "font-size": 17, "font-weight": 700, fill: inkOn(c) }, INFO[p.dom].hanja));
     const lx = x + 40 * Math.cos(ang), ly = y + 40 * Math.sin(ang) + 5;
@@ -373,173 +580,113 @@ function renderNetwork(m) {
     root.append(g);
   }
   const legend = el("div", { className: "legend" }, [
-    el("span", {}, [el("i", { className: "hbar" }), "선 색: 상극(주황) ↔ 상생(청록)"]),
-    el("span", {}, "선 굵기: 이 그룹 안에서 관계가 셀수록 굵게"),
-    el("span", {}, "원 안의 글자: 그 사람의 중심 오행"),
+    el("span", {}, [el("i", { className: "hbar" }), "부딪힘(주황) ↔ 잘 맞음(청록)"]),
+    el("span", {}, "선 굵기: 50점에서 멀수록 굵게"),
+    el("span", {}, "원 안: 중심 오행"),
   ]);
-  return el("section", { className: "card" }, [
-    el("h2", {}, "관계도"),
-    el("p", { className: "lede" }, "사람 사이의 선이 궁합을 나타냅니다. 선에 마우스를 올리거나 탭하면 점수가 보입니다. 숫자는 가장 잘 맞는 쌍과 가장 긴장되는 쌍입니다."),
-    legend, root,
+  const show = m.sorted.length > 5 ? [...m.sorted.slice(0, 3), ...m.sorted.slice(-2)] : m.sorted;
+  const item = (pr) => el("li", {}, [
+    el("div", { className: "head" }, [el("span", {}, `${pr.a.name} · ${pr.b.name}`), el("span", {}, `${pct(pr.score)}점 · ${band(pr.score).label}`)]),
+    partBars(pr),
+    el("p", {}, pairStory(pr)),
   ]);
-}
-
-// ---------- 3. 오행 순환도 ----------
-function renderCycle(m) {
-  const W = 360, H = 360, cx = 180, cy = 186, R = 128;
-  const P = Object.fromEntries(EL.map((e, i) => { const a = -Math.PI / 2 + (2 * Math.PI * i) / 5; return [e, [cx + R * Math.cos(a), cy + R * Math.sin(a)]]; }));
-  const maxC = Math.max(1, ...EL.map((e) => m.result.group_oheng[e]));
-  // 원 크기: 개수에 정비례(반지름), 가장 많은 오행 = 46px, 없는 오행 = 점선 빈 원 14px
-  const rad = (e) => { const n = m.result.group_oheng[e]; return n ? 12 + 34 * n / maxC : 14; };
-  const root = svg("svg", { viewBox: `0 0 ${W} ${H}`, class: "viz", role: "img", "aria-label": "오행 순환도. 바깥 실선 화살표는 상생(목→화→토→금→수→목), 안쪽 점선 화살표는 상극(목→토→수→화→금→목). 원 크기는 그룹 안에서 각 오행이 나타난 횟수." });
-  const defs = svg("defs");
-  for (const [id, col] of [["arS", "currentColor"], ["arG", "currentColor"]]) {
-    const mk = svg("marker", { id, viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: "auto" });
-    mk.append(svg("path", { d: "M0 0L10 5L0 10z", fill: col, "fill-opacity": id === "arG" ? 0.55 : 0.85 }));
-    defs.append(mk);
-  }
-  root.append(defs);
-  const edge = (from, to, kind) => {
-    const [x1, y1] = P[from], [x2, y2] = P[to];
-    const dx = x2 - x1, dy = y2 - y1, d = Math.hypot(dx, dy), ux = dx / d, uy = dy / d;
-    const sx = x1 + ux * (rad(from) + 4), sy = y1 + uy * (rad(from) + 4), ex = x2 - ux * (rad(to) + 6), ey = y2 - uy * (rad(to) + 6);
-    if (kind === "s") {   // 상생: 바깥으로 살짝 휜 실선
-      const mx = (sx + ex) / 2, my = (sy + ey) / 2, ox = mx - cx, oy = my - cy, ol = Math.hypot(ox, oy);
-      const qx = mx + (ox / ol) * 22, qy = my + (oy / ol) * 22;
-      root.append(svg("path", { d: `M${sx},${sy} Q${qx},${qy} ${ex},${ey}`, fill: "none", stroke: "currentColor", "stroke-opacity": 0.7, "stroke-width": 2, "marker-end": "url(#arS)", "data-tip": `상생: ${from}생${to} — ${from}(${INFO[from].hanja})이 ${to}(${INFO[to].hanja})를 낳고 북돋움`, tabindex: 0 }));
-    } else {
-      root.append(svg("line", { x1: sx, y1: sy, x2: ex, y2: ey, stroke: "currentColor", "stroke-opacity": 0.4, "stroke-width": 1.5, "stroke-dasharray": "5 4", "marker-end": "url(#arG)", "data-tip": `상극: ${from}극${to} — ${from}(${INFO[from].hanja})이 ${to}(${INFO[to].hanja})를 누르고 다잡음`, tabindex: 0 }));
-    }
-  };
-  EL.forEach((e) => { edge(e, Saju.SANGSAENG[e], "s"); edge(e, Saju.SANGGEUK[e], "g"); });
-  for (const e of EL) {
-    const [x, y] = P[e], c = elColor(e), n = m.result.group_oheng[e];
-    const g = svg("g", { "data-tip": `${e}(${INFO[e].hanja}) ${n}개 — ${INFO[e].kw}\n${INFO[e].desc}`, tabindex: 0 });
-    g.append(svg("circle", { cx: x, cy: y, r: rad(e), fill: n ? c : "var(--bg)", stroke: n ? "var(--bg)" : c, "stroke-width": n ? 3 : 2, "stroke-dasharray": n ? "" : "4 3" }));
-    const inside = n && rad(e) >= 22;   // 작은 원은 글자를 원 아래에 적음
-    g.append(svg("text", { x, y: inside ? y + 6 : y + rad(e) + 17, "text-anchor": "middle", "font-size": 16, "font-weight": 700, fill: inside ? inkOn(c) : "currentColor" }, `${INFO[e].hanja}${n}`));
-    root.append(g);
-  }
-  const counts = EL.map((e) => `${e} ${m.result.group_oheng[e]}`).join(" · ");
-  return el("section", { className: "card" }, [
-    el("h2", {}, "오행 순환도"),
-    el("div", { className: "two" }, [
-      root,
-      el("div", {}, [
-        el("p", {}, "사주를 이루는 여덟 글자는 각각 목(木)·화(火)·토(土)·금(金)·수(水) 다섯 기운 중 하나에 속합니다. 다섯 기운은 두 가지 방식으로 이어집니다."),
-        el("p", {}, [el("b", {}, "상생(相生) — 바깥 실선. "), "나무가 불을 키우고(목생화), 불이 재를 남겨 흙이 되고(화생토), 흙에서 쇠가 나고(토생금), 쇠에 물이 맺히고(금생수), 물이 나무를 기릅니다(수생목)."]),
-        el("p", {}, [el("b", {}, "상극(相剋) — 안쪽 점선. "), "나무는 흙을 뚫고(목극토), 흙은 물을 막고(토극수), 물은 불을 끄고(수극화), 불은 쇠를 녹이고(화극금), 쇠는 나무를 벱니다(금극목)."]),
-        el("p", { className: "lede" }, `원 크기는 이 그룹 ${m.people.length}명의 글자 ${m.total}개 가운데 각 기운이 나온 횟수입니다 (${counts}). 점선 테두리의 빈 원은 아무에게도 없는 기운입니다.`),
-      ]),
-    ]),
-  ]);
-}
-
-// ---------- 4. 그룹 오행 분포 ----------
-function renderDistribution(m) {
-  const g = m.result.group_oheng, maxC = Math.max(1, ...EL.map((e) => g[e])), even = m.total / 5;
-  const rows = EL.map((e) => el("div", { className: "bar-row" }, [
-    el("span", {}, `${e} ${INFO[e].hanja}`),
-    el("div", { className: "bar-track", "data-tip": `${e}(${INFO[e].hanja}) ${g[e]}개 · ${Math.round((100 * g[e]) / m.total)}%\n${INFO[e].desc}`, tabindex: 0 }, [
-      el("div", { className: "bar-fill", style: `width:${(100 * g[e]) / maxC}%;background:${elColor(e)}` }),
-      el("div", { className: "bar-ref", style: `left:${(100 * even) / maxC}%` }),
-    ]),
-    el("span", { className: "bar-num" }, `${g[e]}개 · ${Math.round((100 * g[e]) / m.total)}%`),
-  ]));
-  const dom = m.result.dominant_oheng, missing = m.result.missing_oheng;
-  const low = EL.filter((e) => g[e] > 0 && g[e] < even * 0.5);
-  const text = [
-    `가장 강한 기운은 ${dom}(${INFO[dom].hanja})입니다. ${INFO[dom].desc}이 그룹 전체의 분위기를 이끌기 쉽습니다.`,
-    ...missing.map((e) => `${e}(${INFO[e].hanja}, ${INFO[e].kw}) 기운은 아무에게도 없습니다. ${INFO[e].desc.split(" — ")[1]}을 의식적으로 챙겨 줄 사람이 있으면 균형이 맞춰집니다.`),
-    ...low.map((e) => `${e}(${INFO[e].hanja}) 기운은 고르게 나뉠 때보다 적습니다.`),
-  ];
-  return el("section", { className: "card" }, [
-    el("h2", {}, "그룹 오행 분포"),
-    el("p", { className: "lede" }, `모든 사람의 여덟 글자를 합친 ${m.total}개 글자의 오행 분포입니다. 세로선은 다섯 기운이 똑같이 나뉠 때의 값(${even.toFixed(1)}개)입니다.`),
-    el("div", { className: "bars" }, rows),
-    el("div", { style: "margin-top:14px" }, text.map((t) => el("p", {}, t))),
-  ]);
-}
-
-// ---------- 5. 개인별 사주 ----------
-function renderPeople(m) {
-  const legend = el("div", { className: "legend" }, STACK_ORDER.map((e) => el("span", {}, [el("i", { className: "sw", style: `background:${elColor(e)}` }), `${e} ${INFO[e].hanja}`])));
-  const cards = m.people.map((p) => {
-    const chips = p.pillars.map((pl, i) => {
-      const ge = Saju.CHEONGAN_OHENG[pl[0]], je = Saju.JIJI_OHENG[pl[1]];
-      const chip = (ch, e, role) => { const c = elColor(e); return el("div", { className: "chip", style: `background:${c};color:${inkOn(c)}`, "data-tip": `${PILLAR_LABELS[i][0]} ${role} '${ch}' → ${e}(${INFO[e].hanja})`, tabindex: 0 }, [ch, el("small", {}, e)]); };
-      return el("div", {}, [
-        el("div", { className: "lbl" }, PILLAR_LABELS[i][0]),
-        el("div", { style: "display:grid;gap:4px;margin:4px 0" }, [chip(pl[0], ge, "천간"), chip(pl[1], je, "지지")]),
-        el("div", { className: "lbl" }, PILLAR_LABELS[i][1]),
-      ]);
-    });
-    const stack = el("div", { className: "stack", role: "img", "aria-label": EL.map((e) => `${e} ${p.counts[e]}`).join(", ") },
-      STACK_ORDER.filter((e) => p.counts[e] > 0).map((e) => el("div", { style: `flex:${p.counts[e]};background:${elColor(e)}`, "data-tip": `${e}(${INFO[e].hanja}) ${p.counts[e]}개 / 8`, tabindex: 0 })));
-    const counts = EL.map((e) => `${e}${p.counts[e]}`).join(" ");
-    const dayEl = Saju.CHEONGAN_OHENG[p.dayGan];
-    return el("div", { className: "person" }, [
-      el("h4", {}, [el("span", {}, p.name), el("span", { className: "lbl", style: "font-weight:400;color:var(--muted)" }, counts)]),
-      el("div", { className: "pillars" }, chips),
-      stack,
-      el("p", { className: "desc" }, `중심 오행은 ${p.dom}(${INFO[p.dom].hanja}): ${INFO[p.dom].desc}. 일간(日干, '나'를 뜻하는 일주의 윗글자)은 ${p.dayGan}(${dayEl})입니다.`),
-    ]);
-  });
-  return el("section", { className: "card" }, [
-    el("h2", {}, "개인별 사주"),
-    el("p", { className: "lede" }, "각 기둥(柱)은 위 글자인 천간(天干)과 아래 글자인 지지(地支)로 이루어지고, 네 기둥의 여덟 글자가 그 사람의 오행 구성입니다. 아래 막대는 여덟 글자의 오행 비율입니다."),
-    legend,
-    el("div", { className: "people" }, cards),
-  ]);
-}
-
-// ---------- 6. 1:1 궁합 ----------
-function renderPairs(m) {
-  const names = m.people.map((p) => p.name);
-  const H = {};
-  for (const pr of m.pairs) { H[pr.a.name + "\u0000" + pr.b.name] = pr; H[pr.b.name + "\u0000" + pr.a.name] = pr; }
-  const head = el("tr", {}, [el("th", {}), ...names.map((n) => el("th", { title: n }, short(n, 4)))]);
-  const body = names.map((r) => el("tr", {}, [
-    el("th", { className: "rowh", title: r }, short(r, 5)),
-    ...names.map((c) => {
+  const names = m.people.map((p) => p.name), Hm = {};
+  for (const pr of m.pairs) { Hm[pr.a.name + "\u0000" + pr.b.name] = pr; Hm[pr.b.name + "\u0000" + pr.a.name] = pr; }
+  const matrix = el("table", { className: "matrix" }, [
+    el("thead", {}, el("tr", {}, [el("th", {}), ...names.map((n) => el("th", { title: n }, short(n, 4)))])),
+    el("tbody", {}, names.map((r) => el("tr", {}, [el("th", { className: "rowh", title: r }, short(r, 5)), ...names.map((c) => {
       if (r === c) return el("td", { style: "color:var(--muted)" }, "—");
-      const pr = H[r + "\u0000" + c], bg = harmonyColor(pr.h);
-      return el("td", { className: "cell", style: `background:${bg};color:${inkOn(bg)}`, "data-tip": `${r} · ${c}\n궁합도 ${pr.h} (${band(pr.h).label})\n상생 ${pr.s} · 상극 ${pr.g}`, tabindex: 0 }, String(Math.round(pr.h)));
-    }),
-  ]));
-  const list = m.sorted.map((pr) => {
-    const tot = pr.s + pr.g || 1;
-    return el("li", {}, [
-      el("div", { className: "head" }, [el("span", {}, `${pr.a.name} · ${pr.b.name}`), el("span", {}, `${pr.h}점 · ${band(pr.h).label}`)]),
-      el("div", { className: "meter", role: "img", "aria-label": `상생 ${pr.s}, 상극 ${pr.g}` }, [
-        el("div", { style: `flex:${pr.s / tot};background:var(--h-pos)`, "data-tip": `상생 연결 ${pr.s}`, tabindex: 0 }),
-        el("div", { style: `flex:${pr.g / tot};background:var(--h-neg)`, "data-tip": `상극 연결 ${pr.g}`, tabindex: 0 }),
-      ]),
-      el("p", {}, `상생 ${pr.s} · 상극 ${pr.g}. ` + relationText(pr.a, pr.b)),
+      const pr = Hm[r + "\u0000" + c], bg = harmonyColor(pr.score);
+      return el("td", { className: "cell", style: `background:${bg};color:${inkOn(bg)}`, "data-tip": `${r} · ${c}\n${pct(pr.score)}점`, tabindex: 0 }, pct(pr.score));
+    })]))),
+  ]);
+  const rest = m.sorted.filter((p) => !show.includes(p));
+  return chapter(3, "3장의 구조가 실제 사람 사이에서 어떻게 드러나는지 봅니다. 쌍 점수는 오행의 흐름, 서로 필요한 기운을 채워 주는지, 일간·일지의 합과 충을 합친 값입니다.", [
+    legend, root,
+    el("h3", {}, m.sorted.length > 5 ? "가장 잘 맞는 3쌍 · 가장 부딪히는 2쌍" : "쌍별 해설"),
+    el("p", { className: "lede" }, "막대는 점수를 만든 요소입니다. 가운데에서 오른쪽(청록)은 점수를 올린 것, 왼쪽(주황)은 내린 것입니다."),
+    el("ul", { className: "pairs" }, show.map(item)),
+    el("details", {}, [el("summary", {}, "모든 쌍 보기 (표)"), el("div", { className: "scroll" }, matrix), rest.length ? el("ul", { className: "pairs" }, rest.map(item)) : null]),
+  ]);
+}
+function pairStory(pr) {
+  const say = (x) => {
+    if (x.k === "오행 흐름") return x.v > 0 ? "오행이 서로 북돋는 흐름" : "오행이 서로 누르는 흐름";
+    if (x.k === "서로 채워 줌") return x.v > 0 ? "서로에게 필요한 기운을 가짐" : "서로 부담이 되는 기운이 많음";
+    if (x.k === "그 밖의 합·충") return x.v > 0 ? "다른 기둥끼리 합(合)이 많음" : "다른 기둥끼리 충(沖)이 많음";
+    return x.t;
+  };
+  const up = pr.parts.filter((x) => x.v >= 0.15).sort((a, b) => b.v - a.v).slice(0, 2).map(say);
+  const down = pr.parts.filter((x) => x.v <= -0.15).sort((a, b) => a.v - b.v).slice(0, 2).map(say);
+  const fillA = pr.b.fav.includes(pr.a.dom), fillB = pr.a.fav.includes(pr.b.dom);
+  const fill = fillA && fillB ? " 서로가 서로에게 필요한 기운을 가진 사이입니다." : fillA ? ` ${pr.a.name}이(가) ${pr.b.name}에게 필요한 ${hj(pr.a.dom)} 기운을 줍니다.` : fillB ? ` ${pr.b.name}이(가) ${pr.a.name}에게 필요한 ${hj(pr.b.dom)} 기운을 줍니다.` : "";
+  return (up.length ? `좋게 작용: ${up.join(", ")}. ` : "") + (down.length ? `부딪힘: ${down.join(", ")}.` : "") + fill;
+}
+
+// ---------- 5. 시기 ----------
+function renderCh5(m) {
+  const { D, peak, low } = m, ys = D.years;
+  const cols = `minmax(4.5em,auto) repeat(${ys.length}, minmax(0,1fr))`;
+  const head = el("div", { className: "hm-row", style: `grid-template-columns:${cols}` }, [el("span", {}), ...ys.map((y) => el("span", { className: "hm-y" + (y === peak.year ? " pk" : "") }, [String(y).slice(2), el("small", {}, SajuDeep.yearGanji(y))]))]);
+  const rowOf = (name, arr, isGroup) => {
+    const bestY = isGroup ? peak.year : [...arr].sort((a, b) => b.score - a.score)[0].year;
+    return el("div", { className: "hm-row" + (isGroup ? " grp" : ""), style: `grid-template-columns:${cols}` }, [
+      el("span", { className: "hm-n" }, short(name, 6)),
+      ...arr.map((c) => {
+        const s = isGroup ? c.avg : c.score, bg = harmonyColor(s);
+        const tipTxt = isGroup ? `${c.year}년 ${c.ganji} — 그룹 평균 ${pct(s)}점\n상승기 ${c.good}명 · 하강기 ${c.bad}명` : `${name} · ${c.year}년 ${c.ganji}\n${pct(s)}점\n` + (c.tags.length ? c.tags.join("\n") : "특별한 작용 없음");
+        return el("span", { className: "hm-c" + (c.year === bestY ? " best" : ""), style: `background:${bg};color:${inkOn(bg)}`, "data-tip": tipTxt, tabindex: 0 }, c.year === bestY ? "★" : (c.tags && c.tags.some((t) => t.startsWith("역마")) ? "↗" : ""));
+      }),
     ]);
+  };
+  const grid = el("div", { className: "hm", role: "img", "aria-label": "사람별·연도별 운세 열지도" }, [head, ...m.people.map((p) => rowOf(p.name, D.luck[p.name], false)), rowOf("그룹 평균", D.groupLuck, true)]);
+  const perPerson = m.people.map((p) => {
+    const arr = D.luck[p.name], top = [...arr].sort((a, b) => b.score - a.score).slice(0, 2).sort((a, b) => a.year - b.year);
+    const move = arr.filter((c) => c.tags.some((t) => t.startsWith("역마") || t.startsWith("일지 충"))).map((c) => c.year);
+    return el("li", {}, [el("b", {}, p.name), ` — 상승기 ${top.map((c) => `${c.year}(${c.ganji})`).join(", ")}`, move.length ? ` · 변동·이동 ${move.join(", ")}` : "", `. ${hj(p.primary)} 기운이 들어오는 해가 특히 좋습니다.`]);
   });
-  return el("section", { className: "card" }, [
-    el("h2", {}, "1:1 궁합"),
-    el("p", { className: "lede" }, "칸의 색이 청록에 가까울수록 상생, 주황에 가까울수록 상극이 강합니다. 아래 목록은 궁합도가 높은 순서이고, 막대는 상생(청록)과 상극(주황) 연결의 비율입니다."),
-    el("div", { className: "scroll" }, el("table", { className: "matrix" }, [el("thead", {}, head), el("tbody", {}, body)])),
-    el("h3", {}, "쌍별 해설"),
-    el("ul", { className: "pairs" }, list),
+  return chapter(4, "2장에서 본 '필요한 기운'이 해마다 바뀌는 그해의 기운(세운)과 만나면 잘 풀리는 해와 버티는 해가 갈립니다. 사람마다 그 해가 다르기 때문에, 겹치는 해가 그룹의 기회입니다.", [
+    el("div", { className: "legend" }, [el("span", {}, [el("i", { className: "hbar" }), "버티는 해(주황) ↔ 잘 풀리는 해(청록)"]), el("span", {}, "★ 그 사람의 가장 좋은 해"), el("span", {}, "↗ 역마: 이동·확장")]),
+    el("div", { className: "scroll" }, grid),
+    el("p", {}, `그룹이 함께 좋은 해는 ${peak.year}년(${peak.ganji}년), 평균 ${pct(peak.avg)}점에 ${peak.good}명이 동시에 상승기입니다. 반대로 ${low.year}년(${low.ganji}년)은 평균 ${pct(low.avg)}점으로 서로 버팀목이 되어야 하는 해입니다.`),
+    el("ul", { className: "plain" }, perPerson),
   ]);
 }
 
-// ---------- 7. 계산 방법 ----------
+// ---------- 6. 정리 ----------
+function renderCh6(m) {
+  const { D, peak, best, worst } = m;
+  const pos = D.forms.filter((f) => f.kind !== "삼형"), neg = D.forms.filter((f) => f.kind === "삼형");
+  const hub = D.hub, center = m.people.filter((p) => D.roles[p.name][0].k === "중심축").map((p) => p.name);
+  const press = m.people.filter((p) => D.roles[p.name][0].k === "압박받는 자리").map((p) => p.name);
+  const peakPeople = m.people.filter((p) => D.luck[p.name].find((c) => c.year === peak.year).score >= 65).map((p) => p.name);
+  const steps = [
+    ["기운", `이 그룹은 ${hj(D.gdom)} 기운이 바탕입니다 — ${INFO[D.gdom].kw}이(가) 그룹의 기본 색입니다. 가장 약한 것은 ${hj(D.weakest)}입니다.`],
+    ["사람", `${center.length ? center.join(", ") + "이(가) 그 중심축이고, " : ""}${hub.name}이(가) 다른 사람들과 가장 잘 이어지는 연결 고리입니다.${press.length ? ` ${press.join(", ")}은(는) 그룹의 주된 흐름에 눌리기 쉬운 자리라 배려가 필요합니다.` : ""}`],
+    ["구조", pos.length ? `${pos.map((f) => f.name.split(" ")[0]).join(", ")}이(가) 여럿의 글자로 완성되어, 함께 있을 때 한 방향으로 모이는 힘이 생깁니다.${neg.length ? ` 다만 ${neg.map((f) => f.name.split(" ")[0]).join(", ")} 형(刑)도 있어 속도를 낼 때 부딪힐 수 있습니다.` : ""}` : neg.length ? `${neg.map((f) => f.name).join(", ")}이(가) 있어, 함께 있을 때 서로 다그치는 힘이 생깁니다. 역할을 분명히 나누면 그 힘이 추진력이 됩니다.` : "셋 이상이 모여 생기는 특별한 구조는 없어, 그룹 분위기는 1:1 관계의 합으로 결정됩니다."],
+    ["관계", `${best.a.name}·${best.b.name}(${pct(best.score)}점)이 그룹의 가장 단단한 축이고, ${worst.a.name}·${worst.b.name}(${pct(worst.score)}점)은 가장 부딪히는 사이입니다. 둘 사이를 ${hub.name !== worst.a.name && hub.name !== worst.b.name ? hub.name + "이(가)" : "다른 사람이"} 이어 주면 그룹 전체가 안정됩니다.`],
+    ["시기", `${peak.year}년(${peak.ganji}년)에 ${peakPeople.length ? peakPeople.join(", ") + "이(가)" : "여러 사람이"} 함께 상승기에 들어갑니다. 함께 무언가를 시작하거나 크게 도전하기 좋은 해입니다.`],
+  ];
+  return chapter(5, "앞의 다섯 장을 하나로 이으면 이렇게 읽힙니다.", [
+    el("ol", { className: "flow" }, steps.map(([k, t], i) => el("li", {}, [el("a", { href: "#" + CHAPTERS[i][0], className: "fk" }, k), el("span", {}, t)]))),
+  ]);
+}
+
+// ---------- 계산 방법 ----------
 function renderMethod() {
   return el("section", { className: "card" }, [
     el("details", {}, [
-      el("summary", {}, "점수는 어떻게 계산되나요?"),
+      el("summary", {}, "점수와 해석은 어떻게 계산되나요?"),
       el("ol", {}, [
-        el("li", {}, "생년월일시로 연주·월주·일주·시주 네 기둥을 구합니다. 연주와 일주는 60갑자 순환, 시주는 2시간 단위 12지시와 오자둔법으로 정합니다."),
-        el("li", {}, "여덟 글자를 각각 오행으로 바꿔 사람마다 목·화·토·금·수 개수를 셉니다."),
-        el("li", {}, "두 사람의 글자를 하나씩 짝지은 64가지 조합마다, 두 오행이 상생 관계면 상생 +1, 상극 관계면 상극 +1로 셉니다 (같은 오행끼리는 세지 않음)."),
-        el("li", {}, "궁합도 = 50 + 50 × (상생 − 상극) ÷ (상생 + 상극). 100에 가까울수록 상생, 0에 가까울수록 상극이 강합니다."),
-        el("li", {}, "그룹 평균 궁합도는 모든 쌍의 궁합도 평균입니다."),
+        el("li", {}, "생년월일시로 연주·월주·일주·시주 네 기둥을 구하고, 여덟 글자를 오행으로 셉니다."),
+        el("li", {}, "강약: 일간(나)을 돕는 글자(같은 오행·나를 생하는 오행)의 비율. 월지는 3배, 일지는 1.5배로 계산하고 50% 이상이면 신강입니다. 신강이면 힘을 빼 주는 기운(식상·재성·관성), 신약이면 힘을 보태는 기운(인성·비겁)이 '필요한 기운'입니다."),
+        el("li", {}, "신살: 연지·일지 기준 역마·도화·화개, 일간 기준 천을귀인·문창귀인·양인, 기둥 기준 백호·괴강을 찾습니다."),
+        el("li", {}, "쌍 점수: ① 오행 상생·상극 균형 ② 상대가 내게 필요한 기운을 가졌는지(양방향) ③ 일간의 합·충·생·극 ④ 일지의 육합·반합·충·원진·형·해 ⑤ 그 밖의 지지 합·충을 더한 뒤, 50 ± 50 × tanh(합 ÷ 1.1)로 0~100에 펼칩니다."),
+        el("li", {}, "그룹 지수: 쌍 점수 재료의 평균을 인원수에 맞춰 표준화하고(사람이 많을수록 평균이 50 근처로 모이는 것을 보정), 여럿이 완성하는 삼합·방합(+)과 삼형(−)을 인원수 대비 기대치와 비교해 더합니다."),
+        el("li", {}, "구조: 각자의 연지(띠)와 일지만 모아, 2명 이상이 나눠 가진 글자로 세 글자가 다 채워질 때 삼합·방합·삼형이 완성된 것으로 봅니다."),
+        el("li", {}, "시기: 올해부터 10년의 세운(그해의 간지)이 그 사람의 필요한 기운인지, 일간·일지와 합·충하는지, 역마·도화·화개·천을귀인에 해당하는지로 점수를 냅니다."),
       ]),
-      el("p", {}, "한계: 월주를 절기(節氣)가 아닌 양력 월로 근사하고 진태양시 보정을 하지 않는 간이 계산입니다. 오행의 성향 설명은 전통적인 상징 해석이며, 재미로 보는 참고용입니다."),
+      el("p", {}, "한계: 월주를 절기가 아닌 양력 월로 근사하고, 성별이 필요한 대운(10년 운)은 쓰지 않습니다. 용신도 단순화한 근사입니다. 전통적 상징 해석을 재미로 풀어 본 참고용입니다."),
     ]),
   ]);
 }
@@ -548,7 +695,7 @@ function renderResult(result) {
   lastResult = result;
   const m = buildModel(result);
   const box = $("result");
-  box.replaceChildren(renderSummary(m), renderNetwork(m), renderCycle(m), renderDistribution(m), renderPeople(m), renderPairs(m), renderMethod());
+  box.replaceChildren(renderHero(m), renderCh1(m), renderCh2(m), renderCh3(m), renderCh4(m), renderCh5(m), renderCh6(m), renderMethod());
   box.hidden = false;
 }
 // 라이트/다크 전환 시 색을 다시 읽어 다시 그림
@@ -586,7 +733,7 @@ async function loadHistory() {
   for (const row of data) {
     const when = new Date(row.created_at).toLocaleString("ko-KR");
     const names = row.people.map((p) => p.name).join(", ");
-    const open = el("a", { tabIndex: 0 }, `${when} — ${names} (평균 ${row.result.average_harmony})`);
+    const open = el("a", { tabIndex: 0 }, `${when} — ${names} (그룹 지수 ${(() => { try { return Math.round(SajuDeep.analyze(row.result).group.score); } catch { return "-"; } })()})`);
     open.onclick = () => { setRows(row.people); renderResult(row.result); $("result").scrollIntoView(); };
     const del = el("button", { type: "button", style: "margin-left:8px;padding:2px 8px;min-height:0" }, "삭제");
     del.onclick = async () => {
