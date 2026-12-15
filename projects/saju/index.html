@@ -114,12 +114,15 @@
 
   /* 툴팁 */
   #tip { position:fixed; z-index:10; pointer-events:none; background:var(--fg); color:var(--bg); font-size:0.82rem; line-height:1.45; padding:6px 10px; border-radius:8px; max-width:260px; white-space:pre-line; }
+  a.back { display:inline-flex; align-items:center; min-height:40px; color:var(--accent); text-decoration:none; font-size:0.9rem; margin-bottom:4px; }
+  a.back:hover { text-decoration:underline; }
   .demo-badge { display:inline-block; font-size:0.75rem; padding:2px 8px; border-radius:999px; border:1px solid var(--border); color:var(--muted); }
   @media (prefers-reduced-motion: no-preference) { .bar-fill, .gauge i { transition:width .4s ease, left .4s ease; } }
 </style>
 </head>
 <body>
 <main>
+  <a class="back" href="../">&larr; Projects</a>
   <!-- 로그인 화면: 계정은 Supabase 대시보드에서만 만든다 (회원가입 폼 없음) -->
   <form id="login" hidden>
     <h1 style="margin-bottom:8px">집단 사주 궁합 분석</h1>
