@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Flutter on Juwan Han</title>
+        <link>https://www.juwanhan.com/blog/tags/flutter/</link>
+        <description>Recent content in Flutter on Juwan Han</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en-us</language>
+        <lastBuildDate>Tue, 28 Apr 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/tags/flutter/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>VibeRun - Pace You Can Feel</title>
+        <link>https://www.juwanhan.com/blog/p/viberun/</link>
+        <pubDate>Tue, 28 Apr 2026 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/viberun/</guid>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/viberun/icon.png" alt="Featured image of post VibeRun - Pace You Can Feel" /&gt;&lt;p&gt;달리면서 화면을 보지 않아도 페이스를 알 수 있도록, 너무 빠르거나 느리면 진동으로 알려주는 앱입니다. 지금도 만들고 있습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;시기&lt;/td&gt;
+&lt;td&gt;2026.04 – 개발 중&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;형태&lt;/td&gt;
+&lt;td&gt;개인 프로젝트, Android·iOS용으로 설계&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;사용 기술&lt;/td&gt;
+&lt;td&gt;Flutter, GPS, 가속도계, 기압계&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;상태&lt;/td&gt;
+&lt;td&gt;Android 시험 빌드 완료, 실제 기기 확인 중&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;왜-진동인가&#34;&gt;왜 진동인가&lt;/h1&gt;
+&lt;p&gt;달리기 앱은 대부분 화면이나 음성으로 페이스를 알려줍니다. 화면을 보려면 자세가 흐트러지고, 음성은 듣던 음악을 끊습니다. 찾아본 앱 가운데 페이스에서 벗어났을 때 휴대폰 진동으로 알려주는 것은 없었습니다. 비슷한 기능은 주로 전용 시계에 있었습니다.&lt;/p&gt;
+&lt;h1 id=&#34;설계한-기능&#34;&gt;설계한 기능&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;빠름과 느림 기준을 따로&lt;/strong&gt;: 목표보다 10초 빠르면, 15초 느리면 알림처럼 다르게 정할 수 있습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;실외와 실내&lt;/strong&gt;: 밖에서는 GPS를 쓰고, 트레드밀에서는 발걸음 수와 보폭으로 속도를 추정합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;언덕 보정&lt;/strong&gt;: 기압계로 경사를 추정해 목표 페이스를 조절합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;자동 일시정지&lt;/strong&gt;: 신호등 앞에서 멈추면 기록도 멈춥니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id=&#34;생각보다-어려운-지금-페이스&#34;&gt;생각보다 어려운 &amp;ldquo;지금 페이스&amp;rdquo;&lt;/h1&gt;
+&lt;p&gt;GPS 속도는 가만히 있어도 흔들립니다. 그대로 쓰면 진동이 쉴 새 없이 울립니다. 최근 값을 평균 내면 안정되지만 반응이 늦어집니다. 그래서 순간 속도, 이동평균, 구간 페이스, 발걸음 기반 등 여러 계산 방식을 비교하며 고를 수 있게 설계했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;다음-단계&#34;&gt;다음 단계&lt;/h1&gt;
+&lt;p&gt;실제로 달리면서 진동이 잘 느껴지는지, 화면을 꺼도 기록이 이어지는지 확인하는 일이 남았습니다.&lt;/p&gt;</description>
+        </item>
+        
+    </channel>
+</rss>

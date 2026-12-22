@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en-us" dir="ltr">
+    <head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content='흐리고 기울어진 글자를 한 가지 글씨체로 바꿔 읽는 OCR'>
+<title>Reading Messy Korean Letters - 2021 SNU·KB OCR</title>
+
+<link rel='canonical' href='https://www.juwanhan.com/blog/p/korean-ocr/'>
+
+<link rel="stylesheet" href="/blog/scss/style.min.6e1a4f98715b01f796cfe13ed260efbdeffaa0e331dbfb9ae1328c243b798117.css"><meta property='og:title' content='Reading Messy Korean Letters - 2021 SNU·KB OCR'>
+<meta property='og:description' content='흐리고 기울어진 글자를 한 가지 글씨체로 바꿔 읽는 OCR'>
+<meta property='og:url' content='https://www.juwanhan.com/blog/p/korean-ocr/'>
+<meta property='og:site_name' content='Juwan Han'>
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='projects' /><meta property='article:tag' content='AI' /><meta property='article:tag' content='computer vision' /><meta property='article:published_time' content='2021-09-30T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2021-09-30T00:00:00&#43;00:00'/><meta property='og:image' content='https://www.juwanhan.com/blog/p/korean-ocr/raw.png' />
+<meta name="twitter:title" content="Reading Messy Korean Letters - 2021 SNU·KB OCR">
+<meta name="twitter:description" content="흐리고 기울어진 글자를 한 가지 글씨체로 바꿔 읽는 OCR"><meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content='https://www.juwanhan.com/blog/p/korean-ocr/raw.png' />
+    <link rel="shortcut icon" href="images/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column extended"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="Toggle Menu">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+            
+            <figure class="site-avatar">
+                <a href="/blog/">
+                
+                    
+                    
+                    
+                        
+                        <img src="/blog/images/profile_square_hu703fb9dff318081c89de1de4167dd036_31477_300x0_resize_q75_box.jpg" width="300"
+                            height="297" class="site-logo" loading="lazy" alt="Avatar">
+                    
+                
+                </a>
+                
+                    <span class="emoji">🍭</span>
+                
+            </figure>
+            
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/blog">Juwan Han</a></h1>
+            <h2 class="site-description">Welcome, I&#39;m Juwan Han.</h2>
+        </div>
+    </header><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/blog/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>Home</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/blog/about/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="7" r="4" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+</svg>
+
+
+
+                
+                <span>About</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/blog/archives/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>Archives</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/blog/search/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>Search</span>
+            </a>
+        </li>
+        
+
+        <div class="menu-bottom-section">
+            
+            
+                <li id="dark-mode-toggle">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                    <span>Dark Mode</span>
+                </li>
+            
+        </div>
+    </ol>
+</aside>
+
+    
+
+            <main class="main full-width">
+    <article class="has-image main-article">
+    <header class="article-header">
+        <div class="article-image">
+            <a href="/blog/p/korean-ocr/">
+                <img src="/blog/p/korean-ocr/raw_hue19408b0dc8ea04bbaaa9082e9de91c0_112195_800x0_resize_box_3.png"
+                        srcset="/blog/p/korean-ocr/raw_hue19408b0dc8ea04bbaaa9082e9de91c0_112195_800x0_resize_box_3.png 800w, /blog/p/korean-ocr/raw_hue19408b0dc8ea04bbaaa9082e9de91c0_112195_1600x0_resize_box_3.png 1600w"
+                        width="800" 
+                        height="265" 
+                        loading="lazy"
+                        alt="Featured image of post Reading Messy Korean Letters - 2021 SNU·KB OCR" />
+                
+            </a>
+        </div>
+    
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            <a href="/blog/categories/competition/" >
+                Competition
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/blog/p/korean-ocr/">Reading Messy Korean Letters - 2021 SNU·KB OCR</a>
+        </h2>
+    
+        
+        <h3 class="article-subtitle">
+            흐리고 기울어진 글자를 한 가지 글씨체로 바꿔 읽는 OCR
+        </h3>
+        
+    </div>
+
+    
+    
+    
+    
+    <footer class="article-time">
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                <time class="article-time--published">Sep 30, 303012</time>
+            </div>
+        
+
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                <time class="article-time--reading">
+                    1 minute read
+                </time>
+            </div>
+        
+    </footer>
+    
+
+    
+</div>
+
+</header>
+
+    <section class="article-content">
+    
+    
+    <p>사진 속 글자는 흐리고, 기울어지고, 글씨체도 제각각입니다. 글자를 읽기 전에 먼저 깔끔한 글씨체로 다시 써 보면 어떨까 하는 생각으로 만든 한글 OCR입니다.</p>
+<h1 id="한눈에-보기">한눈에 보기</h1>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>대회</td>
+<td>KB손해보험·서울대 금융경제연구원 머신러닝 경진대회</td>
+</tr>
+<tr>
+<td>시기</td>
+<td>2021년 하반기</td>
+</tr>
+<tr>
+<td>팀원 수</td>
+<td>3명</td>
+</tr>
+<tr>
+<td>사용 기술</td>
+<td>Python, PyTorch, Pix2Pix, CRAFT, CNN, OpenCV</td>
+</tr>
+</tbody>
+</table></div>
+<h1 id="읽기-전에-다시-쓰기">읽기 전에 다시 쓰기</h1>
+<p>처음에는 정해 둔 규칙으로 사진을 다듬은 뒤 글자를 찾았습니다. 이후 전략을 바꿔, 글자를 찾기 전에 AI가 글자를 먼저 다시 쓰게 했습니다.</p>
+<p><strong>1. 입력 사진</strong></p>
+<p><img src="/blog/p/korean-ocr/raw.png"
+	width="526"
+	height="174"
+	srcset="/blog/p/korean-ocr/raw_hue19408b0dc8ea04bbaaa9082e9de91c0_112195_480x0_resize_box_3.png 480w, /blog/p/korean-ocr/raw_hue19408b0dc8ea04bbaaa9082e9de91c0_112195_1024x0_resize_box_3.png 1024w"
+	loading="lazy"
+	
+		alt="여러 색과 글씨체의 입력 사진"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="302"
+		data-flex-basis="725px"
+	
+></p>
+<p><strong>2. 흑백으로 바꾸기</strong>: 글자는 검게, 배경은 희게 만듭니다.</p>
+<p><img src="/blog/p/korean-ocr/bnw.png"
+	width="530"
+	height="171"
+	srcset="/blog/p/korean-ocr/bnw_huab28eab0fb6b043a9063b5ffb27bc72d_71171_480x0_resize_box_3.png 480w, /blog/p/korean-ocr/bnw_huab28eab0fb6b043a9063b5ffb27bc72d_71171_1024x0_resize_box_3.png 1024w"
+	loading="lazy"
+	
+		alt="흑백으로 바꾼 글자"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="309"
+		data-flex-basis="743px"
+	
+></p>
+<p><strong>3. 한 가지 글씨체로 다시 쓰기</strong>: 그림을 다른 그림으로 바꾸는 Pix2Pix 모델이 글자를 정리합니다.</p>
+<p><img src="/blog/p/korean-ocr/gan.png"
+	width="530"
+	height="174"
+	srcset="/blog/p/korean-ocr/gan_hua9441623fcea13d21e783f48631f3f5f_70114_480x0_resize_box_3.png 480w, /blog/p/korean-ocr/gan_hua9441623fcea13d21e783f48631f3f5f_70114_1024x0_resize_box_3.png 1024w"
+	loading="lazy"
+	
+		alt="한 가지 글씨체로 바꾼 결과"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="304"
+		data-flex-basis="731px"
+	
+></p>
+<p><strong>4. 글자 위치 찾기</strong>: 공개된 CRAFT 모델로 글자의 중심을 찾습니다.</p>
+<p><img src="/blog/p/korean-ocr/craft.png"
+	width="526"
+	height="171"
+	srcset="/blog/p/korean-ocr/craft_huc1f80be3d93f3a19647042bb253c8316_144646_480x0_resize_box_3.png 480w, /blog/p/korean-ocr/craft_huc1f80be3d93f3a19647042bb253c8316_144646_1024x0_resize_box_3.png 1024w"
+	loading="lazy"
+	
+		alt="글자의 위치를 찾은 결과"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="307"
+		data-flex-basis="738px"
+	
+></p>
+<p><strong>5. 한 글자씩 읽기</strong>: 잘라낸 글자를 CNN 모델로 읽고 다시 단어로 합칩니다.</p>
+<p><img src="/blog/p/korean-ocr/sep.png"
+	width="517"
+	height="109"
+	srcset="/blog/p/korean-ocr/sep_hud3c31917b136505efcda267ee5e2ca1b_27531_480x0_resize_box_3.png 480w, /blog/p/korean-ocr/sep_hud3c31917b136505efcda267ee5e2ca1b_27531_1024x0_resize_box_3.png 1024w"
+	loading="lazy"
+	
+		alt="한 글자씩 잘라낸 모습"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="474"
+		data-flex-basis="1138px"
+	
+></p>
+<h1 id="학습-데이터도-직접">학습 데이터도 직접</h1>
+<p>한글 2,350자와 영문, 숫자, 문장부호를 합쳐 2,400자가 넘는 글자를 여러 글꼴로 만들고, 기울임과 왜곡, 흐림을 더해 학습했습니다.</p>
+<h1 id="남은-문제">남은 문제</h1>
+<p>위 그림의 &ldquo;다용도정리박스&quot;는 &ldquo;디응도징리빅&quot;으로 읽혔습니다. 글씨체를 바꾸는 단계에서 획이 하나만 사라져도 다음 단계가 전혀 다른 글자로 읽었습니다. 단계를 나누면 어디에서 틀렸는지 보기는 쉽지만, 앞 단계의 실수가 뒤로 그대로 이어진다는 것을 배웠습니다.</p>
+<h1 id="관련-링크">관련 링크</h1>
+<ul>
+<li>깃헙: <a class="link" href="https://github.com/juwoan0601/2021_SNUKB_OCR"  target="_blank" rel="noopener"
+    >2021_SNUKB_OCR</a></li>
+<li>참고: <a class="link" href="https://github.com/clovaai/CRAFT-pytorch"  target="_blank" rel="noopener"
+    >CRAFT-pytorch</a></li>
+</ul>
+</section>
+
+
+    <footer class="article-footer">
+    
+    <section class="article-tags">
+        
+            <a href="/blog/tags/projects/">projects</a>
+        
+            <a href="/blog/tags/ai/">AI</a>
+        
+            <a href="/blog/tags/computer-vision/">computer vision</a>
+        
+    </section>
+
+
+    
+    <section class="article-copyright">
+        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-copyright" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <path d="M14.5 9a3.5 4 0 1 0 0 6" />
+</svg>
+
+
+
+        <span>Licensed under CC BY-NC-SA 4.0</span>
+    </section>
+    </footer>
+
+
+    
+        <link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/katex@0.15.6/dist/katex.min.css"integrity="sha256-J&#43;iAE0sgH8QSz9hpcDxXIftnj65JEZgNhGcgReTTK9s="crossorigin="anonymous"
+            ><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.15.6/dist/katex.min.js"integrity="sha256-InsNdER1b2xUewP&#43;pKCUJpkhiqwHgqiPXDlIk7GzBu4="crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.15.6/dist/contrib/auto-render.min.js"integrity="sha256-y39Mpg7V3D4lhBX4x6O0bUqTV4pSrfgwEfGKfxkOdgI="crossorigin="anonymous"
+                defer
+                >
+            </script><script>
+    window.addEventListener("DOMContentLoaded", () => {
+        renderMathInElement(document.querySelector(`.article-content`), {
+            delimiters: [
+                { left: "$$", right: "$$", display: true },
+                { left: "$", right: "$", display: false },
+                { left: "\\(", right: "\\)", display: false },
+                { left: "\\[", right: "\\]", display: true }
+            ]
+        });})
+</script>
+    
+</article>
+
+    
+
+    
+
+<aside class="related-content--wrapper">
+    <h2 class="section-title">Related content</h2>
+    <div class="related-content">
+        <div class="flex article-list--tile">
+            
+                
+<article class="">
+    <a href="/blog/p/data-science-competition/">
+        
+        
+
+        <div class="article-details">
+            <h2 class="article-title">Shale Gas and Beyond - UNIST·KAIST·POSTECH Data Science Competition</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="has-image">
+    <a href="/blog/p/dengai/">
+        
+        
+            <div class="article-image">
+                <img src="/blog/p/dengai/total-cases.7fb5543eef4935154be74a2ff0cbce70_hu5aea9765f7a14424c0697837bfcde8ed_261723_250x150_fill_box_smart1_3.png" 
+                        width="250" 
+                        height="150" 
+                        loading="lazy"
+                        alt="Featured image of post DengAI - Predicting Dengue from Weather"
+                        data-key="dengai" 
+                        data-hash="md5-f7VUPu9JNRVL50ov8MvOcA==">
+                
+            </div>
+        
+
+        <div class="article-details">
+            <h2 class="article-title">DengAI - Predicting Dengue from Weather</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="has-image">
+    <a href="/blog/p/ponix-ai-speaker/">
+        
+        
+            <div class="article-image">
+                <img src="/blog/p/ponix-ai-speaker/hardware.81789d6b5c63b4de6fae3f364066b667_hud6e52b1f3779de7fefba343aa6b037a4_221637_250x150_fill_q75_box_smart1.jpg" 
+                        width="250" 
+                        height="150" 
+                        loading="lazy"
+                        alt="Featured image of post Ponix AI Speaker - 2019 POSTECH UGRP"
+                        data-key="ponix-ai-speaker" 
+                        data-hash="md5-gXida1xjtN5vrj82QGa2Zw==">
+                
+            </div>
+        
+
+        <div class="article-details">
+            <h2 class="article-title">Ponix AI Speaker - 2019 POSTECH UGRP</h2>
+        </div>
+    </a>
+</article>
+
+            
+        </div>
+    </div>
+</aside>
+
+     
+    
+        
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+            2020 - 
+        
+        2026 Juwan Han
+    </section>
+    
+    <section class="powerby">
+        
+            Carpe diem, And if not now, when? <br/>
+        Built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> <br />
+        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="3.16.0">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
+    </section>
+</footer>
+
+
+    
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+    
+    <div class="pswp__bg"></div>
+
+    
+    <div class="pswp__scroll-wrap">
+
+        
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        
+        <div class="pswp__ui pswp__ui--hidden">
+
+            <div class="pswp__top-bar">
+
+                
+
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                
+                
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.js"integrity="sha256-ePwmChbbvXbsO02lbM3HoHbSHTHFAeChekF1xKJdleo="crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe-ui-default.min.js"integrity="sha256-UKkzOn/w1mBxRmLLGrSeyB4e1xbrp4xylgAWb3M42pU="crossorigin="anonymous"
+                defer
+                >
+            </script><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/default-skin/default-skin.min.css"crossorigin="anonymous"
+            ><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.css"crossorigin="anonymous"
+            >
+
+            </main>
+        </div>
+        <script 
+                src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
+                
+                >
+            </script><script type="text/javascript" src="/blog/ts/main.js" defer></script>
+<script>
+    (function () {
+        const customFont = document.createElement('link');
+        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
+
+        customFont.type = "text/css";
+        customFont.rel = "stylesheet";
+
+        document.head.appendChild(customFont);
+    }());
+</script>
+
+    </body>
+</html>

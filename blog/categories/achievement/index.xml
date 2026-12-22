@@ -6,7 +6,463 @@
         <description>Recent content in Achievement on Juwan Han</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>en-us</language>
-        <lastBuildDate>Fri, 14 Jan 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/categories/achievement/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Wed, 09 Jul 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/categories/achievement/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>Feeling an Expert&#39;s Muscles - WHC 2025</title>
+        <link>https://www.juwanhan.com/blog/p/paper-vibrotactile-biofeedback/</link>
+        <pubDate>Wed, 09 Jul 2025 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/paper-vibrotactile-biofeedback/</guid>
+        <description>&lt;p&gt;운동을 오래 한 사람의 근육이 언제, 얼마나 힘을 쓰는지를 초보자에게 진동으로 전하는 장치를 만들었습니다. World Haptics Conference 2025에서 진행 중인 연구(Work-in-progress)로 발표했고, 같은 주제의 장치로 RED Show 우수상을 받았습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;논문&lt;/td&gt;
+&lt;td&gt;Muscle Synergy Shifts via Real-Time sEMG-Based Vibrotactile Biofeedback&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;저자&lt;/td&gt;
+&lt;td&gt;Juwan Han, Yeoeun Kim, Keehoon Kim&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;학회&lt;/td&gt;
+&lt;td&gt;IEEE World Haptics Conference (WHC) 2025, Work-in-progress, 수원&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;발표&lt;/td&gt;
+&lt;td&gt;포스터, 2025년 7월 9일&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;실험 참가자&lt;/td&gt;
+&lt;td&gt;예비 실험 12명, 본 실험 11명&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;수상&lt;/td&gt;
+&lt;td&gt;제20회 RED Show 일반 부문 우수상 (KRoC 2025, 2025년 2월)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;여기에-힘을-주세요가-어려운-이유&#34;&gt;&amp;ldquo;여기에 힘을 주세요&amp;quot;가 어려운 이유&lt;/h1&gt;
+&lt;p&gt;웨이트 트레이닝을 처음 배우면 자세를 따라 해도 엉뚱한 근육에 힘이 들어가곤 합니다. 어느 근육을 언제 써야 하는지는 눈에 잘 보이지 않기 때문입니다.&lt;/p&gt;
+&lt;p&gt;먼저 3년 이상 운동한 숙련자 6명과 초보자 6명의 근육 신호를 비교했습니다. 같은 동작에서도 숙련자는 주로 써야 할 근육을 더 많이 썼고, 힘을 주는 시점이 빠르고 짧았습니다. 초보자는 삼두근 운동을 하면서 등세모근이나 넓은등근을 함께 쓰는 식이었습니다.&lt;/p&gt;
+&lt;h1 id=&#34;근육-신호를-진동으로&#34;&gt;근육 신호를 진동으로&lt;/h1&gt;
+&lt;p&gt;그래서 숙련자의 근육 신호를 초보자의 같은 근육 위에서 진동으로 재생하기로 했습니다. 숙련자가 힘을 세게 주면 진동도 세집니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;무선 착용 장치가 근육 신호를 재고, 블루투스로 컴퓨터에 보냅니다.&lt;/li&gt;
+&lt;li&gt;컴퓨터는 신호를 진동 세기로 바꿔 장치로 돌려보냅니다.&lt;/li&gt;
+&lt;li&gt;약 800 Hz로 처리해 한 번의 동작이 끝나기 전에 바로 느낄 수 있습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;화면으로 알려주는 방식과 달리, 신경 써야 할 근육의 위치에서 직접 신호를 받는다는 점이 다릅니다.&lt;/p&gt;
+&lt;h1 id=&#34;확인한-것&#34;&gt;확인한 것&lt;/h1&gt;
+&lt;p&gt;숙련자 5명과 초보자 6명이 안내 없음, 시범 보기, 진동 추가 등 여섯 가지 조건에서 운동했습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;진동을 느끼는 정도가 근육마다 달랐습니다. 위치별로 세기를 맞춰야 합니다.&lt;/li&gt;
+&lt;li&gt;가장 좋은 사례에서는 진동 피드백이 있을 때 어깨 근육의 활성 패턴이 숙련자와 더 비슷해졌습니다.&lt;/li&gt;
+&lt;li&gt;참가자들은 피드백이 있을 때 과제를 더 잘 해냈다고 느꼈습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;아직 진행 중인 연구라, 사람마다 다르게 맞추는 방법과 하체 운동으로 넓히는 일이 남아 있습니다.&lt;/p&gt;
+&lt;h1 id=&#34;red-show-우수상&#34;&gt;RED Show 우수상&lt;/h1&gt;
+&lt;p&gt;논문 발표에 앞서 2025년 2월, 로봇 공학·디자인 전시인 RED Show에 &amp;ldquo;자기주도 운동학습을 위한 근육시너지 분석 기반 웨어러블 장치&amp;quot;를 출품해 일반 부문 우수상을 받았습니다.&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;연구실: &lt;a class=&#34;link&#34; href=&#34;https://march.postech.ac.kr/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;MARCH Lab&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+        </item>
+        <item>
+        <title>In-Vivo Cable-Driven Rodent Ankle Exoskeleton - ICRA 2025 Best Paper in Medical Robotics</title>
+        <link>https://www.juwanhan.com/blog/p/paper-rodent-exoskeleton/</link>
+        <pubDate>Fri, 23 May 2025 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/paper-rodent-exoskeleton/</guid>
+        <description>&lt;p&gt;살아 있는 쥐의 발목에 입히는 외골격 로봇을 만들고, 로봇이 자연스러운 걸음을 얼마나 방해하는지 확인한 연구입니다. ICRA 2025에서 의료 로봇 분야 최우수논문상을 받았습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;논문&lt;/td&gt;
+&lt;td&gt;In-Vivo Cable-Driven Rodent Ankle Exoskeleton System for Sensorimotor Rehabilitation&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;저자&lt;/td&gt;
+&lt;td&gt;Juwan Han, Seunghyeon Park, Keehoon Kim&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;학회&lt;/td&gt;
+&lt;td&gt;IEEE International Conference on Robotics and Automation (ICRA) 2025, 미국 애틀랜타&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;쪽&lt;/td&gt;
+&lt;td&gt;6161–6167&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;결과&lt;/td&gt;
+&lt;td&gt;Best Paper Award in Medical Robotics&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;왜-쥐에게-외골격을-입히나&#34;&gt;왜 쥐에게 외골격을 입히나&lt;/h1&gt;
+&lt;p&gt;재활용 외골격이 감각과 운동 기능의 회복에 어떤 영향을 주는지 알려면, 로봇을 입은 몸 안에서 일어나는 변화까지 봐야 합니다. 사람에게서는 하기 어려운 실험이라 동물 모델이 필요합니다.&lt;/p&gt;
+&lt;p&gt;문제는 크기입니다. 쥐의 발목에 모터를 그대로 얹으면 그 무게만으로 걸음이 달라집니다. 로봇의 효과를 보려는 실험인데 로봇의 무게를 재는 셈이 됩니다.&lt;/p&gt;
+&lt;h1 id=&#34;모터를-몸에서-떼어내기&#34;&gt;모터를 몸에서 떼어내기&lt;/h1&gt;
+&lt;p&gt;그래서 구동부를 몸에서 분리했습니다. 발목에는 가벼운 외골격만 두고, 힘은 케이블로 전달합니다. 시스템은 세 부분으로 이루어집니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;외골격&lt;/strong&gt;: 발목의 움직임을 만들고, 관절이 움직이는 느낌을 되돌려 줍니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;카메라&lt;/strong&gt;: 걷는 동안의 관절 각도를 기록합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;트레드밀&lt;/strong&gt;: 피드백 제어로 속도를 맞춰 쥐가 계속 걷게 합니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class=&#34;video-wrapper&#34;&gt;
+    &lt;iframe loading=&#34;lazy&#34; 
+            src=&#34;https://www.youtube.com/embed/J69kpFByCW0&#34; 
+            allowfullscreen 
+            title=&#34;YouTube Video&#34;
+    &gt;
+    &lt;/iframe&gt;
+&lt;/div&gt;
+
+&lt;h1 id=&#34;걸음이-얼마나-달라졌나&#34;&gt;걸음이 얼마나 달라졌나&lt;/h1&gt;
+&lt;p&gt;마취한 상태와 깨어 있는 상태에서 모두 실험했습니다. 자연스러운 걸음과 외골격을 입은 걸음의 관절 각도를 두 가지 지표로 비교했습니다. 하나는 두 움직임의 모양 차이를 재는 동적 시간 워핑(DTW) 거리이고, 다른 하나는 피어슨 상관계수입니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;무릎 관절은 조건과 관계없이 자연스러운 걸음과 비슷했습니다.&lt;/li&gt;
+&lt;li&gt;외골격이 능동적으로 힘을 줄 때는 세 관절 모두 최대 각도가 자연스러운 걸음보다 커졌습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;걸음을 크게 방해하지 않으면서 원하는 움직임을 더할 수 있다는 뜻입니다.&lt;/p&gt;
+&lt;h1 id=&#34;수상&#34;&gt;수상&lt;/h1&gt;
+&lt;p&gt;심사 측은 단순하고 저렴하면서도 효과적인 외골격이라는 점, 그리고 사람의 감각·운동 능력을 회복하는 연구로 이어질 수 있다는 점을 높게 평가했습니다. 애틀랜타에서의 기록은 연구실 영상에 남아 있습니다.&lt;/p&gt;
+&lt;div class=&#34;video-wrapper&#34;&gt;
+    &lt;iframe loading=&#34;lazy&#34; 
+            src=&#34;https://www.youtube.com/embed/-g6RaNz8MX8&#34; 
+            allowfullscreen 
+            title=&#34;YouTube Video&#34;
+    &gt;
+    &lt;/iframe&gt;
+&lt;/div&gt;
+
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;논문: &lt;a class=&#34;link&#34; href=&#34;https://ieeexplore.ieee.org/document/11128320&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;IEEE Xplore&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;수상: &lt;a class=&#34;link&#34; href=&#34;https://2025.ieee-icra.org/program/awards-and-finalists/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;ICRA 2025 Awards and Finalists&lt;/a&gt;, &lt;a class=&#34;link&#34; href=&#34;https://march.postech.ac.kr/best-paper-award-at-icra-2025/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;MARCH 연구실 소식&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+        </item>
+        <item>
+        <title>Shorter Lines for Lunch - Complex System Design</title>
+        <link>https://www.juwanhan.com/blog/p/dining-service-design/</link>
+        <pubDate>Thu, 15 Jun 2023 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/dining-service-design/</guid>
+        <description>&lt;p&gt;밥을 먹는 시간보다 줄을 서는 시간이 길다면 무엇부터 바꿔야 할까요? 대학원 수업 &amp;ldquo;복합시스템설계&amp;quot;에서 학생식당의 점심 대기 문제를 다뤘고, Best Project로 선정됐습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;수업&lt;/td&gt;
+&lt;td&gt;MECH701 복합시스템설계 (Complex System Design), POSTECH&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;시기&lt;/td&gt;
+&lt;td&gt;2023년 봄학기&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;결과&lt;/td&gt;
+&lt;td&gt;Best Project (2023년 6월)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;방법&lt;/td&gt;
+&lt;td&gt;공리적 설계 (Axiomatic Design), 이용자 인터뷰&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;점심까지-34분&#34;&gt;점심까지 34분&lt;/h1&gt;
+&lt;p&gt;2023년 봄, 외식 물가가 오르면서 학생식당을 찾는 사람이 크게 늘었습니다. 12시 30분 무렵이면 줄이 길게 이어졌습니다.&lt;/p&gt;
+&lt;p&gt;먼저 &amp;ldquo;대기 시간&amp;quot;이 무엇인지부터 나눠 봤습니다. 식당에 따라 기다리는 모습이 달랐기 때문입니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;직접 받는 식당&lt;/strong&gt;: 줄을 서서 20분을 기다리고, 음식을 받는 데 2분이 걸립니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;키오스크로 주문하는 식당&lt;/strong&gt;: 주문까지 10분을 기다리고, 주문한 뒤 음식이 나올 때까지 다시 20분 넘게 기다립니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;두 번째 경우 줄을 서기 시작해서 음식을 받기까지 34분입니다. 같은 &amp;ldquo;줄&amp;quot;이라도 막히는 곳이 서로 다릅니다.&lt;/p&gt;
+&lt;h1 id=&#34;줄이면-안-되는-것&#34;&gt;줄이면 안 되는 것&lt;/h1&gt;
+&lt;p&gt;학생들을 인터뷰해 보니 학생식당의 장점은 분명했습니다. 가격이 싸고 음식의 질이 좋다는 점입니다. 줄을 줄이겠다고 가격을 올리거나 음식의 질을 낮추면 문제를 푼 것이 아니게 됩니다. 그래서 가격과 품질은 지켜야 할 조건으로 두고 대기 시간만 줄일 방법을 찾았습니다.&lt;/p&gt;
+&lt;h1 id=&#34;제안한-방법&#34;&gt;제안한 방법&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;직원을 늘리지 않고 배식 줄의 처리량을 높이기&lt;/li&gt;
+&lt;li&gt;온라인 주문으로 키오스크 앞에 서는 시간 없애기&lt;/li&gt;
+&lt;li&gt;다른 식당에서 저렴한 포장 메뉴를 팔아 사람을 나누기&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;공리적 설계는 필요한 기능과 그것을 해결할 수단을 짝지어 살펴보는 방법입니다. 가격, 품질, 대기 시간을 각각 직원 수, 배식 줄 수, 주문 방식 같은 수단과 짝지어 서로 영향을 주는지 확인했습니다.&lt;/p&gt;</description>
+        </item>
+        <item>
+        <title>Posters, Portfolios, Roadmaps - Campus Contests</title>
+        <link>https://www.juwanhan.com/blog/p/campus-contests/</link>
+        <pubDate>Thu, 01 Dec 2022 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/campus-contests/</guid>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/campus-contests/poster-1.png" alt="Featured image of post Posters, Portfolios, Roadmaps - Campus Contests" /&gt;&lt;p&gt;학교생활에서 해 온 일을 정리하거나 알리는 공모전에 틈틈이 참가했습니다. 상을 받은 세 가지를 모았습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;공모전&lt;/th&gt;
+&lt;th&gt;결과&lt;/th&gt;
+&lt;th&gt;상금&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;e-포트폴리오 활용사례 공모전&lt;/td&gt;
+&lt;td&gt;대상&lt;/td&gt;
+&lt;td&gt;50만원 (세전)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;비교과활동 로드맵 공모전 (2021)&lt;/td&gt;
+&lt;td&gt;우수상&lt;/td&gt;
+&lt;td&gt;20만원 (세전)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;학습윤리 캠페인 포스터 공모전 (2022)&lt;/td&gt;
+&lt;td&gt;장려상&lt;/td&gt;
+&lt;td&gt;-&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;모두 POSTECH 교육혁신센터에서 열었고, 개인으로 참가했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;장학금-서류-덜-힘들게&#34;&gt;장학금 서류, 덜 힘들게&lt;/h1&gt;
+&lt;p&gt;e-포트폴리오 활용사례 공모전에는 &amp;ldquo;PAMS로 장학금 지원하기&amp;quot;를 냈습니다. 장학금을 신청하려면 활동 증빙 서류가 많이 필요한데, 동아리나 학생단체 활동은 증명하기가 까다롭습니다. 직접 지원하면서 학교의 활동 기록 시스템(PAMS)에 이미 많은 내용이 남아 있다는 것을 알게 됐고, 그 활용법을 정리했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;해커톤으로-그린-로드맵&#34;&gt;해커톤으로 그린 로드맵&lt;/h1&gt;
+&lt;p&gt;비교과활동 로드맵 공모전에는 해커톤과 아이디어톤 이야기를 썼습니다. 해커톤의 매력은 짧은 시간 안에 &amp;ldquo;하나의 온전한 결과물&amp;quot;을 끝까지 만든다는 점입니다. 시간과 자원의 제한이 있어야 공학이 된다는 생각도 함께 적었습니다.&lt;/p&gt;
+&lt;h1 id=&#34;학습윤리-포스터&#34;&gt;학습윤리 포스터&lt;/h1&gt;
+&lt;p&gt;아이스크림과 대화 장면을 이용해, 정직이라는 무거운 주제를 가볍게 말 걸 듯 풀어 봤습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/campus-contests/poster-1.png&#34;
+	width=&#34;1130&#34;
+	height=&#34;1600&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/campus-contests/poster-1_hu5bbbb4eeadd20e0518e592527eb40811_680584_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/campus-contests/poster-1_hu5bbbb4eeadd20e0518e592527eb40811_680584_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;SWEET HONOR&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;70&#34;
+		data-flex-basis=&#34;169px&#34;
+	
+&gt; &lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/campus-contests/poster-2.png&#34;
+	width=&#34;1130&#34;
+	height=&#34;1600&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/campus-contests/poster-2_hu5ef0143b3730e2accbc8c7c75ad81ee9_343478_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/campus-contests/poster-2_hu5ef0143b3730e2accbc8c7c75ad81ee9_343478_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;당신도 같은 생각 하고 있다면?&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;70&#34;
+		data-flex-basis=&#34;169px&#34;
+	
+&gt;&lt;/p&gt;</description>
+        </item>
+        <item>
+        <title>NextProp - 2022 G-Star Startup Competition</title>
+        <link>https://www.juwanhan.com/blog/p/nextprop/</link>
+        <pubDate>Tue, 11 Oct 2022 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/nextprop/</guid>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/nextprop/flow.png" alt="Featured image of post NextProp - 2022 G-Star Startup Competition" /&gt;&lt;p&gt;전화와 메신저, 종이 서류로 이어지던 부동산 중개 업무를 한곳에 모으자는 창업 아이디어입니다. 제11회 G-Star 대학생 창업경진대회 동부권에서 장려상을 받았습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;대회&lt;/td&gt;
+&lt;td&gt;제11회 G-Star 대학생 창업경진대회 (동부권)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;시기&lt;/td&gt;
+&lt;td&gt;2022년 하반기&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;주관기관&lt;/td&gt;
+&lt;td&gt;경북창조경제혁신센터&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;결과&lt;/td&gt;
+&lt;td&gt;장려상&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;상금&lt;/td&gt;
+&lt;td&gt;20만원 (안내문 기준)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀원 수&lt;/td&gt;
+&lt;td&gt;4명 (팀원으로 참여)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;대회 규모&lt;/td&gt;
+&lt;td&gt;6개 대학 12팀&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;헛걸음이-생기는-이유&#34;&gt;헛걸음이 생기는 이유&lt;/h1&gt;
+&lt;p&gt;집을 내놓을 때는 보통 공인중개사무소 여러 곳에 함께 의뢰합니다. 그런데 한 곳에서 계약이 진행돼도 다른 곳에 바로 알려지지는 않습니다. 대개 전화나 메신저로 확인해야 하고, 그사이 이미 계약된 집을 보러 가는 일이 생깁니다.&lt;/p&gt;
+&lt;p&gt;저희는 공인중개사를 인터뷰하면서 이 문제를 정리했고, 집을 구하는 사람이 아니라 &lt;strong&gt;공인중개사를 위한 도구&lt;/strong&gt;를 만들기로 했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;계약의-처음부터-끝까지&#34;&gt;계약의 처음부터 끝까지&lt;/h1&gt;
+&lt;p&gt;서비스 이름은 &amp;ldquo;띵동&amp;quot;으로 묶었습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;스케줄링&lt;/strong&gt;: 매물의 계약 상태와 방문 일정을 함께 관리&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;닥스·스캔&lt;/strong&gt;: 주소를 넣어 서류를 발급하고 내용을 분석&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;싸인·페이&lt;/strong&gt;: 표준 계약서 작성과 서명, 송금&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/nextprop/flow.png&#34;
+	width=&#34;1600&#34;
+	height=&#34;883&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/nextprop/flow_hu9a431f373f4870b0b53bf14c93c2ab1f_325457_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/nextprop/flow_hu9a431f373f4870b0b53bf14c93c2ab1f_325457_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;부동산 거래의 흐름과 서비스가 들어갈 자리&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;181&#34;
+		data-flex-basis=&#34;434px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;한꺼번에 다 만들기보다, 매일 쓰게 되는 일정 관리부터 시작해 넓혀 가는 순서로 계획했습니다. 같은 아이디어로 교내 창업경진대회인 제12회 과매기 예선에도 참가했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;상장&#34;&gt;상장&lt;/h1&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/nextprop/award.jpg&#34;
+	width=&#34;1165&#34;
+	height=&#34;1600&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/nextprop/award_hu331605fb34677b09b89206553cdb267b_136311_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/nextprop/award_hu331605fb34677b09b89206553cdb267b_136311_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;제11회 G-Star 대학생 창업경진대회 장려상&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;72&#34;
+		data-flex-basis=&#34;174px&#34;
+	
+&gt;&lt;/p&gt;</description>
+        </item>
+        <item>
+        <title>How Many Will Eat Today? - 2021 Smart Campus Data Competition</title>
+        <link>https://www.juwanhan.com/blog/p/cafeteria-forecast/</link>
+        <pubDate>Fri, 18 Mar 2022 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/cafeteria-forecast/</guid>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/cafeteria-forecast/learning-curve.png" alt="Featured image of post How Many Will Eat Today? - 2021 Smart Campus Data Competition" /&gt;&lt;p&gt;오늘 학생식당에는 몇 명이 올까요? 메뉴와 학사일정, 날씨로 식수인원을 예측하는 모델과 프로그램을 만들어, 제1회 스마트캠퍼스 데이터 경진대회에서 최우수상을 받았습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;대회&lt;/td&gt;
+&lt;td&gt;제1회 스마트캠퍼스 데이터 경진대회 (복지회 식당 데이터 부문)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;기간&lt;/td&gt;
+&lt;td&gt;2021.11 – 2022.01&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;주관기관&lt;/td&gt;
+&lt;td&gt;포스텍 미래도시연구센터&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;결과&lt;/td&gt;
+&lt;td&gt;최우수상&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;상금&lt;/td&gt;
+&lt;td&gt;100만원 (대회 안내 기준)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀원 수&lt;/td&gt;
+&lt;td&gt;3명&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;사용 기술&lt;/td&gt;
+&lt;td&gt;Python, TPOT, ELI5, tkinter&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;숫자로-바꾸기-어려운-것들&#34;&gt;숫자로 바꾸기 어려운 것들&lt;/h1&gt;
+&lt;p&gt;받은 데이터에는 날짜와 메뉴, 식수인원이 있었습니다. 하지만 학생으로서 식당에 가는 이유를 떠올려 보면 그것만으로는 부족했습니다. 그래서 세 가지를 직접 정리해 넣었습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;메뉴&lt;/strong&gt;: 돼지고기, 닭고기, 생선, 특식 등 재료 12가지로 나눠 표시했습니다. 국에 든 고기는 빼고, 햄과 소시지는 가공육으로 묶는 식으로 기준도 정했습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;학사일정&lt;/strong&gt;: 시험, 수강신청, 보강, 방학을 표시했습니다. 기간 중인지, 일주일 전인지, 일주일 뒤인지도 구분했습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;날씨&lt;/strong&gt;: 기온과 강수량, 미세먼지, 폭염과 한파, 태풍 정보를 기상청 자료에서 가져왔습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id=&#34;데이터를-보니&#34;&gt;데이터를 보니&lt;/h1&gt;
+&lt;p&gt;식수인원 상위 30번 가운데 14번이 목요일이었고, 하위 30번 가운데 15번은 일요일이었습니다. 아침은 점심이나 저녁의 3분의 1 정도였습니다. 특정 재료 하나와 식수인원 사이에서는 뚜렷한 상관관계를 찾지 못했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;코로나-이전-데이터를-어떻게-쓸까&#34;&gt;코로나 이전 데이터를 어떻게 쓸까&lt;/h1&gt;
+&lt;p&gt;모델은 자동으로 여러 모델을 비교해 주는 TPOT으로 골랐습니다. 날짜, 메뉴, 날씨, 일정을 모두 넣었을 때 오차가 가장 작았습니다.&lt;/p&gt;
+&lt;p&gt;까다로웠던 것은 코로나19였습니다. 2019년 데이터를 더했더니 오히려 정확도가 떨어졌습니다. 식당을 이용하는 방식 자체가 달라졌기 때문입니다. 여러 조합을 시험한 끝에, &lt;strong&gt;모델을 고를 때는 이전 데이터까지 쓰고 학습은 코로나 이후 데이터로만&lt;/strong&gt; 하기로 했습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/cafeteria-forecast/learning-curve.png&#34;
+	width=&#34;640&#34;
+	height=&#34;480&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/cafeteria-forecast/learning-curve_hufe9d432fe00697259fbaced2aefd8ea2_55658_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/cafeteria-forecast/learning-curve_hufe9d432fe00697259fbaced2aefd8ea2_55658_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;학습 데이터가 늘어날 때의 오차 변화&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;133&#34;
+		data-flex-basis=&#34;320px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h1 id=&#34;식당에서-쓸-수-있게&#34;&gt;식당에서 쓸 수 있게&lt;/h1&gt;
+&lt;p&gt;예측 결과만 내지 않고 실행 프로그램도 함께 만들었습니다. 날짜와 일정, 메뉴, 날씨를 고르고 버튼을 누르면 예상 인원과 앞으로 7일의 추이를 보여줍니다.&lt;/p&gt;
+&lt;h1 id=&#34;상장&#34;&gt;상장&lt;/h1&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/cafeteria-forecast/award.jpg&#34;
+	width=&#34;1150&#34;
+	height=&#34;1600&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/cafeteria-forecast/award_hu4cd1d043edb282bad77891b1a1c6879e_181379_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/cafeteria-forecast/award_hu4cd1d043edb282bad77891b1a1c6879e_181379_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;제1회 스마트캠퍼스 데이터 경진대회 최우수상&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;71&#34;
+		data-flex-basis=&#34;172px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;깃헙: &lt;a class=&#34;link&#34; href=&#34;https://github.com/juwoan0601/2021_SMART_CAMPUS_DATA_COMP&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;2021_SMART_CAMPUS_DATA_COMP&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+        </item>
+        <item>
         <title>COC CAMPUS - Metaverse Campus Contest</title>
         <link>https://www.juwanhan.com/blog/p/coc-campus-metaverse-campus-contest/</link>
         <pubDate>Fri, 14 Jan 2022 00:00:00 +0000</pubDate>
@@ -1011,6 +1467,177 @@
 &gt;&lt;/p&gt;
 &lt;h1 id=&#34;결과&#34;&gt;결과&lt;/h1&gt;
 &lt;p&gt;본선 6팀 가운데 3위를 했습니다. 시간과 날씨 말고도 학교 로고, 숲, 하늘을 비추거나 포카전 점수를 중계하는 방법도 함께 제안했습니다. 늘 그 자리에 있었지만 아무도 보지 않던 것을 다시 보게 만드는 작업이었습니다.&lt;/p&gt;</description>
+        </item>
+        <item>
+        <title>Ponix AI Speaker - 2019 POSTECH UGRP</title>
+        <link>https://www.juwanhan.com/blog/p/ponix-ai-speaker/</link>
+        <pubDate>Wed, 15 Jan 2020 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/ponix-ai-speaker/</guid>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/ponix-ai-speaker/hardware.jpg" alt="Featured image of post Ponix AI Speaker - 2019 POSTECH UGRP" /&gt;&lt;p&gt;포스텍 마스코트 포닉스 모양으로, 학교에 관한 질문에 답하는 AI 스피커를 만든 프로젝트입니다. 2019년 학부생 연구프로그램(UGRP)에서 최우수상을 받았습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;과제명&lt;/td&gt;
+&lt;td&gt;포닉스 AI스피커의 개발을 통한 스마트 캠퍼스의 구축&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;기간&lt;/td&gt;
+&lt;td&gt;2019.04.20 – 2020.01.15&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;주관기관&lt;/td&gt;
+&lt;td&gt;POSTECH 교육혁신센터&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀원 수&lt;/td&gt;
+&lt;td&gt;학부생 3명 (공동연구원으로 참여)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;지도&lt;/td&gt;
+&lt;td&gt;포스텍 컴퓨터공학과 윤은영 교수님&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;결과&lt;/td&gt;
+&lt;td&gt;2019 UGRP 최우수상&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;상금&lt;/td&gt;
+&lt;td&gt;800만원 (공고 기준, 연수비로만 사용)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;규모&lt;/td&gt;
+&lt;td&gt;20과제 내외 선정 (공고 기준)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;사용 기술&lt;/td&gt;
+&lt;td&gt;Python 3, Raspberry Pi, MySQL, AWS EC2, KoNLPy, Google STT/TTS&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;계단에서-스피커로&#34;&gt;계단에서 스피커로&lt;/h1&gt;
+&lt;p&gt;처음 제안한 주제는 스피커가 아니었습니다. 포스텍 학생이라면 수업이 있는 날 한 번은 오르는 78계단에 디스플레이를 달아, 필요한 정보를 주고받는 스마트 사이니지를 만들자는 아이디어였습니다.&lt;/p&gt;
+&lt;p&gt;본 연구에서는 형태가 스피커로 바뀌었지만, 학교 안에서 필요한 정보를 쉽게 얻게 하자는 목표는 그대로였습니다.&lt;/p&gt;
+&lt;h1 id=&#34;음성인식-대신-콘텐츠&#34;&gt;음성인식 대신 콘텐츠&lt;/h1&gt;
+&lt;p&gt;당시 AI 스피커는 인기가 많았지만 불만도 많았습니다. 한국소비자원 조사에서 사용자들은 이런 점을 꼽았습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;일상 환경에서 음성인식이 잘 안 된다 (56%)&lt;/li&gt;
+&lt;li&gt;자연스러운 대화가 안 된다 (45%)&lt;/li&gt;
+&lt;li&gt;외부 소음을 음성 명령으로 오인한다 (37%)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;음성인식 정확도는 대기업들도 계속 투자하던 문제라, 학부생 세 명이 정면으로 풀기는 어렵다고 판단했습니다. 그래서 질문을 바꿨습니다. &lt;strong&gt;쓰이는 장소를 포스텍으로 좁히면, 평범한 음성인식으로도 쓸모 있는 스피커를 만들 수 있지 않을까?&lt;/strong&gt;&lt;/p&gt;
+&lt;h1 id=&#34;뜯어보고-조립해보고&#34;&gt;뜯어보고, 조립해보고&lt;/h1&gt;
+&lt;p&gt;시판 AI 스피커를 사서 써보고, KT 기가지니는 직접 분해해 부품 구성을 살펴봤습니다. 이어서 KT AI Makers Kit와 Google AIY Voice Kit V2를 조립하고 예제를 돌려봤습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/kit.jpg&#34;
+	width=&#34;634&#34;
+	height=&#34;630&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/kit_hub4b97437a883e489bc9e0a881c994290_88944_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/kit_hub4b97437a883e489bc9e0a881c994290_88944_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;조립한 Google AIY Voice Kit V2. 뒤쪽 화면은 KT AI Makers Kit&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;100&#34;
+		data-flex-basis=&#34;241px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;키트를 다뤄보면서 방향이 분명해졌습니다. 음성인식은 이미 있는 모듈에 맡기고, 우리는 &lt;strong&gt;알아들은 문장을 어떻게 처리할지&lt;/strong&gt;에 집중하기로 했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;질문에-답하는-과정&#34;&gt;질문에 답하는 과정&lt;/h1&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/flow.jpg&#34;
+	width=&#34;549&#34;
+	height=&#34;739&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/flow_hu4392a8ae2ed8ca8adce93d337850e4e1_71288_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/flow_hu4392a8ae2ed8ca8adce93d337850e4e1_71288_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;회의에서 그린 동작 흐름&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;74&#34;
+		data-flex-basis=&#34;178px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;듣기&lt;/strong&gt;: 버튼을 누르면 녹음을 시작하고, Google 음성인식으로 말을 텍스트로 바꿉니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;단어 뽑기&lt;/strong&gt;: 문장에서 명사를 골라 학과나 이름 같은 핵심 단어를 찾습니다. 형태소 분석기 하나로는 결과가 아쉬워서 KoNLPy의 한나눔과 Okt 결과를 합쳤습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;질문 고르기&lt;/strong&gt;: 미리 만들어 둔 질문 목록과 비교해 가장 비슷한 질문을 고릅니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;답 만들기&lt;/strong&gt;: 질문에 맞는 정보를 데이터베이스에서 가져와 문장을 완성합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;말하기&lt;/strong&gt;: 완성한 문장을 gTTS로 음성 파일로 만들어 재생합니다.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;가장-비슷한-질문-찾기&#34;&gt;가장 비슷한 질문 찾기&lt;/h2&gt;
+&lt;p&gt;같은 질문도 사람마다 다르게 말합니다. 그래서 세 가지 문자열 유사도를 계산해 평균을 냈습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;레벤슈타인 거리&lt;/strong&gt;: 한 문장을 다른 문장으로 바꾸는 데 필요한 삽입·삭제·치환 횟수&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;해밍 거리&lt;/strong&gt;: 같은 자리의 글자가 서로 다른 개수&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;자로-윙클러 유사도&lt;/strong&gt;: 일치하는 글자와 순서를 보고, 앞부분이 같으면 점수를 더 주는 방식&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;평균이 가장 높은 질문을 고르되, 0.5보다 낮으면 모르는 질문으로 처리했습니다. 엉뚱한 답을 하는 것보다 낫기 때문입니다.&lt;/p&gt;
+&lt;h2 id=&#34;데이터는-스피커-밖에&#34;&gt;데이터는 스피커 밖에&lt;/h2&gt;
+&lt;p&gt;질문 목록과 학과 전화번호, 위치, 졸업 학점 같은 정보는 AWS EC2의 MySQL에 두었습니다. 스피커 안의 라즈베리 파이와 개발용 컴퓨터가 같은 데이터를 쓰고, 스피커를 건드리지 않고도 질문과 답을 늘릴 수 있습니다.&lt;/p&gt;
+&lt;h1 id=&#34;포닉스-모양-만들기&#34;&gt;포닉스 모양 만들기&lt;/h1&gt;
+&lt;p&gt;부품은 KT 키트를 기반으로 하고, 겉모습은 포닉스로 정했습니다. 저는 포닉스를 다각형으로 단순화하고 안쪽 조명으로 스피커의 상태를 보여주는 모습을 스케치했습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/sketch.jpg&#34;
+	width=&#34;370&#34;
+	height=&#34;515&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/sketch_hu0aec309e4c4d1e8d85d8064f4b86cf75_34241_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/sketch_hu0aec309e4c4d1e8d85d8064f4b86cf75_34241_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;다각형 포닉스 스피커 스케치&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;71&#34;
+		data-flex-basis=&#34;172px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;이 아이디어를 3D 프린터로 출력할 수 있는 모델로 옮겼습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/modeling.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;895&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/modeling_hub877f2ea5c6e67f17a5bec3b42e8433e_242097_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/modeling_hub877f2ea5c6e67f17a5bec3b42e8433e_242097_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;Rhino에서 면을 단순화한 모델&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;178&#34;
+		data-flex-basis=&#34;429px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/case.jpg&#34;
+	width=&#34;476&#34;
+	height=&#34;424&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/case_hu07a32fd98192c3d76fa8b35f8afba6e8_17986_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/case_hu07a32fd98192c3d76fa8b35f8afba6e8_17986_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;출력용 케이스 모델&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;112&#34;
+		data-flex-basis=&#34;269px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;3D 모델은 bs3의 &lt;a class=&#34;link&#34; href=&#34;https://www.thingiverse.com/thing:1963807&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;cockatoo&lt;/a&gt;(&lt;a class=&#34;link&#34; href=&#34;https://creativecommons.org/licenses/by-nc-sa/3.0/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;CC BY-NC-SA 3.0&lt;/a&gt;)를 바탕으로 변형했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;결과와-남은-일&#34;&gt;결과와 남은 일&lt;/h1&gt;
+&lt;p&gt;학교에 특화된 질문에 답하는 초기형 스피커를 완성했고, 이 연구로 2019 UGRP 최우수상을 받았습니다.&lt;/p&gt;
+&lt;p&gt;계획했던 단계 중 사용자 피드백을 받아 개선하는 일은 다음 과제로 남았습니다. 학식 메뉴, 교내 회보, 장학금 신청 정보처럼 학생들이 자주 찾는 내용도 더 넣고 싶었던 기능입니다.&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;학교: &lt;a class=&#34;link&#34; href=&#34;https://postech.ac.kr/eng/student-life/undergraduate_research_program.do&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;POSTECH 학부생 연구프로그램(UGRP) 소개&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
         </item>
         <item>
         <title>What should I eat today? - CSED201 OOP</title>

@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en-us" dir="ltr">
+    <head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content='전동 킥보드의 모터와 주행을 모델링하고 속도 제어기 설계하기'>
+<title>Keeping a Scooter at 25 km/h - System Control</title>
+
+<link rel='canonical' href='https://www.juwanhan.com/blog/p/electric-scooter-control/'>
+
+<link rel="stylesheet" href="/blog/scss/style.min.6e1a4f98715b01f796cfe13ed260efbdeffaa0e331dbfb9ae1328c243b798117.css"><meta property='og:title' content='Keeping a Scooter at 25 km/h - System Control'>
+<meta property='og:description' content='전동 킥보드의 모터와 주행을 모델링하고 속도 제어기 설계하기'>
+<meta property='og:url' content='https://www.juwanhan.com/blog/p/electric-scooter-control/'>
+<meta property='og:site_name' content='Juwan Han'>
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='projects' /><meta property='article:tag' content='control' /><meta property='article:tag' content='Simulink' /><meta property='article:published_time' content='2020-12-26T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2020-12-26T00:00:00&#43;00:00'/><meta property='og:image' content='https://www.juwanhan.com/blog/p/electric-scooter-control/speed-response.png' />
+<meta name="twitter:title" content="Keeping a Scooter at 25 km/h - System Control">
+<meta name="twitter:description" content="전동 킥보드의 모터와 주행을 모델링하고 속도 제어기 설계하기"><meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content='https://www.juwanhan.com/blog/p/electric-scooter-control/speed-response.png' />
+    <link rel="shortcut icon" href="images/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column extended"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="Toggle Menu">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+            
+            <figure class="site-avatar">
+                <a href="/blog/">
+                
+                    
+                    
+                    
+                        
+                        <img src="/blog/images/profile_square_hu703fb9dff318081c89de1de4167dd036_31477_300x0_resize_q75_box.jpg" width="300"
+                            height="297" class="site-logo" loading="lazy" alt="Avatar">
+                    
+                
+                </a>
+                
+                    <span class="emoji">🍭</span>
+                
+            </figure>
+            
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/blog">Juwan Han</a></h1>
+            <h2 class="site-description">Welcome, I&#39;m Juwan Han.</h2>
+        </div>
+    </header><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/blog/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>Home</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/blog/about/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="7" r="4" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+</svg>
+
+
+
+                
+                <span>About</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/blog/archives/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>Archives</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/blog/search/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>Search</span>
+            </a>
+        </li>
+        
+
+        <div class="menu-bottom-section">
+            
+            
+                <li id="dark-mode-toggle">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                    <span>Dark Mode</span>
+                </li>
+            
+        </div>
+    </ol>
+</aside>
+
+    
+
+            <main class="main full-width">
+    <article class="has-image main-article">
+    <header class="article-header">
+        <div class="article-image">
+            <a href="/blog/p/electric-scooter-control/">
+                <img src="/blog/p/electric-scooter-control/speed-response_hu09554c0e901e7f464224190e8b252bd4_21552_800x0_resize_box_3.png"
+                        srcset="/blog/p/electric-scooter-control/speed-response_hu09554c0e901e7f464224190e8b252bd4_21552_800x0_resize_box_3.png 800w, /blog/p/electric-scooter-control/speed-response_hu09554c0e901e7f464224190e8b252bd4_21552_1600x0_resize_box_3.png 1600w"
+                        width="800" 
+                        height="522" 
+                        loading="lazy"
+                        alt="Featured image of post Keeping a Scooter at 25 km/h - System Control" />
+                
+            </a>
+        </div>
+    
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            <a href="/blog/categories/coursework/" >
+                Coursework
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/blog/p/electric-scooter-control/">Keeping a Scooter at 25 km/h - System Control</a>
+        </h2>
+    
+        
+        <h3 class="article-subtitle">
+            전동 킥보드의 모터와 주행을 모델링하고 속도 제어기 설계하기
+        </h3>
+        
+    </div>
+
+    
+    
+    
+    
+    <footer class="article-time">
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                <time class="article-time--published">Dec 26, 262612</time>
+            </div>
+        
+
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                <time class="article-time--reading">
+                    1 minute read
+                </time>
+            </div>
+        
+    </footer>
+    
+
+    
+</div>
+
+</header>
+
+    <section class="article-content">
+    
+    
+    <p>전동 킥보드를 시속 25 km까지 빠르고 부드럽게 올리려면 어떻게 제어해야 할까요? 시스템제어 수업의 기말 과제로 모델을 세우고 제어기를 설계했습니다.</p>
+<h1 id="한눈에-보기">한눈에 보기</h1>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>수업</td>
+<td>MECH323 시스템제어, POSTECH 기계공학과</td>
+</tr>
+<tr>
+<td>시기</td>
+<td>2020년 가을학기</td>
+</tr>
+<tr>
+<td>형태</td>
+<td>개인 과제</td>
+</tr>
+<tr>
+<td>사용 기술</td>
+<td>MATLAB, Simulink</td>
+</tr>
+</tbody>
+</table></div>
+<h1 id="왜-킥보드였나">왜 킥보드였나</h1>
+<p>당시 공유 킥보드와 배달 이륜차가 빠르게 늘면서 사고도 함께 늘고 있었습니다. 같은 해에 <a class="link" href="/blog/p/the-cam-less-blackbox-project-scooker/" >이륜차 주행 기록 장치 SCOOKER</a>를 만들었는데, 이 과제에서는 그중 전동 킥보드의 속도 제어를 다뤘습니다.</p>
+<h1 id="둘로-나눠-생각하기">둘로 나눠 생각하기</h1>
+<ul>
+<li><strong>모터</strong>: 전압을 넣으면 바퀴가 돈다. 선형 시스템이라 수업에서 배운 방법을 그대로 쓸 수 있습니다.</li>
+<li><strong>주행</strong>: 바퀴가 돌면 킥보드가 나아간다. 공기저항이 속도의 제곱에 비례해서 비선형 시스템이 됩니다.</li>
+</ul>
+<p>모터는 게인만 높이면 빨라지지만 목표를 지나치게 넘었습니다. 그래서 낮은 게인에 지상 보상기(lag compensator)를 더해 오차를 줄였습니다. 주행 쪽은 선형으로 근사한 뒤 PID 제어기를 맞췄습니다.</p>
+<p><img src="/blog/p/electric-scooter-control/speed-response.png"
+	width="1250"
+	height="816"
+	srcset="/blog/p/electric-scooter-control/speed-response_hu09554c0e901e7f464224190e8b252bd4_21552_480x0_resize_box_3.png 480w, /blog/p/electric-scooter-control/speed-response_hu09554c0e901e7f464224190e8b252bd4_21552_1024x0_resize_box_3.png 1024w"
+	loading="lazy"
+	
+		alt="목표 속도를 넣은 시뮬레이션 결과"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="153"
+		data-flex-basis="367px"
+	
+></p>
+<p>두 제어기를 이어 시속 25 km에 해당하는 초속 7 m를 목표로 넣었고, 처음 정한 응답 시간과 오차 조건을 만족했습니다.</p>
+<h1 id="해결하지-못한-진동">해결하지 못한 진동</h1>
+<p>자료를 찾아보니 모터가 들어간 시스템은 제어 루프 안에 또 다른 루프를 넣는 구조가 더 알맞았습니다. 구조를 바꿔 보자 이번에는 일정한 진동이 생겼습니다.</p>
+<p><img src="/blog/p/electric-scooter-control/oscillation.png"
+	width="1219"
+	height="670"
+	srcset="/blog/p/electric-scooter-control/oscillation_hub2862ffe5162a0544fa16035335c144a_26018_480x0_resize_box_3.png 480w, /blog/p/electric-scooter-control/oscillation_hub2862ffe5162a0544fa16035335c144a_26018_1024x0_resize_box_3.png 1024w"
+	loading="lazy"
+	
+		alt="루프 구조를 바꾼 뒤 남은 진동"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="181"
+		data-flex-basis="436px"
+	
+></p>
+<p>특정 주파수를 줄이는 노치 필터를 넣어도 사라지지 않았습니다. 비선형 시스템에서 나타나는 현상이라 수업에서 배운 범위를 넘는다는 것까지 확인하고, 개선할 점으로 남겼습니다.</p>
+</section>
+
+
+    <footer class="article-footer">
+    
+    <section class="article-tags">
+        
+            <a href="/blog/tags/projects/">projects</a>
+        
+            <a href="/blog/tags/control/">control</a>
+        
+            <a href="/blog/tags/simulink/">Simulink</a>
+        
+    </section>
+
+
+    
+    <section class="article-copyright">
+        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-copyright" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <path d="M14.5 9a3.5 4 0 1 0 0 6" />
+</svg>
+
+
+
+        <span>Licensed under CC BY-NC-SA 4.0</span>
+    </section>
+    </footer>
+
+
+    
+        <link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/katex@0.15.6/dist/katex.min.css"integrity="sha256-J&#43;iAE0sgH8QSz9hpcDxXIftnj65JEZgNhGcgReTTK9s="crossorigin="anonymous"
+            ><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.15.6/dist/katex.min.js"integrity="sha256-InsNdER1b2xUewP&#43;pKCUJpkhiqwHgqiPXDlIk7GzBu4="crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.15.6/dist/contrib/auto-render.min.js"integrity="sha256-y39Mpg7V3D4lhBX4x6O0bUqTV4pSrfgwEfGKfxkOdgI="crossorigin="anonymous"
+                defer
+                >
+            </script><script>
+    window.addEventListener("DOMContentLoaded", () => {
+        renderMathInElement(document.querySelector(`.article-content`), {
+            delimiters: [
+                { left: "$$", right: "$$", display: true },
+                { left: "$", right: "$", display: false },
+                { left: "\\(", right: "\\)", display: false },
+                { left: "\\[", right: "\\]", display: true }
+            ]
+        });})
+</script>
+    
+</article>
+
+    
+
+    
+
+<aside class="related-content--wrapper">
+    <h2 class="section-title">Related content</h2>
+    <div class="related-content">
+        <div class="flex article-list--tile">
+            
+                
+<article class="has-image">
+    <a href="/blog/p/drone-crash-mitigation/">
+        
+        
+            <div class="article-image">
+                <img src="/blog/p/drone-crash-mitigation/drone.dc71c6f538890b039a5ac5882c162b9f_hu234448c006294345d8b5d3b4caf31301_473176_250x150_fill_q75_box_smart1.jpg" 
+                        width="250" 
+                        height="150" 
+                        loading="lazy"
+                        alt="Featured image of post Falling Like a Maple Seed - Drone Crash Mitigation"
+                        data-key="drone-crash-mitigation" 
+                        data-hash="md5-3HHG9TiJCwOaWsWILBYrnw==">
+                
+            </div>
+        
+
+        <div class="article-details">
+            <h2 class="article-title">Falling Like a Maple Seed - Drone Crash Mitigation</h2>
+        </div>
+    </a>
+</article>
+
+            
+        </div>
+    </div>
+</aside>
+
+     
+    
+        
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+            2020 - 
+        
+        2026 Juwan Han
+    </section>
+    
+    <section class="powerby">
+        
+            Carpe diem, And if not now, when? <br/>
+        Built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> <br />
+        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="3.16.0">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
+    </section>
+</footer>
+
+
+    
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+    
+    <div class="pswp__bg"></div>
+
+    
+    <div class="pswp__scroll-wrap">
+
+        
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        
+        <div class="pswp__ui pswp__ui--hidden">
+
+            <div class="pswp__top-bar">
+
+                
+
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                
+                
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.js"integrity="sha256-ePwmChbbvXbsO02lbM3HoHbSHTHFAeChekF1xKJdleo="crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe-ui-default.min.js"integrity="sha256-UKkzOn/w1mBxRmLLGrSeyB4e1xbrp4xylgAWb3M42pU="crossorigin="anonymous"
+                defer
+                >
+            </script><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/default-skin/default-skin.min.css"crossorigin="anonymous"
+            ><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.css"crossorigin="anonymous"
+            >
+
+            </main>
+        </div>
+        <script 
+                src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
+                
+                >
+            </script><script type="text/javascript" src="/blog/ts/main.js" defer></script>
+<script>
+    (function () {
+        const customFont = document.createElement('link');
+        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
+
+        customFont.type = "text/css";
+        customFont.rel = "stylesheet";
+
+        document.head.appendChild(customFont);
+    }());
+</script>
+
+    </body>
+</html>

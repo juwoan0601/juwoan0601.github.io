@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>research on Juwan Han</title>
+        <link>https://www.juwanhan.com/blog/tags/research/</link>
+        <description>Recent content in research on Juwan Han</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en-us</language>
+        <lastBuildDate>Thu, 15 Dec 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/tags/research/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>Moving Things with Bubbles - Undergraduate Research</title>
+        <link>https://www.juwanhan.com/blog/p/soft-assembly-testbed/</link>
+        <pubDate>Thu, 15 Dec 2022 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/soft-assembly-testbed/</guid>
+        <description>&lt;p&gt;부드러운 물체는 집게로 잡으면 쉽게 망가집니다. 학부 마지막 학기에 물속의 공기 방울로 물체를 다루는 방법을 살펴보고, 이를 시험할 장치를 준비했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;과목&lt;/td&gt;
+&lt;td&gt;연구참여 B, POSTECH 기계공학과&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;시기&lt;/td&gt;
+&lt;td&gt;2022년 가을학기&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;주제&lt;/td&gt;
+&lt;td&gt;Soft Assembly를 위한 시험 장치(Test Bed) 제작&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;왜-공기-방울인가&#34;&gt;왜 공기 방울인가&lt;/h1&gt;
+&lt;p&gt;인공장기처럼 부드러운 재료로 된 구조를 만들려면 작은 조각을 상하지 않게 옮기고 쌓아야 합니다. 단단한 집게는 힘 조절이 조금만 어긋나도 재료를 누르거나 찢습니다. 공기 방울은 닿는 면이 부드럽고 모양이 물체에 맞춰 변합니다.&lt;/p&gt;
+&lt;h1 id=&#34;한-일&#34;&gt;한 일&lt;/h1&gt;
+&lt;p&gt;방울과 표면의 힘을 이용한 그리퍼 논문을 읽고, 방울의 크기를 조절하는 방법과 시험 장치에 필요한 부품을 조사했습니다. 매주 연구노트로 과정을 정리했습니다.&lt;/p&gt;
+&lt;p&gt;이듬해 봄, 같은 연구실에서 석사 과정을 시작했습니다. 연구실의 자료와 실험 결과는 여기에 적지 않습니다.&lt;/p&gt;</description>
+        </item>
+        
+    </channel>
+</rss>

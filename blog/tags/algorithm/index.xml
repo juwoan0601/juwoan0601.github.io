@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>algorithm on Juwan Han</title>
+        <link>https://www.juwanhan.com/blog/tags/algorithm/</link>
+        <description>Recent content in algorithm on Juwan Han</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en-us</language>
+        <lastBuildDate>Wed, 23 Jan 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/tags/algorithm/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>Splitting Terrain for Mine-Searching Robots - 2018 UGRP</title>
+        <link>https://www.juwanhan.com/blog/p/swarm-mine-search/</link>
+        <pubDate>Wed, 23 Jan 2019 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/swarm-mine-search/</guid>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/swarm-mine-search/terrain-graph.png" alt="Featured image of post Splitting Terrain for Mine-Searching Robots - 2018 UGRP" /&gt;&lt;p&gt;작은 로봇 여러 대가 지뢰를 찾는다면 땅을 어떻게 나눠 맡겨야 할까요? 1학년 때 학부생 연구프로그램(UGRP)으로 진행한 첫 연구입니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;과제&lt;/td&gt;
+&lt;td&gt;고도 정보를 고려한 지형 분할 (Terrain segmentation using agglomerative clustering)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;기간&lt;/td&gt;
+&lt;td&gt;2018.04 – 2019.01&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;주관기관&lt;/td&gt;
+&lt;td&gt;POSTECH 교육혁신센터&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀원 수&lt;/td&gt;
+&lt;td&gt;4명 (연구책임자)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;연구비&lt;/td&gt;
+&lt;td&gt;200만원&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;사용 기술&lt;/td&gt;
+&lt;td&gt;Python, MATLAB&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;개미에서-시작한-아이디어&#34;&gt;개미에서 시작한 아이디어&lt;/h1&gt;
+&lt;p&gt;처음 주제는 개미였습니다. 개미가 앞선 개미의 흔적을 따라가듯, 로봇이 다른 로봇이 지나간 길을 피해 가면 빈틈없이 탐색할 수 있다고 생각했습니다. 지뢰밭을 격자로 만들고 로봇이 돌아다니는 시뮬레이터를 직접 만들었습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/swarm-mine-search/simulator-1.gif&#34;
+	width=&#34;1561&#34;
+	height=&#34;947&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/swarm-mine-search/simulator-1_hu70fc0269bb77e7899e7268181e91979c_597489_480x0_resize_box.gif 480w, https://www.juwanhan.com/blog/blog/p/swarm-mine-search/simulator-1_hu70fc0269bb77e7899e7268181e91979c_597489_1024x0_resize_box.gif 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;시뮬레이터에서 지뢰를 찾는 모습&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;164&#34;
+		data-flex-basis=&#34;395px&#34;
+	
+&gt; &lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/swarm-mine-search/simulator-2.gif&#34;
+	width=&#34;1832&#34;
+	height=&#34;943&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/swarm-mine-search/simulator-2_hu533d45276a1c291b8275bc7ff6774ea9_664221_480x0_resize_box.gif 480w, https://www.juwanhan.com/blog/blog/p/swarm-mine-search/simulator-2_hu533d45276a1c291b8275bc7ff6774ea9_664221_1024x0_resize_box.gif 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;다른 지도에서 실행한 모습&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;194&#34;
+		data-flex-basis=&#34;466px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;연구를 도와주시던 분들과 논의하면서 질문이 바뀌었습니다. 여러 로봇이 움직이는 방법보다, &lt;strong&gt;애초에 구역을 어떻게 나눠 맡길지&lt;/strong&gt;가 먼저였습니다.&lt;/p&gt;
+&lt;h1 id=&#34;평면이-아닌-땅&#34;&gt;평면이 아닌 땅&lt;/h1&gt;
+&lt;p&gt;지도에서 가까워 보여도 사이에 언덕이 있으면 오래 걸립니다. 그래서 지형을 점과 선으로 바꾸고, 이웃한 두 점의 높이 차이를 선의 비용으로 넣었습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/swarm-mine-search/terrain-graph.png&#34;
+	width=&#34;843&#34;
+	height=&#34;263&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/swarm-mine-search/terrain-graph_hubba871986b1baa81e17e34716519b68a_27384_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/swarm-mine-search/terrain-graph_hubba871986b1baa81e17e34716519b68a_27384_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;지형을 행렬과 그래프로 바꾸는 과정&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;320&#34;
+		data-flex-basis=&#34;769px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;가까운 점끼리 차례로 묶는 병합 군집화로 땅을 나눕니다.&lt;/li&gt;
+&lt;li&gt;점 하나만 남은 구역은 이웃 구역에 합칩니다.&lt;/li&gt;
+&lt;li&gt;가장 오래 걸리는 구역은 K-means로 다시 나눕니다.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/swarm-mine-search/flowchart.png&#34;
+	width=&#34;531&#34;
+	height=&#34;1116&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/swarm-mine-search/flowchart_hu33db20ceb1f15cb4362d9d880b732e8d_42095_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/swarm-mine-search/flowchart_hu33db20ceb1f15cb4362d9d880b732e8d_42095_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;구역을 나누는 순서&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;47&#34;
+		data-flex-basis=&#34;114px&#34;
+	
+&gt; &lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/swarm-mine-search/cost.png&#34;
+	width=&#34;673&#34;
+	height=&#34;450&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/swarm-mine-search/cost_hu6f6958c0edf0e3baf6c277532a83a603_19613_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/swarm-mine-search/cost_hu6f6958c0edf0e3baf6c277532a83a603_19613_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;구역별 비용을 계산하는 방법&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;149&#34;
+		data-flex-basis=&#34;358px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;여러 로봇이 동시에 움직이면 전체 시간은 가장 오래 걸리는 로봇이 정합니다. 그래서 평균이 아니라 최대 비용을 줄이는 것을 목표로 했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;결과&#34;&gt;결과&lt;/h1&gt;
+&lt;p&gt;높이를 고려하지 않았을 때와 비교하니, 경기도 가평군의 실제 지형에서 최대 비용이 2개 구역으로 나눌 때 25%, 6개로 나눌 때 19% 줄었습니다. 직접 만든 경사 지형에서는 44% 줄었습니다.&lt;/p&gt;
+&lt;p&gt;실제 로봇까지 만들지는 못했고, 로봇이 경사와 관계없이 같은 속도로 움직인다고 가정한 시뮬레이션 결과입니다.&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;학교: &lt;a class=&#34;link&#34; href=&#34;https://postech.ac.kr/eng/student-life/undergraduate_research_program.do&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;POSTECH 학부생 연구프로그램(UGRP) 소개&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+        </item>
+        
+    </channel>
+</rss>

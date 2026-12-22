@@ -2,14 +2,143 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://www.juwanhan.com/blog/categories/</loc>
+    <lastmod>2026-10-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/</loc>
+    <lastmod>2026-10-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/paper/</loc>
+    <lastmod>2026-10-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/post/</loc>
+    <lastmod>2026-10-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/prosthesis/</loc>
+    <lastmod>2026-10-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/categories/publication/</loc>
+    <lastmod>2026-10-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/semg/</loc>
+    <lastmod>2026-10-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/paper-prosthetic-shared-control/</loc>
+    <lastmod>2026-10-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/</loc>
+    <lastmod>2026-10-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/app/</loc>
+    <lastmod>2026-04-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/flutter/</loc>
+    <lastmod>2026-04-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/haptics/</loc>
+    <lastmod>2026-04-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/categories/maker/</loc>
+    <lastmod>2026-04-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/projects/</loc>
+    <lastmod>2026-04-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/viberun/</loc>
+    <lastmod>2026-04-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/paper-peripheral-nerve/</loc>
+    <lastmod>2026-02-05T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/neural-interface/</loc>
+    <lastmod>2026-02-05T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/signal-processing/</loc>
+    <lastmod>2026-02-05T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://www.juwanhan.com/blog/categories/achievement/</loc>
-    <lastmod>2022-01-14T00:00:00+00:00</lastmod>
+    <lastmod>2025-07-09T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.juwanhan.com/blog/categories/award/</loc>
-    <lastmod>2022-01-14T00:00:00+00:00</lastmod>
+    <lastmod>2025-07-09T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.juwanhan.com/blog/categories/</loc>
-    <lastmod>2022-01-14T00:00:00+00:00</lastmod>
+    <loc>https://www.juwanhan.com/blog/p/paper-vibrotactile-biofeedback/</loc>
+    <lastmod>2025-07-09T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/wearable/</loc>
+    <lastmod>2025-07-09T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/exoskeleton/</loc>
+    <lastmod>2025-05-23T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/paper-rodent-exoskeleton/</loc>
+    <lastmod>2025-05-23T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/rehabilitation/</loc>
+    <lastmod>2025-05-23T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/gait-analysis/</loc>
+    <lastmod>2025-02-14T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/thesis-nerve-stimulation-gait/</loc>
+    <lastmod>2025-02-14T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/thesis/</loc>
+    <lastmod>2025-02-14T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/dining-service-design/</loc>
+    <lastmod>2023-06-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/system-design/</loc>
+    <lastmod>2023-06-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/categories/coursework/</loc>
+    <lastmod>2022-12-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/drone/</loc>
+    <lastmod>2022-12-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/drone-crash-mitigation/</loc>
+    <lastmod>2022-12-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/mechanical-design/</loc>
+    <lastmod>2022-12-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/soft-assembly-testbed/</loc>
+    <lastmod>2022-12-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/categories/research/</loc>
+    <lastmod>2022-12-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/research/</loc>
+    <lastmod>2022-12-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/soft-robotics/</loc>
+    <lastmod>2022-12-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/design/</loc>
+    <lastmod>2022-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/campus-contests/</loc>
+    <lastmod>2022-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/writing/</loc>
+    <lastmod>2022-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/nextprop/</loc>
+    <lastmod>2022-10-11T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/startup/</loc>
+    <lastmod>2022-10-11T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/data/</loc>
+    <lastmod>2022-03-18T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/cafeteria-forecast/</loc>
+    <lastmod>2022-03-18T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/machine-learning/</loc>
+    <lastmod>2022-03-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.juwanhan.com/blog/p/coc-campus-metaverse-campus-contest/</loc>
     <lastmod>2022-01-14T00:00:00+00:00</lastmod>
@@ -17,14 +146,23 @@
     <loc>https://www.juwanhan.com/blog/tags/contest/</loc>
     <lastmod>2022-01-14T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.juwanhan.com/blog/</loc>
-    <lastmod>2022-01-14T00:00:00+00:00</lastmod>
+    <loc>https://www.juwanhan.com/blog/categories/competition/</loc>
+    <lastmod>2021-12-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.juwanhan.com/blog/post/</loc>
-    <lastmod>2022-01-14T00:00:00+00:00</lastmod>
+    <loc>https://www.juwanhan.com/blog/tags/optimization/</loc>
+    <lastmod>2021-12-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.juwanhan.com/blog/tags/</loc>
-    <lastmod>2022-01-14T00:00:00+00:00</lastmod>
+    <loc>https://www.juwanhan.com/blog/p/data-science-competition/</loc>
+    <lastmod>2021-12-20T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/ai/</loc>
+    <lastmod>2021-09-30T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/computer-vision/</loc>
+    <lastmod>2021-09-30T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/korean-ocr/</loc>
+    <lastmod>2021-09-30T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.juwanhan.com/blog/about/</loc>
     <lastmod>2021-09-12T00:00:00+00:00</lastmod>
@@ -32,14 +170,47 @@
     <loc>https://www.juwanhan.com/blog/page/</loc>
     <lastmod>2021-09-12T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.juwanhan.com/blog/tags/ai/</loc>
-    <lastmod>2021-08-28T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://www.juwanhan.com/blog/tags/hackathon/</loc>
     <lastmod>2021-08-28T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.juwanhan.com/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/</loc>
     <lastmod>2021-08-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/arduino/</loc>
+    <lastmod>2021-08-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/iot/</loc>
+    <lastmod>2021-08-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/iotopus/</loc>
+    <lastmod>2021-08-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/raspberry-pi/</loc>
+    <lastmod>2021-08-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/autologis/</loc>
+    <lastmod>2021-07-09T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/categories/startup/</loc>
+    <lastmod>2021-07-09T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/lego-train/</loc>
+    <lastmod>2021-07-04T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/lego/</loc>
+    <lastmod>2021-07-04T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/maker/</loc>
+    <lastmod>2021-07-04T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/cad/</loc>
+    <lastmod>2021-05-30T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/categories/education/</loc>
+    <lastmod>2021-05-30T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/education/</loc>
+    <lastmod>2021-05-30T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.juwanhan.com/blog/p/meta-verse-for-engineer-meta-smith/</loc>
     <lastmod>2021-05-30T00:00:00+00:00</lastmod>
@@ -50,8 +221,20 @@
     <loc>https://www.juwanhan.com/blog/tags/oculus-quest-2/</loc>
     <lastmod>2021-05-30T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://www.juwanhan.com/blog/p/teaching/</loc>
+    <lastmod>2021-05-30T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://www.juwanhan.com/blog/tags/vr/</loc>
     <lastmod>2021-05-30T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/categories/design/</loc>
+    <lastmod>2021-03-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/video/</loc>
+    <lastmod>2021-03-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/video-collection/</loc>
+    <lastmod>2021-03-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.juwanhan.com/blog/tags/restaurant/</loc>
     <lastmod>2021-02-01T00:00:00+00:00</lastmod>
@@ -62,8 +245,23 @@
     <loc>https://www.juwanhan.com/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/</loc>
     <lastmod>2021-02-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.juwanhan.com/blog/tags/projects/</loc>
-    <lastmod>2020-11-12T00:00:00+00:00</lastmod>
+    <loc>https://www.juwanhan.com/blog/p/smart-farm/</loc>
+    <lastmod>2021-01-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/sensor/</loc>
+    <lastmod>2021-01-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/control/</loc>
+    <lastmod>2020-12-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/electric-scooter-control/</loc>
+    <lastmod>2020-12-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/simulink/</loc>
+    <lastmod>2020-12-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/dengai/</loc>
+    <lastmod>2020-12-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.juwanhan.com/blog/p/the-cam-less-blackbox-project-scooker/</loc>
     <lastmod>2020-11-12T00:00:00+00:00</lastmod>
@@ -71,8 +269,17 @@
     <loc>https://www.juwanhan.com/blog/p/show-your-avater-in-zepeto-world-cup-junction-x-seoul-2020/</loc>
     <lastmod>2020-10-09T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://www.juwanhan.com/blog/p/design-collection/</loc>
+    <lastmod>2020-10-01T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://www.juwanhan.com/blog/p/untact-order-system-sba-hackathon/</loc>
     <lastmod>2020-08-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/musical-keyboard-maker/</loc>
+    <lastmod>2020-08-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/woodworking/</loc>
+    <lastmod>2020-08-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.juwanhan.com/blog/p/lets-color-the-clouds-postech-library-union-laon-idea-hackathon/</loc>
     <lastmod>2020-05-29T00:00:00+00:00</lastmod>
@@ -80,14 +287,41 @@
     <loc>https://www.juwanhan.com/blog/tags/library/</loc>
     <lastmod>2020-05-29T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://www.juwanhan.com/blog/p/ponix-ai-speaker/</loc>
+    <lastmod>2020-01-15T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://www.juwanhan.com/blog/tags/menu/</loc>
     <lastmod>2019-11-17T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.juwanhan.com/blog/p/what-should-i-eat-today-csed201-oop/</loc>
     <lastmod>2019-11-17T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://www.juwanhan.com/blog/categories/experience/</loc>
+    <lastmod>2019-08-09T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/internship/</loc>
+    <lastmod>2019-08-09T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/midas-internship/</loc>
+    <lastmod>2019-08-09T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/3d-printing/</loc>
+    <lastmod>2019-06-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/ir-tank/</loc>
+    <lastmod>2019-06-01T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://www.juwanhan.com/blog/archives/</loc>
     <lastmod>2019-05-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/algorithm/</loc>
+    <lastmod>2019-01-23T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/tags/robotics/</loc>
+    <lastmod>2019-01-23T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.juwanhan.com/blog/p/swarm-mine-search/</loc>
+    <lastmod>2019-01-23T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.juwanhan.com/blog/tags/college-mate/</loc>
     <lastmod>2018-11-12T00:00:00+00:00</lastmod>
@@ -97,8 +331,6 @@
   </url><url>
     <loc>https://www.juwanhan.com/blog/categories/picnic/</loc>
     <lastmod>2018-11-12T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.juwanhan.com/blog/categories/research/</loc>
   </url><url>
     <loc>https://www.juwanhan.com/blog/search/</loc>
   </url><url>

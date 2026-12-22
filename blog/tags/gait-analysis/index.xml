@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>gait analysis on Juwan Han</title>
+        <link>https://www.juwanhan.com/blog/tags/gait-analysis/</link>
+        <description>Recent content in gait analysis on Juwan Han</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en-us</language>
+        <lastBuildDate>Fri, 14 Feb 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/tags/gait-analysis/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>Restoring Sensation, Measured by Gait - Master&#39;s Thesis</title>
+        <link>https://www.juwanhan.com/blog/p/thesis-nerve-stimulation-gait/</link>
+        <pubDate>Fri, 14 Feb 2025 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/thesis-nerve-stimulation-gait/</guid>
+        <description>&lt;p&gt;발의 감각이 사라지면 걸음은 어떻게 달라질까요? 그리고 신경을 자극해 감각을 대신 넣어줄 수 있을까요? 석사 과정 동안 이 질문을 실험할 수 있는 시스템을 만들었습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;학위논문&lt;/td&gt;
+&lt;td&gt;Development of Peripheral Nerve Stimulation System with Gait Analysis for Sensory Function Restoration&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;학위&lt;/td&gt;
+&lt;td&gt;POSTECH 기계공학과 석사, 2025년 2월&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;지도교수&lt;/td&gt;
+&lt;td&gt;김기훈 교수님&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;관련 발표&lt;/td&gt;
+&lt;td&gt;Hybrid Color-based Small Animal Gait Analysis System and its Application in Sensory Nerve Impaired Model (KRoC 2025)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;감각만-지운-걸음&#34;&gt;감각만 지운 걸음&lt;/h1&gt;
+&lt;p&gt;걷는 데에는 근육만큼이나 감각이 중요합니다. 하지만 신경을 다치면 보통 감각과 운동이 함께 나빠져서, 감각만의 역할을 떼어 보기가 어렵습니다.&lt;/p&gt;
+&lt;p&gt;그래서 뒷다리의 운동 기능은 남겨 두고 감각만 막은 쥐 모델을 사용했습니다. 실험은 세 단계로 나눴습니다.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;평소의 걸음&lt;/li&gt;
+&lt;li&gt;감각을 막았을 때의 걸음&lt;/li&gt;
+&lt;li&gt;신경 자극으로 감각을 되돌리는 단계&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h1 id=&#34;색깔-점으로-걸음-읽기&#34;&gt;색깔 점으로 걸음 읽기&lt;/h1&gt;
+&lt;p&gt;쥐의 관절에 색깔 마커를 붙이고 영상에서 위치를 추적했습니다. 이 값으로 관절 각도와 양쪽 다리의 대칭을 계산합니다. 마커를 찾는 프로그램은 Python으로 만들었고, 이 보행 분석 방법은 KRoC 2025에서 따로 발표했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;누르면-자극한다&#34;&gt;누르면 자극한다&lt;/h1&gt;
+&lt;p&gt;감각을 되돌리는 부분에서는 궁둥신경에 신경을 감싸는 커프형 전극을 사용했습니다. 촉각 센서가 압력을 느끼면 그에 맞춰 실시간으로 신경을 자극합니다. 막힌 감각의 길을 센서와 전극이 대신하는 구조입니다.&lt;/p&gt;
+&lt;h1 id=&#34;알게-된-것&#34;&gt;알게 된 것&lt;/h1&gt;
+&lt;p&gt;감각을 막자 걸음의 균형과 대칭이 뚜렷하게 달라졌고, 변화는 발목에서 특히 컸습니다. 실시간 자극 시스템은 감각을 대신 전달할 수 있다는 가능성을 확인하는 단계까지 만들었습니다.&lt;/p&gt;
+&lt;p&gt;발목이 중요하다는 관찰은 비슷한 시기에 진행한 &lt;a class=&#34;link&#34; href=&#34;https://www.juwanhan.com/blog/blog/p/paper-rodent-exoskeleton/&#34; &gt;쥐 발목 외골격 연구&lt;/a&gt;와도 맞닿아 있습니다.&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;학위논문: &lt;a class=&#34;link&#34; href=&#34;https://postech.dcollection.net/srch/srchDetail/200000864451&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;POSTECH 도서관 dCollection&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+        </item>
+        
+    </channel>
+</rss>

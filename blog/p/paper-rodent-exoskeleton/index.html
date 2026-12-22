@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en-us" dir="ltr">
+    <head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content='쥐가 걷는 동안 발목을 움직여 주는 가벼운 외골격과 보행 분석 시스템'>
+<title>In-Vivo Cable-Driven Rodent Ankle Exoskeleton - ICRA 2025 Best Paper in Medical Robotics</title>
+
+<link rel='canonical' href='https://www.juwanhan.com/blog/p/paper-rodent-exoskeleton/'>
+
+<link rel="stylesheet" href="/blog/scss/style.min.6e1a4f98715b01f796cfe13ed260efbdeffaa0e331dbfb9ae1328c243b798117.css"><meta property='og:title' content='In-Vivo Cable-Driven Rodent Ankle Exoskeleton - ICRA 2025 Best Paper in Medical Robotics'>
+<meta property='og:description' content='쥐가 걷는 동안 발목을 움직여 주는 가벼운 외골격과 보행 분석 시스템'>
+<meta property='og:url' content='https://www.juwanhan.com/blog/p/paper-rodent-exoskeleton/'>
+<meta property='og:site_name' content='Juwan Han'>
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='paper' /><meta property='article:tag' content='exoskeleton' /><meta property='article:tag' content='rehabilitation' /><meta property='article:published_time' content='2025-05-23T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2025-05-23T00:00:00&#43;00:00'/>
+<meta name="twitter:title" content="In-Vivo Cable-Driven Rodent Ankle Exoskeleton - ICRA 2025 Best Paper in Medical Robotics">
+<meta name="twitter:description" content="쥐가 걷는 동안 발목을 움직여 주는 가벼운 외골격과 보행 분석 시스템">
+    <link rel="shortcut icon" href="images/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column extended"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="Toggle Menu">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+            
+            <figure class="site-avatar">
+                <a href="/blog/">
+                
+                    
+                    
+                    
+                        
+                        <img src="/blog/images/profile_square_hu703fb9dff318081c89de1de4167dd036_31477_300x0_resize_q75_box.jpg" width="300"
+                            height="297" class="site-logo" loading="lazy" alt="Avatar">
+                    
+                
+                </a>
+                
+                    <span class="emoji">🍭</span>
+                
+            </figure>
+            
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/blog">Juwan Han</a></h1>
+            <h2 class="site-description">Welcome, I&#39;m Juwan Han.</h2>
+        </div>
+    </header><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/blog/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>Home</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/blog/about/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="7" r="4" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+</svg>
+
+
+
+                
+                <span>About</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/blog/archives/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>Archives</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/blog/search/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>Search</span>
+            </a>
+        </li>
+        
+
+        <div class="menu-bottom-section">
+            
+            
+                <li id="dark-mode-toggle">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                    <span>Dark Mode</span>
+                </li>
+            
+        </div>
+    </ol>
+</aside>
+
+    
+
+            <main class="main full-width">
+    <article class="main-article">
+    <header class="article-header">
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            <a href="/blog/categories/publication/" >
+                Publication
+            </a>
+        
+            <a href="/blog/categories/achievement/" style="background-color: #2a9d8f; color: #fff;">
+                Achievement
+            </a>
+        
+            <a href="/blog/categories/award/" style="background-color: #e8e069; color: #fff;">
+                Award
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/blog/p/paper-rodent-exoskeleton/">In-Vivo Cable-Driven Rodent Ankle Exoskeleton - ICRA 2025 Best Paper in Medical Robotics</a>
+        </h2>
+    
+        
+        <h3 class="article-subtitle">
+            쥐가 걷는 동안 발목을 움직여 주는 가벼운 외골격과 보행 분석 시스템
+        </h3>
+        
+    </div>
+
+    
+    
+    
+    
+    <footer class="article-time">
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                <time class="article-time--published">May 23, 232312</time>
+            </div>
+        
+
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                <time class="article-time--reading">
+                    2 minute read
+                </time>
+            </div>
+        
+    </footer>
+    
+
+    
+</div>
+
+</header>
+
+    <section class="article-content">
+    
+    
+    <p>살아 있는 쥐의 발목에 입히는 외골격 로봇을 만들고, 로봇이 자연스러운 걸음을 얼마나 방해하는지 확인한 연구입니다. ICRA 2025에서 의료 로봇 분야 최우수논문상을 받았습니다.</p>
+<h1 id="한눈에-보기">한눈에 보기</h1>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>논문</td>
+<td>In-Vivo Cable-Driven Rodent Ankle Exoskeleton System for Sensorimotor Rehabilitation</td>
+</tr>
+<tr>
+<td>저자</td>
+<td>Juwan Han, Seunghyeon Park, Keehoon Kim</td>
+</tr>
+<tr>
+<td>학회</td>
+<td>IEEE International Conference on Robotics and Automation (ICRA) 2025, 미국 애틀랜타</td>
+</tr>
+<tr>
+<td>쪽</td>
+<td>6161–6167</td>
+</tr>
+<tr>
+<td>결과</td>
+<td>Best Paper Award in Medical Robotics</td>
+</tr>
+</tbody>
+</table></div>
+<h1 id="왜-쥐에게-외골격을-입히나">왜 쥐에게 외골격을 입히나</h1>
+<p>재활용 외골격이 감각과 운동 기능의 회복에 어떤 영향을 주는지 알려면, 로봇을 입은 몸 안에서 일어나는 변화까지 봐야 합니다. 사람에게서는 하기 어려운 실험이라 동물 모델이 필요합니다.</p>
+<p>문제는 크기입니다. 쥐의 발목에 모터를 그대로 얹으면 그 무게만으로 걸음이 달라집니다. 로봇의 효과를 보려는 실험인데 로봇의 무게를 재는 셈이 됩니다.</p>
+<h1 id="모터를-몸에서-떼어내기">모터를 몸에서 떼어내기</h1>
+<p>그래서 구동부를 몸에서 분리했습니다. 발목에는 가벼운 외골격만 두고, 힘은 케이블로 전달합니다. 시스템은 세 부분으로 이루어집니다.</p>
+<ul>
+<li><strong>외골격</strong>: 발목의 움직임을 만들고, 관절이 움직이는 느낌을 되돌려 줍니다.</li>
+<li><strong>카메라</strong>: 걷는 동안의 관절 각도를 기록합니다.</li>
+<li><strong>트레드밀</strong>: 피드백 제어로 속도를 맞춰 쥐가 계속 걷게 합니다.</li>
+</ul>
+<div class="video-wrapper">
+    <iframe loading="lazy" 
+            src="https://www.youtube.com/embed/J69kpFByCW0" 
+            allowfullscreen 
+            title="YouTube Video"
+    >
+    </iframe>
+</div>
+
+<h1 id="걸음이-얼마나-달라졌나">걸음이 얼마나 달라졌나</h1>
+<p>마취한 상태와 깨어 있는 상태에서 모두 실험했습니다. 자연스러운 걸음과 외골격을 입은 걸음의 관절 각도를 두 가지 지표로 비교했습니다. 하나는 두 움직임의 모양 차이를 재는 동적 시간 워핑(DTW) 거리이고, 다른 하나는 피어슨 상관계수입니다.</p>
+<ul>
+<li>무릎 관절은 조건과 관계없이 자연스러운 걸음과 비슷했습니다.</li>
+<li>외골격이 능동적으로 힘을 줄 때는 세 관절 모두 최대 각도가 자연스러운 걸음보다 커졌습니다.</li>
+</ul>
+<p>걸음을 크게 방해하지 않으면서 원하는 움직임을 더할 수 있다는 뜻입니다.</p>
+<h1 id="수상">수상</h1>
+<p>심사 측은 단순하고 저렴하면서도 효과적인 외골격이라는 점, 그리고 사람의 감각·운동 능력을 회복하는 연구로 이어질 수 있다는 점을 높게 평가했습니다. 애틀랜타에서의 기록은 연구실 영상에 남아 있습니다.</p>
+<div class="video-wrapper">
+    <iframe loading="lazy" 
+            src="https://www.youtube.com/embed/-g6RaNz8MX8" 
+            allowfullscreen 
+            title="YouTube Video"
+    >
+    </iframe>
+</div>
+
+<h1 id="관련-링크">관련 링크</h1>
+<ul>
+<li>논문: <a class="link" href="https://ieeexplore.ieee.org/document/11128320"  target="_blank" rel="noopener"
+    >IEEE Xplore</a></li>
+<li>수상: <a class="link" href="https://2025.ieee-icra.org/program/awards-and-finalists/"  target="_blank" rel="noopener"
+    >ICRA 2025 Awards and Finalists</a>, <a class="link" href="https://march.postech.ac.kr/best-paper-award-at-icra-2025/"  target="_blank" rel="noopener"
+    >MARCH 연구실 소식</a></li>
+</ul>
+</section>
+
+
+    <footer class="article-footer">
+    
+    <section class="article-tags">
+        
+            <a href="/blog/tags/paper/">paper</a>
+        
+            <a href="/blog/tags/exoskeleton/">exoskeleton</a>
+        
+            <a href="/blog/tags/rehabilitation/">rehabilitation</a>
+        
+    </section>
+
+
+    
+    <section class="article-copyright">
+        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-copyright" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <path d="M14.5 9a3.5 4 0 1 0 0 6" />
+</svg>
+
+
+
+        <span>Licensed under CC BY-NC-SA 4.0</span>
+    </section>
+    </footer>
+
+
+    
+        <link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/katex@0.15.6/dist/katex.min.css"integrity="sha256-J&#43;iAE0sgH8QSz9hpcDxXIftnj65JEZgNhGcgReTTK9s="crossorigin="anonymous"
+            ><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.15.6/dist/katex.min.js"integrity="sha256-InsNdER1b2xUewP&#43;pKCUJpkhiqwHgqiPXDlIk7GzBu4="crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.15.6/dist/contrib/auto-render.min.js"integrity="sha256-y39Mpg7V3D4lhBX4x6O0bUqTV4pSrfgwEfGKfxkOdgI="crossorigin="anonymous"
+                defer
+                >
+            </script><script>
+    window.addEventListener("DOMContentLoaded", () => {
+        renderMathInElement(document.querySelector(`.article-content`), {
+            delimiters: [
+                { left: "$$", right: "$$", display: true },
+                { left: "$", right: "$", display: false },
+                { left: "\\(", right: "\\)", display: false },
+                { left: "\\[", right: "\\]", display: true }
+            ]
+        });})
+</script>
+    
+</article>
+
+    
+
+    
+
+<aside class="related-content--wrapper">
+    <h2 class="section-title">Related content</h2>
+    <div class="related-content">
+        <div class="flex article-list--tile">
+            
+                
+<article class="">
+    <a href="/blog/p/paper-vibrotactile-biofeedback/">
+        
+        
+
+        <div class="article-details">
+            <h2 class="article-title">Feeling an Expert&#39;s Muscles - WHC 2025</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="">
+    <a href="/blog/p/dining-service-design/">
+        
+        
+
+        <div class="article-details">
+            <h2 class="article-title">Shorter Lines for Lunch - Complex System Design</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="has-image">
+    <a href="/blog/p/campus-contests/">
+        
+        
+            <div class="article-image">
+                <img src="/blog/p/campus-contests/poster-1.b500983ea1d93107cd1d62bf6d6c1c5b_hu5bbbb4eeadd20e0518e592527eb40811_680584_250x150_fill_box_smart1_3.png" 
+                        width="250" 
+                        height="150" 
+                        loading="lazy"
+                        alt="Featured image of post Posters, Portfolios, Roadmaps - Campus Contests"
+                        data-key="campus-contests" 
+                        data-hash="md5-tQCYPqHZMQfNHWK/bWwcWw==">
+                
+            </div>
+        
+
+        <div class="article-details">
+            <h2 class="article-title">Posters, Portfolios, Roadmaps - Campus Contests</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="has-image">
+    <a href="/blog/p/nextprop/">
+        
+        
+            <div class="article-image">
+                <img src="/blog/p/nextprop/flow.1d0777d9d8ef0acc0437f26ffce99a08_hu9a431f373f4870b0b53bf14c93c2ab1f_325457_250x150_fill_box_smart1_3.png" 
+                        width="250" 
+                        height="150" 
+                        loading="lazy"
+                        alt="Featured image of post NextProp - 2022 G-Star Startup Competition"
+                        data-key="nextprop" 
+                        data-hash="md5-HQd32djvCswEN/Jv/OmaCA==">
+                
+            </div>
+        
+
+        <div class="article-details">
+            <h2 class="article-title">NextProp - 2022 G-Star Startup Competition</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="has-image">
+    <a href="/blog/p/cafeteria-forecast/">
+        
+        
+            <div class="article-image">
+                <img src="/blog/p/cafeteria-forecast/learning-curve.bc6002ff4629d7939dc47d61a7c05a85_hufe9d432fe00697259fbaced2aefd8ea2_55658_250x150_fill_box_smart1_3.png" 
+                        width="250" 
+                        height="150" 
+                        loading="lazy"
+                        alt="Featured image of post How Many Will Eat Today? - 2021 Smart Campus Data Competition"
+                        data-key="cafeteria-forecast" 
+                        data-hash="md5-vGAC/0Yp15OdxH1hp8BahQ==">
+                
+            </div>
+        
+
+        <div class="article-details">
+            <h2 class="article-title">How Many Will Eat Today? - 2021 Smart Campus Data Competition</h2>
+        </div>
+    </a>
+</article>
+
+            
+        </div>
+    </div>
+</aside>
+
+     
+    
+        
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+            2020 - 
+        
+        2026 Juwan Han
+    </section>
+    
+    <section class="powerby">
+        
+            Carpe diem, And if not now, when? <br/>
+        Built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> <br />
+        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="3.16.0">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
+    </section>
+</footer>
+
+
+    
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+    
+    <div class="pswp__bg"></div>
+
+    
+    <div class="pswp__scroll-wrap">
+
+        
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        
+        <div class="pswp__ui pswp__ui--hidden">
+
+            <div class="pswp__top-bar">
+
+                
+
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                
+                
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.js"integrity="sha256-ePwmChbbvXbsO02lbM3HoHbSHTHFAeChekF1xKJdleo="crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe-ui-default.min.js"integrity="sha256-UKkzOn/w1mBxRmLLGrSeyB4e1xbrp4xylgAWb3M42pU="crossorigin="anonymous"
+                defer
+                >
+            </script><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/default-skin/default-skin.min.css"crossorigin="anonymous"
+            ><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.css"crossorigin="anonymous"
+            >
+
+            </main>
+        </div>
+        <script 
+                src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
+                
+                >
+            </script><script type="text/javascript" src="/blog/ts/main.js" defer></script>
+<script>
+    (function () {
+        const customFont = document.createElement('link');
+        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
+
+        customFont.type = "text/css";
+        customFont.rel = "stylesheet";
+
+        document.head.appendChild(customFont);
+    }());
+</script>
+
+    </body>
+</html>

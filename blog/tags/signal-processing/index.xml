@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>signal processing on Juwan Han</title>
+        <link>https://www.juwanhan.com/blog/tags/signal-processing/</link>
+        <description>Recent content in signal processing on Juwan Han</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en-us</language>
+        <lastBuildDate>Thu, 05 Feb 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/tags/signal-processing/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>Listening to Peripheral Nerves - KRoC 2024, 2026</title>
+        <link>https://www.juwanhan.com/blog/p/paper-peripheral-nerve/</link>
+        <pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/paper-peripheral-nerve/</guid>
+        <description>&lt;p&gt;신경을 찌르지 않고 감싸기만 하는 전극으로 말초신경의 신호를 읽는 연구입니다. 2024년에는 감각 신호가 시작되는 순간을 찾는 방법을, 2026년에는 고유감각 정보를 구분하는 주제를 한국로봇종합학술대회(KRoC)에서 발표했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;2024 논문&lt;/td&gt;
+&lt;td&gt;시간 영역 특징에 기반한 말초신경활동전위 개시 감지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2024 저자&lt;/td&gt;
+&lt;td&gt;한주완, 최서영, 김기훈&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2026 논문&lt;/td&gt;
+&lt;td&gt;Decoding Proprioceptive Information from Peripheral Nerve Activity via Spike Sorting Feature&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2026 저자&lt;/td&gt;
+&lt;td&gt;한주완, 김기훈&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;학회&lt;/td&gt;
+&lt;td&gt;한국로봇종합학술대회 (KRoC)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;다치지-않게-읽으면-신호가-작다&#34;&gt;다치지 않게 읽으면 신호가 작다&lt;/h1&gt;
+&lt;p&gt;말초신경에는 감각과 운동 정보가 그대로 흐릅니다. 이 신호를 읽을 수 있으면 신경과 연결된 의수를 만들거나 신경 조절 치료에 쓸 수 있습니다.&lt;/p&gt;
+&lt;p&gt;전극을 신경 안에 꽂으면 신호는 또렷하지만 신경이 다칩니다. 신경을 감싸는 커프형 전극은 손상이 적은 대신 신호가 작고, 수백 개 신경섬유의 신호가 한꺼번에 섞여 들어옵니다.&lt;/p&gt;
+&lt;h1 id=&#34;근전도에서-빌려온-방법&#34;&gt;근전도에서 빌려온 방법&lt;/h1&gt;
+&lt;p&gt;여러 신호가 합쳐져 들어온다는 점은 피부에서 재는 근전도와 닮았습니다. 그래서 근전도 분석에 오래 쓰인 세 가지 특징을 신경 신호에 적용했습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;평균 절댓값 (MAV)&lt;/li&gt;
+&lt;li&gt;분산 (VAR)&lt;/li&gt;
+&lt;li&gt;0을 지나는 횟수 (Zero-Crossing, ZC)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;마취한 쥐의 발바닥을 누르면서 궁둥신경의 신호와 압력 센서 값을 함께 기록하고, 신경 신호만으로 찾은 시작점이 실제로 누른 순간과 맞는지 비교했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;결과&#34;&gt;결과&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;세 특징 모두 압력 센서와 ±35 ms 안에서 신호의 시작을 찾았습니다.&lt;/li&gt;
+&lt;li&gt;누르고 있는지를 0과 1로 나타내 비교하면 ZC의 오류율이 2.6%로 가장 낮았습니다.&lt;/li&gt;
+&lt;li&gt;신호 대 잡음비는 2.84 ± 0.49 dB였습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id=&#34;다음-질문&#34;&gt;다음 질문&lt;/h1&gt;
+&lt;p&gt;2024년의 질문이 &amp;ldquo;신호가 언제 시작됐나&amp;quot;였다면, 2026년의 질문은 &amp;ldquo;그 신호가 무엇을 말하나&amp;quot;입니다. 개별 신경 신호의 모양을 나누는 스파이크 정렬 특징을 이용해, 몸의 위치와 움직임을 느끼는 고유감각 정보를 구분하는 주제로 발표했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;학회: &lt;a class=&#34;link&#34; href=&#34;https://kros.org/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;한국로봇학회&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;연구실: &lt;a class=&#34;link&#34; href=&#34;https://march.postech.ac.kr/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;MARCH Lab&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+        </item>
+        
+    </channel>
+</rss>

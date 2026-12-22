@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Competition on Juwan Han</title>
+        <link>https://www.juwanhan.com/blog/categories/competition/</link>
+        <description>Recent content in Competition on Juwan Han</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en-us</language>
+        <lastBuildDate>Mon, 20 Dec 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/categories/competition/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>Shale Gas and Beyond - UNIST·KAIST·POSTECH Data Science Competition</title>
+        <link>https://www.juwanhan.com/blog/p/data-science-competition/</link>
+        <pubDate>Mon, 20 Dec 2021 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/data-science-competition/</guid>
+        <description>&lt;p&gt;예측이 맞는 것과 좋은 결정을 내리는 것은 다른 문제입니다. 세 과학기술특성화대학이 함께 여는 데이터사이언스 경진대회에 2021년과 2022년 두 번 참가했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;대회&lt;/td&gt;
+&lt;td&gt;제1회 (2021.11–12), 제2회 (2022.11–12) 데이터사이언스 경진대회&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;주최&lt;/td&gt;
+&lt;td&gt;UNIST, KAIST, POSTECH&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1회 후원&lt;/td&gt;
+&lt;td&gt;한국석유공사 등&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1회 규모&lt;/td&gt;
+&lt;td&gt;38팀, 144명&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;역할&lt;/td&gt;
+&lt;td&gt;1회 팀장&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;사용 기술&lt;/td&gt;
+&lt;td&gt;Python, TPOT, scikit-learn, CatBoost, 동적 계획법&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;1회-어떤-생산정을-살까&#34;&gt;1회: 어떤 생산정을 살까&lt;/h1&gt;
+&lt;p&gt;첫 대회의 문제는 두 부분이었습니다.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;셰일가스 생산정 45개가 앞으로 6개월 동안 생산할 양을 예측한다.&lt;/li&gt;
+&lt;li&gt;1,500만 달러의 예산으로 그중 일부를 사서 수익을 가장 크게 만든다.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;예측&#34;&gt;예측&lt;/h2&gt;
+&lt;p&gt;지질과 시추 정보만으로 초기 생산량을 예측하는 모델과, 그동안의 생산 기록까지 넣어 이후 생산량을 예측하는 모델을 나눠 만들었습니다. 앞의 것에는 Gradient Boosting을, 뒤의 것에는 TPOT이 찾은 AdaBoost를 썼습니다.&lt;/p&gt;
+&lt;p&gt;기억에 남는 것은 실패한 날입니다. 학습할 때는 오차가 17%였는데 실제로 적용해 보니 151%가 나왔습니다. 학습 점수만 보고 안심하면 안 된다는 것을 확실히 배웠습니다.&lt;/p&gt;
+&lt;h2 id=&#34;결정&#34;&gt;결정&lt;/h2&gt;
+&lt;p&gt;살지 말지를 정하는 일은 무게 제한이 있는 가방에 물건을 담는 &amp;ldquo;배낭 문제&amp;quot;와 같습니다. 가격이 무게이고 예상 수익이 가치입니다.&lt;/p&gt;
+&lt;p&gt;처음에는 무작위로 천만 번을 골라 봤지만 6분이 걸리고도, 수익이 큰 순서로 고르는 단순한 방법을 이기지 못했습니다. 동적 계획법으로 바꾸자 단순한 방법보다 약 0.42% 나은 조합을 찾았습니다. 차이는 작지만, 무작정 많이 시도하는 것보다 문제의 구조를 알아보는 편이 빨랐습니다.&lt;/p&gt;
+&lt;h1 id=&#34;2회-다시-참가&#34;&gt;2회: 다시 참가&lt;/h1&gt;
+&lt;p&gt;이듬해에는 다른 팀으로 참가해 분류와 회귀 모델을 비교했습니다. 이때는 범주형 데이터를 잘 다루는 CatBoost를 주로 시험했습니다. 대회 데이터와 문제의 자세한 내용은 여기에 적지 않습니다.&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;깃헙: &lt;a class=&#34;link&#34; href=&#34;https://github.com/juwoan0601/2021_SHALE_GAS_TRADING&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;2021_SHALE_GAS_TRADING&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;기사: &lt;a class=&#34;link&#34; href=&#34;https://kpinews.kr/newsView/179548153737051&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;KPI뉴스&lt;/a&gt;, &lt;a class=&#34;link&#34; href=&#34;https://www.asiae.co.kr/en/article/2022012010335602238&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;아시아경제&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+        </item>
+        <item>
+        <title>Reading Messy Korean Letters - 2021 SNU·KB OCR</title>
+        <link>https://www.juwanhan.com/blog/p/korean-ocr/</link>
+        <pubDate>Thu, 30 Sep 2021 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/korean-ocr/</guid>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/korean-ocr/raw.png" alt="Featured image of post Reading Messy Korean Letters - 2021 SNU·KB OCR" /&gt;&lt;p&gt;사진 속 글자는 흐리고, 기울어지고, 글씨체도 제각각입니다. 글자를 읽기 전에 먼저 깔끔한 글씨체로 다시 써 보면 어떨까 하는 생각으로 만든 한글 OCR입니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;대회&lt;/td&gt;
+&lt;td&gt;KB손해보험·서울대 금융경제연구원 머신러닝 경진대회&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;시기&lt;/td&gt;
+&lt;td&gt;2021년 하반기&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀원 수&lt;/td&gt;
+&lt;td&gt;3명&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;사용 기술&lt;/td&gt;
+&lt;td&gt;Python, PyTorch, Pix2Pix, CRAFT, CNN, OpenCV&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;읽기-전에-다시-쓰기&#34;&gt;읽기 전에 다시 쓰기&lt;/h1&gt;
+&lt;p&gt;처음에는 정해 둔 규칙으로 사진을 다듬은 뒤 글자를 찾았습니다. 이후 전략을 바꿔, 글자를 찾기 전에 AI가 글자를 먼저 다시 쓰게 했습니다.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1. 입력 사진&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/raw.png&#34;
+	width=&#34;526&#34;
+	height=&#34;174&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/raw_hue19408b0dc8ea04bbaaa9082e9de91c0_112195_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/korean-ocr/raw_hue19408b0dc8ea04bbaaa9082e9de91c0_112195_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;여러 색과 글씨체의 입력 사진&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;302&#34;
+		data-flex-basis=&#34;725px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2. 흑백으로 바꾸기&lt;/strong&gt;: 글자는 검게, 배경은 희게 만듭니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/bnw.png&#34;
+	width=&#34;530&#34;
+	height=&#34;171&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/bnw_huab28eab0fb6b043a9063b5ffb27bc72d_71171_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/korean-ocr/bnw_huab28eab0fb6b043a9063b5ffb27bc72d_71171_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;흑백으로 바꾼 글자&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;309&#34;
+		data-flex-basis=&#34;743px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;3. 한 가지 글씨체로 다시 쓰기&lt;/strong&gt;: 그림을 다른 그림으로 바꾸는 Pix2Pix 모델이 글자를 정리합니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/gan.png&#34;
+	width=&#34;530&#34;
+	height=&#34;174&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/gan_hua9441623fcea13d21e783f48631f3f5f_70114_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/korean-ocr/gan_hua9441623fcea13d21e783f48631f3f5f_70114_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;한 가지 글씨체로 바꾼 결과&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;304&#34;
+		data-flex-basis=&#34;731px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;4. 글자 위치 찾기&lt;/strong&gt;: 공개된 CRAFT 모델로 글자의 중심을 찾습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/craft.png&#34;
+	width=&#34;526&#34;
+	height=&#34;171&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/craft_huc1f80be3d93f3a19647042bb253c8316_144646_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/korean-ocr/craft_huc1f80be3d93f3a19647042bb253c8316_144646_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;글자의 위치를 찾은 결과&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;307&#34;
+		data-flex-basis=&#34;738px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;5. 한 글자씩 읽기&lt;/strong&gt;: 잘라낸 글자를 CNN 모델로 읽고 다시 단어로 합칩니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/sep.png&#34;
+	width=&#34;517&#34;
+	height=&#34;109&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/sep_hud3c31917b136505efcda267ee5e2ca1b_27531_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/korean-ocr/sep_hud3c31917b136505efcda267ee5e2ca1b_27531_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;한 글자씩 잘라낸 모습&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;474&#34;
+		data-flex-basis=&#34;1138px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h1 id=&#34;학습-데이터도-직접&#34;&gt;학습 데이터도 직접&lt;/h1&gt;
+&lt;p&gt;한글 2,350자와 영문, 숫자, 문장부호를 합쳐 2,400자가 넘는 글자를 여러 글꼴로 만들고, 기울임과 왜곡, 흐림을 더해 학습했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;남은-문제&#34;&gt;남은 문제&lt;/h1&gt;
+&lt;p&gt;위 그림의 &amp;ldquo;다용도정리박스&amp;quot;는 &amp;ldquo;디응도징리빅&amp;quot;으로 읽혔습니다. 글씨체를 바꾸는 단계에서 획이 하나만 사라져도 다음 단계가 전혀 다른 글자로 읽었습니다. 단계를 나누면 어디에서 틀렸는지 보기는 쉽지만, 앞 단계의 실수가 뒤로 그대로 이어진다는 것을 배웠습니다.&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;깃헙: &lt;a class=&#34;link&#34; href=&#34;https://github.com/juwoan0601/2021_SNUKB_OCR&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;2021_SNUKB_OCR&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;참고: &lt;a class=&#34;link&#34; href=&#34;https://github.com/clovaai/CRAFT-pytorch&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;CRAFT-pytorch&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+        </item>
+        <item>
+        <title>DengAI - Predicting Dengue from Weather</title>
+        <link>https://www.juwanhan.com/blog/p/dengai/</link>
+        <pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/dengai/</guid>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/dengai/total-cases.png" alt="Featured image of post DengAI - Predicting Dengue from Weather" /&gt;&lt;p&gt;모기가 옮기는 뎅기열은 날씨의 영향을 많이 받습니다. 공개 데이터 대회 DengAI의 자료로, 예측에 앞서 데이터를 살펴본 연습 프로젝트입니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;대회&lt;/td&gt;
+&lt;td&gt;DengAI: Predicting Disease Spread (DrivenData)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;형태&lt;/td&gt;
+&lt;td&gt;데이터 탐색 연습&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;사용 기술&lt;/td&gt;
+&lt;td&gt;Python, pandas-profiling&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;무엇을-예측하나&#34;&gt;무엇을 예측하나&lt;/h1&gt;
+&lt;p&gt;푸에르토리코 산후안과 페루 이키토스 두 도시의 주별 환자 수를 맞히는 문제입니다. 기온과 강수량, 습도, 위성으로 본 식생 지수가 주어집니다.&lt;/p&gt;
+&lt;h1 id=&#34;그래프로-먼저-보기&#34;&gt;그래프로 먼저 보기&lt;/h1&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/dengai/total-cases.png&#34;
+	width=&#34;1216&#34;
+	height=&#34;1600&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/dengai/total-cases_hu5aea9765f7a14424c0697837bfcde8ed_261723_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/dengai/total-cases_hu5aea9765f7a14424c0697837bfcde8ed_261723_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;연도별 뎅기열 환자 수&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;76&#34;
+		data-flex-basis=&#34;182px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;환자 수를 해마다 나눠 그려 보니, 대부분의 해는 조용하고 몇 해에 크게 유행했습니다. 유행은 주로 한 해의 뒤쪽에서 일어났습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/dengai/temperature.png&#34;
+	width=&#34;1216&#34;
+	height=&#34;1600&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/dengai/temperature_hu1bd3e2e307e22e70b95592d2fef7ee2f_361620_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/dengai/temperature_hu1bd3e2e307e22e70b95592d2fef7ee2f_361620_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;연도별 기온&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;76&#34;
+		data-flex-basis=&#34;182px&#34;
+	
+&gt; &lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/dengai/humidity.png&#34;
+	width=&#34;1216&#34;
+	height=&#34;1600&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/dengai/humidity_hufe6fc9a5aa2de779b7f7196479aa6b84_376251_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/dengai/humidity_hufe6fc9a5aa2de779b7f7196479aa6b84_376251_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;연도별 상대습도&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;76&#34;
+		data-flex-basis=&#34;182px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;반면 기온은 매년 비슷한 모양으로 오르내립니다. 날씨만으로 계절의 흐름은 설명할 수 있어도, 어느 해에 크게 번질지는 다른 단서가 필요해 보였습니다.&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;대회: &lt;a class=&#34;link&#34; href=&#34;https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;DengAI 대회 페이지&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+        </item>
+        
+    </channel>
+</rss>

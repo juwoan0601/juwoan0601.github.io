@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>startup on Juwan Han</title>
+        <link>https://www.juwanhan.com/blog/tags/startup/</link>
+        <description>Recent content in startup on Juwan Han</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en-us</language>
+        <lastBuildDate>Tue, 11 Oct 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/tags/startup/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>NextProp - 2022 G-Star Startup Competition</title>
+        <link>https://www.juwanhan.com/blog/p/nextprop/</link>
+        <pubDate>Tue, 11 Oct 2022 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/nextprop/</guid>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/nextprop/flow.png" alt="Featured image of post NextProp - 2022 G-Star Startup Competition" /&gt;&lt;p&gt;전화와 메신저, 종이 서류로 이어지던 부동산 중개 업무를 한곳에 모으자는 창업 아이디어입니다. 제11회 G-Star 대학생 창업경진대회 동부권에서 장려상을 받았습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;대회&lt;/td&gt;
+&lt;td&gt;제11회 G-Star 대학생 창업경진대회 (동부권)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;시기&lt;/td&gt;
+&lt;td&gt;2022년 하반기&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;주관기관&lt;/td&gt;
+&lt;td&gt;경북창조경제혁신센터&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;결과&lt;/td&gt;
+&lt;td&gt;장려상&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;상금&lt;/td&gt;
+&lt;td&gt;20만원 (안내문 기준)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀원 수&lt;/td&gt;
+&lt;td&gt;4명 (팀원으로 참여)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;대회 규모&lt;/td&gt;
+&lt;td&gt;6개 대학 12팀&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;헛걸음이-생기는-이유&#34;&gt;헛걸음이 생기는 이유&lt;/h1&gt;
+&lt;p&gt;집을 내놓을 때는 보통 공인중개사무소 여러 곳에 함께 의뢰합니다. 그런데 한 곳에서 계약이 진행돼도 다른 곳에 바로 알려지지는 않습니다. 대개 전화나 메신저로 확인해야 하고, 그사이 이미 계약된 집을 보러 가는 일이 생깁니다.&lt;/p&gt;
+&lt;p&gt;저희는 공인중개사를 인터뷰하면서 이 문제를 정리했고, 집을 구하는 사람이 아니라 &lt;strong&gt;공인중개사를 위한 도구&lt;/strong&gt;를 만들기로 했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;계약의-처음부터-끝까지&#34;&gt;계약의 처음부터 끝까지&lt;/h1&gt;
+&lt;p&gt;서비스 이름은 &amp;ldquo;띵동&amp;quot;으로 묶었습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;스케줄링&lt;/strong&gt;: 매물의 계약 상태와 방문 일정을 함께 관리&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;닥스·스캔&lt;/strong&gt;: 주소를 넣어 서류를 발급하고 내용을 분석&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;싸인·페이&lt;/strong&gt;: 표준 계약서 작성과 서명, 송금&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/nextprop/flow.png&#34;
+	width=&#34;1600&#34;
+	height=&#34;883&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/nextprop/flow_hu9a431f373f4870b0b53bf14c93c2ab1f_325457_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/nextprop/flow_hu9a431f373f4870b0b53bf14c93c2ab1f_325457_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;부동산 거래의 흐름과 서비스가 들어갈 자리&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;181&#34;
+		data-flex-basis=&#34;434px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;한꺼번에 다 만들기보다, 매일 쓰게 되는 일정 관리부터 시작해 넓혀 가는 순서로 계획했습니다. 같은 아이디어로 교내 창업경진대회인 제12회 과매기 예선에도 참가했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;상장&#34;&gt;상장&lt;/h1&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/nextprop/award.jpg&#34;
+	width=&#34;1165&#34;
+	height=&#34;1600&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/nextprop/award_hu331605fb34677b09b89206553cdb267b_136311_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/nextprop/award_hu331605fb34677b09b89206553cdb267b_136311_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;제11회 G-Star 대학생 창업경진대회 장려상&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;72&#34;
+		data-flex-basis=&#34;174px&#34;
+	
+&gt;&lt;/p&gt;</description>
+        </item>
+        <item>
+        <title>AutoLogis - Fifteen Interviews in I-Corps</title>
+        <link>https://www.juwanhan.com/blog/p/autologis/</link>
+        <pubDate>Fri, 09 Jul 2021 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/autologis/</guid>
+        <description>&lt;p&gt;위치를 정밀하게 재는 물류 센서로 시작했지만, 현장 사람들을 만나고 나서 방향이 바뀌었습니다. 2021년 실험실 창업탐색 프로그램(I-Corps)에 참여한 기록입니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;프로그램&lt;/td&gt;
+&lt;td&gt;공공기술기반 시장연계 창업탐색 지원사업 (I-Corps)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;시기&lt;/td&gt;
+&lt;td&gt;2021년 여름&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀원 수&lt;/td&gt;
+&lt;td&gt;4명 (팀원으로 참여)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;고객 인터뷰&lt;/td&gt;
+&lt;td&gt;15회&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;기술보다-먼저-사람을-만나기&#34;&gt;기술보다 먼저 사람을 만나기&lt;/h1&gt;
+&lt;p&gt;I-Corps는 기술을 더 만들기 전에 고객을 만나 가설부터 확인하게 합니다. 저희 가설은 두 가지였습니다.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;물류와 공정을 개선하는 사람들은 잘 정리된 데이터를 얻기 어려울 것이다.&lt;/li&gt;
+&lt;li&gt;정밀한 위치 정보는 공장용 자율주행 로봇에 큰 도움이 될 것이다.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h1 id=&#34;들은-이야기&#34;&gt;들은 이야기&lt;/h1&gt;
+&lt;p&gt;첫 번째 가설은 맞았습니다. 다만 표현이 달랐습니다. 필요한 것은 &amp;ldquo;많은 데이터&amp;quot;가 아니라 &lt;strong&gt;&amp;ldquo;쓸 수 있는 데이터&amp;rdquo;&lt;/strong&gt; 였습니다. 센서가 늘어 데이터의 양은 이미 많았지만, 제대로 분류되지 않아 활용하기 어렵다고 했습니다.&lt;/p&gt;
+&lt;p&gt;두 번째 가설은 절반만 맞았습니다. 위치 정보가 있으면 쓰겠지만, 그러려면 현장에 따로 설비를 깔아야 한다는 부담이 있었습니다.&lt;/p&gt;
+&lt;h1 id=&#34;바뀐-방향&#34;&gt;바뀐 방향&lt;/h1&gt;
+&lt;p&gt;그래서 아이템을 &amp;ldquo;위치 추적 센서&amp;quot;에서 &amp;ldquo;스마트팩토리를 위한 맞춤형 센서와 시스템&amp;quot;으로 넓혔습니다.&lt;/p&gt;</description>
+        </item>
+        
+    </channel>
+</rss>

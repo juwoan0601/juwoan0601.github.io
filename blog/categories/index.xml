@@ -6,10 +6,26 @@
         <description>Recent content in Categories on Juwan Han</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>en-us</language>
-        <lastBuildDate>Fri, 14 Jan 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/categories/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Thu, 01 Oct 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/categories/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>Publication</title>
+        <link>https://www.juwanhan.com/blog/categories/publication/</link>
+        <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/categories/publication/</guid>
+        <description></description>
+        </item>
+        <item>
+        <title>Maker</title>
+        <link>https://www.juwanhan.com/blog/categories/maker/</link>
+        <pubDate>Tue, 28 Apr 2026 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/categories/maker/</guid>
+        <description></description>
+        </item>
+        <item>
         <title>Achievement</title>
         <link>https://www.juwanhan.com/blog/categories/achievement/</link>
-        <pubDate>Fri, 14 Jan 2022 00:00:00 +0000</pubDate>
+        <pubDate>Wed, 09 Jul 2025 00:00:00 +0000</pubDate>
         
         <guid>https://www.juwanhan.com/blog/categories/achievement/</guid>
         <description>&lt;img src="https://www.juwanhan.com/blog/categories/achievement/achieve.jpg" alt="Featured image of post Achievement" /&gt;</description>
@@ -17,10 +33,66 @@
         <item>
         <title>Award</title>
         <link>https://www.juwanhan.com/blog/categories/award/</link>
-        <pubDate>Fri, 14 Jan 2022 00:00:00 +0000</pubDate>
+        <pubDate>Wed, 09 Jul 2025 00:00:00 +0000</pubDate>
         
         <guid>https://www.juwanhan.com/blog/categories/award/</guid>
         <description>&lt;img src="https://www.juwanhan.com/blog/categories/award/award.jpg" alt="Featured image of post Award" /&gt;</description>
+        </item>
+        <item>
+        <title>Coursework</title>
+        <link>https://www.juwanhan.com/blog/categories/coursework/</link>
+        <pubDate>Thu, 15 Dec 2022 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/categories/coursework/</guid>
+        <description></description>
+        </item>
+        <item>
+        <title>Research</title>
+        <link>https://www.juwanhan.com/blog/categories/research/</link>
+        <pubDate>Thu, 15 Dec 2022 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/categories/research/</guid>
+        <description>&lt;img src="https://www.juwanhan.com/blog/categories/research/research.jpg" alt="Featured image of post Research" /&gt;</description>
+        </item>
+        <item>
+        <title>Competition</title>
+        <link>https://www.juwanhan.com/blog/categories/competition/</link>
+        <pubDate>Mon, 20 Dec 2021 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/categories/competition/</guid>
+        <description></description>
+        </item>
+        <item>
+        <title>Startup</title>
+        <link>https://www.juwanhan.com/blog/categories/startup/</link>
+        <pubDate>Fri, 09 Jul 2021 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/categories/startup/</guid>
+        <description></description>
+        </item>
+        <item>
+        <title>Education</title>
+        <link>https://www.juwanhan.com/blog/categories/education/</link>
+        <pubDate>Sun, 30 May 2021 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/categories/education/</guid>
+        <description></description>
+        </item>
+        <item>
+        <title>Design</title>
+        <link>https://www.juwanhan.com/blog/categories/design/</link>
+        <pubDate>Mon, 01 Mar 2021 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/categories/design/</guid>
+        <description></description>
+        </item>
+        <item>
+        <title>Experience</title>
+        <link>https://www.juwanhan.com/blog/categories/experience/</link>
+        <pubDate>Fri, 09 Aug 2019 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/categories/experience/</guid>
+        <description></description>
         </item>
         <item>
         <title>Picnic</title>
@@ -29,14 +101,6 @@
         
         <guid>https://www.juwanhan.com/blog/categories/picnic/</guid>
         <description>&lt;img src="https://www.juwanhan.com/blog/categories/picnic/bicycles.jpg" alt="Featured image of post Picnic" /&gt;</description>
-        </item>
-        <item>
-        <title>Research</title>
-        <link>https://www.juwanhan.com/blog/categories/research/</link>
-        <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-        
-        <guid>https://www.juwanhan.com/blog/categories/research/</guid>
-        <description>&lt;img src="https://www.juwanhan.com/blog/categories/research/research.jpg" alt="Featured image of post Research" /&gt;</description>
         </item>
         <item>
         <title>Travel</title>

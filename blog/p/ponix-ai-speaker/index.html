@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en-us" dir="ltr">
+    <head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content='포스텍에 대해서만큼은 제일 잘 대답하는 AI 스피커'>
+<title>Ponix AI Speaker - 2019 POSTECH UGRP</title>
+
+<link rel='canonical' href='https://www.juwanhan.com/blog/p/ponix-ai-speaker/'>
+
+<link rel="stylesheet" href="/blog/scss/style.min.6e1a4f98715b01f796cfe13ed260efbdeffaa0e331dbfb9ae1328c243b798117.css"><meta property='og:title' content='Ponix AI Speaker - 2019 POSTECH UGRP'>
+<meta property='og:description' content='포스텍에 대해서만큼은 제일 잘 대답하는 AI 스피커'>
+<meta property='og:url' content='https://www.juwanhan.com/blog/p/ponix-ai-speaker/'>
+<meta property='og:site_name' content='Juwan Han'>
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='projects' /><meta property='article:tag' content='AI' /><meta property='article:tag' content='raspberry pi' /><meta property='article:published_time' content='2020-01-15T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2020-01-15T00:00:00&#43;00:00'/><meta property='og:image' content='https://www.juwanhan.com/blog/p/ponix-ai-speaker/hardware.jpg' />
+<meta name="twitter:title" content="Ponix AI Speaker - 2019 POSTECH UGRP">
+<meta name="twitter:description" content="포스텍에 대해서만큼은 제일 잘 대답하는 AI 스피커"><meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content='https://www.juwanhan.com/blog/p/ponix-ai-speaker/hardware.jpg' />
+    <link rel="shortcut icon" href="images/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column extended"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="Toggle Menu">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+            
+            <figure class="site-avatar">
+                <a href="/blog/">
+                
+                    
+                    
+                    
+                        
+                        <img src="/blog/images/profile_square_hu703fb9dff318081c89de1de4167dd036_31477_300x0_resize_q75_box.jpg" width="300"
+                            height="297" class="site-logo" loading="lazy" alt="Avatar">
+                    
+                
+                </a>
+                
+                    <span class="emoji">🍭</span>
+                
+            </figure>
+            
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/blog">Juwan Han</a></h1>
+            <h2 class="site-description">Welcome, I&#39;m Juwan Han.</h2>
+        </div>
+    </header><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/blog/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>Home</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/blog/about/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="7" r="4" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+</svg>
+
+
+
+                
+                <span>About</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/blog/archives/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>Archives</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/blog/search/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>Search</span>
+            </a>
+        </li>
+        
+
+        <div class="menu-bottom-section">
+            
+            
+                <li id="dark-mode-toggle">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                    <span>Dark Mode</span>
+                </li>
+            
+        </div>
+    </ol>
+</aside>
+
+    
+
+            <main class="main full-width">
+    <article class="has-image main-article">
+    <header class="article-header">
+        <div class="article-image">
+            <a href="/blog/p/ponix-ai-speaker/">
+                <img src="/blog/p/ponix-ai-speaker/hardware_hud6e52b1f3779de7fefba343aa6b037a4_221637_800x0_resize_q75_box.jpg"
+                        srcset="/blog/p/ponix-ai-speaker/hardware_hud6e52b1f3779de7fefba343aa6b037a4_221637_800x0_resize_q75_box.jpg 800w, /blog/p/ponix-ai-speaker/hardware_hud6e52b1f3779de7fefba343aa6b037a4_221637_1600x0_resize_q75_box.jpg 1600w"
+                        width="800" 
+                        height="450" 
+                        loading="lazy"
+                        alt="Featured image of post Ponix AI Speaker - 2019 POSTECH UGRP" />
+                
+            </a>
+        </div>
+    
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            <a href="/blog/categories/achievement/" style="background-color: #2a9d8f; color: #fff;">
+                Achievement
+            </a>
+        
+            <a href="/blog/categories/award/" style="background-color: #e8e069; color: #fff;">
+                Award
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/blog/p/ponix-ai-speaker/">Ponix AI Speaker - 2019 POSTECH UGRP</a>
+        </h2>
+    
+        
+        <h3 class="article-subtitle">
+            포스텍에 대해서만큼은 제일 잘 대답하는 AI 스피커
+        </h3>
+        
+    </div>
+
+    
+    
+    
+    
+    <footer class="article-time">
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                <time class="article-time--published">Jan 15, 151512</time>
+            </div>
+        
+
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                <time class="article-time--reading">
+                    3 minute read
+                </time>
+            </div>
+        
+    </footer>
+    
+
+    
+</div>
+
+</header>
+
+    <section class="article-content">
+    
+    
+    <p>포스텍 마스코트 포닉스 모양으로, 학교에 관한 질문에 답하는 AI 스피커를 만든 프로젝트입니다. 2019년 학부생 연구프로그램(UGRP)에서 최우수상을 받았습니다.</p>
+<h1 id="한눈에-보기">한눈에 보기</h1>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>과제명</td>
+<td>포닉스 AI스피커의 개발을 통한 스마트 캠퍼스의 구축</td>
+</tr>
+<tr>
+<td>기간</td>
+<td>2019.04.20 – 2020.01.15</td>
+</tr>
+<tr>
+<td>주관기관</td>
+<td>POSTECH 교육혁신센터</td>
+</tr>
+<tr>
+<td>팀원 수</td>
+<td>학부생 3명 (공동연구원으로 참여)</td>
+</tr>
+<tr>
+<td>지도</td>
+<td>포스텍 컴퓨터공학과 윤은영 교수님</td>
+</tr>
+<tr>
+<td>결과</td>
+<td>2019 UGRP 최우수상</td>
+</tr>
+<tr>
+<td>상금</td>
+<td>800만원 (공고 기준, 연수비로만 사용)</td>
+</tr>
+<tr>
+<td>규모</td>
+<td>20과제 내외 선정 (공고 기준)</td>
+</tr>
+<tr>
+<td>사용 기술</td>
+<td>Python 3, Raspberry Pi, MySQL, AWS EC2, KoNLPy, Google STT/TTS</td>
+</tr>
+</tbody>
+</table></div>
+<h1 id="계단에서-스피커로">계단에서 스피커로</h1>
+<p>처음 제안한 주제는 스피커가 아니었습니다. 포스텍 학생이라면 수업이 있는 날 한 번은 오르는 78계단에 디스플레이를 달아, 필요한 정보를 주고받는 스마트 사이니지를 만들자는 아이디어였습니다.</p>
+<p>본 연구에서는 형태가 스피커로 바뀌었지만, 학교 안에서 필요한 정보를 쉽게 얻게 하자는 목표는 그대로였습니다.</p>
+<h1 id="음성인식-대신-콘텐츠">음성인식 대신 콘텐츠</h1>
+<p>당시 AI 스피커는 인기가 많았지만 불만도 많았습니다. 한국소비자원 조사에서 사용자들은 이런 점을 꼽았습니다.</p>
+<ul>
+<li>일상 환경에서 음성인식이 잘 안 된다 (56%)</li>
+<li>자연스러운 대화가 안 된다 (45%)</li>
+<li>외부 소음을 음성 명령으로 오인한다 (37%)</li>
+</ul>
+<p>음성인식 정확도는 대기업들도 계속 투자하던 문제라, 학부생 세 명이 정면으로 풀기는 어렵다고 판단했습니다. 그래서 질문을 바꿨습니다. <strong>쓰이는 장소를 포스텍으로 좁히면, 평범한 음성인식으로도 쓸모 있는 스피커를 만들 수 있지 않을까?</strong></p>
+<h1 id="뜯어보고-조립해보고">뜯어보고, 조립해보고</h1>
+<p>시판 AI 스피커를 사서 써보고, KT 기가지니는 직접 분해해 부품 구성을 살펴봤습니다. 이어서 KT AI Makers Kit와 Google AIY Voice Kit V2를 조립하고 예제를 돌려봤습니다.</p>
+<p><img src="/blog/p/ponix-ai-speaker/kit.jpg"
+	width="634"
+	height="630"
+	srcset="/blog/p/ponix-ai-speaker/kit_hub4b97437a883e489bc9e0a881c994290_88944_480x0_resize_q75_box.jpg 480w, /blog/p/ponix-ai-speaker/kit_hub4b97437a883e489bc9e0a881c994290_88944_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="조립한 Google AIY Voice Kit V2. 뒤쪽 화면은 KT AI Makers Kit"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="100"
+		data-flex-basis="241px"
+	
+></p>
+<p>키트를 다뤄보면서 방향이 분명해졌습니다. 음성인식은 이미 있는 모듈에 맡기고, 우리는 <strong>알아들은 문장을 어떻게 처리할지</strong>에 집중하기로 했습니다.</p>
+<h1 id="질문에-답하는-과정">질문에 답하는 과정</h1>
+<p><img src="/blog/p/ponix-ai-speaker/flow.jpg"
+	width="549"
+	height="739"
+	srcset="/blog/p/ponix-ai-speaker/flow_hu4392a8ae2ed8ca8adce93d337850e4e1_71288_480x0_resize_q75_box.jpg 480w, /blog/p/ponix-ai-speaker/flow_hu4392a8ae2ed8ca8adce93d337850e4e1_71288_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="회의에서 그린 동작 흐름"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="74"
+		data-flex-basis="178px"
+	
+></p>
+<ol>
+<li><strong>듣기</strong>: 버튼을 누르면 녹음을 시작하고, Google 음성인식으로 말을 텍스트로 바꿉니다.</li>
+<li><strong>단어 뽑기</strong>: 문장에서 명사를 골라 학과나 이름 같은 핵심 단어를 찾습니다. 형태소 분석기 하나로는 결과가 아쉬워서 KoNLPy의 한나눔과 Okt 결과를 합쳤습니다.</li>
+<li><strong>질문 고르기</strong>: 미리 만들어 둔 질문 목록과 비교해 가장 비슷한 질문을 고릅니다.</li>
+<li><strong>답 만들기</strong>: 질문에 맞는 정보를 데이터베이스에서 가져와 문장을 완성합니다.</li>
+<li><strong>말하기</strong>: 완성한 문장을 gTTS로 음성 파일로 만들어 재생합니다.</li>
+</ol>
+<h2 id="가장-비슷한-질문-찾기">가장 비슷한 질문 찾기</h2>
+<p>같은 질문도 사람마다 다르게 말합니다. 그래서 세 가지 문자열 유사도를 계산해 평균을 냈습니다.</p>
+<ul>
+<li><strong>레벤슈타인 거리</strong>: 한 문장을 다른 문장으로 바꾸는 데 필요한 삽입·삭제·치환 횟수</li>
+<li><strong>해밍 거리</strong>: 같은 자리의 글자가 서로 다른 개수</li>
+<li><strong>자로-윙클러 유사도</strong>: 일치하는 글자와 순서를 보고, 앞부분이 같으면 점수를 더 주는 방식</li>
+</ul>
+<p>평균이 가장 높은 질문을 고르되, 0.5보다 낮으면 모르는 질문으로 처리했습니다. 엉뚱한 답을 하는 것보다 낫기 때문입니다.</p>
+<h2 id="데이터는-스피커-밖에">데이터는 스피커 밖에</h2>
+<p>질문 목록과 학과 전화번호, 위치, 졸업 학점 같은 정보는 AWS EC2의 MySQL에 두었습니다. 스피커 안의 라즈베리 파이와 개발용 컴퓨터가 같은 데이터를 쓰고, 스피커를 건드리지 않고도 질문과 답을 늘릴 수 있습니다.</p>
+<h1 id="포닉스-모양-만들기">포닉스 모양 만들기</h1>
+<p>부품은 KT 키트를 기반으로 하고, 겉모습은 포닉스로 정했습니다. 저는 포닉스를 다각형으로 단순화하고 안쪽 조명으로 스피커의 상태를 보여주는 모습을 스케치했습니다.</p>
+<p><img src="/blog/p/ponix-ai-speaker/sketch.jpg"
+	width="370"
+	height="515"
+	srcset="/blog/p/ponix-ai-speaker/sketch_hu0aec309e4c4d1e8d85d8064f4b86cf75_34241_480x0_resize_q75_box.jpg 480w, /blog/p/ponix-ai-speaker/sketch_hu0aec309e4c4d1e8d85d8064f4b86cf75_34241_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="다각형 포닉스 스피커 스케치"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="71"
+		data-flex-basis="172px"
+	
+></p>
+<p>이 아이디어를 3D 프린터로 출력할 수 있는 모델로 옮겼습니다.</p>
+<p><img src="/blog/p/ponix-ai-speaker/modeling.jpg"
+	width="1600"
+	height="895"
+	srcset="/blog/p/ponix-ai-speaker/modeling_hub877f2ea5c6e67f17a5bec3b42e8433e_242097_480x0_resize_q75_box.jpg 480w, /blog/p/ponix-ai-speaker/modeling_hub877f2ea5c6e67f17a5bec3b42e8433e_242097_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="Rhino에서 면을 단순화한 모델"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="178"
+		data-flex-basis="429px"
+	
+></p>
+<p><img src="/blog/p/ponix-ai-speaker/case.jpg"
+	width="476"
+	height="424"
+	srcset="/blog/p/ponix-ai-speaker/case_hu07a32fd98192c3d76fa8b35f8afba6e8_17986_480x0_resize_q75_box.jpg 480w, /blog/p/ponix-ai-speaker/case_hu07a32fd98192c3d76fa8b35f8afba6e8_17986_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="출력용 케이스 모델"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="112"
+		data-flex-basis="269px"
+	
+></p>
+<p>3D 모델은 bs3의 <a class="link" href="https://www.thingiverse.com/thing:1963807"  target="_blank" rel="noopener"
+    >cockatoo</a>(<a class="link" href="https://creativecommons.org/licenses/by-nc-sa/3.0/"  target="_blank" rel="noopener"
+    >CC BY-NC-SA 3.0</a>)를 바탕으로 변형했습니다.</p>
+<h1 id="결과와-남은-일">결과와 남은 일</h1>
+<p>학교에 특화된 질문에 답하는 초기형 스피커를 완성했고, 이 연구로 2019 UGRP 최우수상을 받았습니다.</p>
+<p>계획했던 단계 중 사용자 피드백을 받아 개선하는 일은 다음 과제로 남았습니다. 학식 메뉴, 교내 회보, 장학금 신청 정보처럼 학생들이 자주 찾는 내용도 더 넣고 싶었던 기능입니다.</p>
+<h1 id="관련-링크">관련 링크</h1>
+<ul>
+<li>학교: <a class="link" href="https://postech.ac.kr/eng/student-life/undergraduate_research_program.do"  target="_blank" rel="noopener"
+    >POSTECH 학부생 연구프로그램(UGRP) 소개</a></li>
+</ul>
+</section>
+
+
+    <footer class="article-footer">
+    
+    <section class="article-tags">
+        
+            <a href="/blog/tags/projects/">projects</a>
+        
+            <a href="/blog/tags/ai/">AI</a>
+        
+            <a href="/blog/tags/raspberry-pi/">raspberry pi</a>
+        
+    </section>
+
+
+    
+    <section class="article-copyright">
+        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-copyright" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <path d="M14.5 9a3.5 4 0 1 0 0 6" />
+</svg>
+
+
+
+        <span>Licensed under CC BY-NC-SA 4.0</span>
+    </section>
+    </footer>
+
+
+    
+        <link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/katex@0.15.6/dist/katex.min.css"integrity="sha256-J&#43;iAE0sgH8QSz9hpcDxXIftnj65JEZgNhGcgReTTK9s="crossorigin="anonymous"
+            ><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.15.6/dist/katex.min.js"integrity="sha256-InsNdER1b2xUewP&#43;pKCUJpkhiqwHgqiPXDlIk7GzBu4="crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.15.6/dist/contrib/auto-render.min.js"integrity="sha256-y39Mpg7V3D4lhBX4x6O0bUqTV4pSrfgwEfGKfxkOdgI="crossorigin="anonymous"
+                defer
+                >
+            </script><script>
+    window.addEventListener("DOMContentLoaded", () => {
+        renderMathInElement(document.querySelector(`.article-content`), {
+            delimiters: [
+                { left: "$$", right: "$$", display: true },
+                { left: "$", right: "$", display: false },
+                { left: "\\(", right: "\\)", display: false },
+                { left: "\\[", right: "\\]", display: true }
+            ]
+        });})
+</script>
+    
+</article>
+
+    
+
+    
+
+<aside class="related-content--wrapper">
+    <h2 class="section-title">Related content</h2>
+    <div class="related-content">
+        <div class="flex article-list--tile">
+            
+                
+<article class="">
+    <a href="/blog/p/dining-service-design/">
+        
+        
+
+        <div class="article-details">
+            <h2 class="article-title">Shorter Lines for Lunch - Complex System Design</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="has-image">
+    <a href="/blog/p/campus-contests/">
+        
+        
+            <div class="article-image">
+                <img src="/blog/p/campus-contests/poster-1.b500983ea1d93107cd1d62bf6d6c1c5b_hu5bbbb4eeadd20e0518e592527eb40811_680584_250x150_fill_box_smart1_3.png" 
+                        width="250" 
+                        height="150" 
+                        loading="lazy"
+                        alt="Featured image of post Posters, Portfolios, Roadmaps - Campus Contests"
+                        data-key="campus-contests" 
+                        data-hash="md5-tQCYPqHZMQfNHWK/bWwcWw==">
+                
+            </div>
+        
+
+        <div class="article-details">
+            <h2 class="article-title">Posters, Portfolios, Roadmaps - Campus Contests</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="has-image">
+    <a href="/blog/p/nextprop/">
+        
+        
+            <div class="article-image">
+                <img src="/blog/p/nextprop/flow.1d0777d9d8ef0acc0437f26ffce99a08_hu9a431f373f4870b0b53bf14c93c2ab1f_325457_250x150_fill_box_smart1_3.png" 
+                        width="250" 
+                        height="150" 
+                        loading="lazy"
+                        alt="Featured image of post NextProp - 2022 G-Star Startup Competition"
+                        data-key="nextprop" 
+                        data-hash="md5-HQd32djvCswEN/Jv/OmaCA==">
+                
+            </div>
+        
+
+        <div class="article-details">
+            <h2 class="article-title">NextProp - 2022 G-Star Startup Competition</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="has-image">
+    <a href="/blog/p/cafeteria-forecast/">
+        
+        
+            <div class="article-image">
+                <img src="/blog/p/cafeteria-forecast/learning-curve.bc6002ff4629d7939dc47d61a7c05a85_hufe9d432fe00697259fbaced2aefd8ea2_55658_250x150_fill_box_smart1_3.png" 
+                        width="250" 
+                        height="150" 
+                        loading="lazy"
+                        alt="Featured image of post How Many Will Eat Today? - 2021 Smart Campus Data Competition"
+                        data-key="cafeteria-forecast" 
+                        data-hash="md5-vGAC/0Yp15OdxH1hp8BahQ==">
+                
+            </div>
+        
+
+        <div class="article-details">
+            <h2 class="article-title">How Many Will Eat Today? - 2021 Smart Campus Data Competition</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="has-image">
+    <a href="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/">
+        
+        
+            <div class="article-image">
+                <img src="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/whitebaton.9415631c165e5e0c19946052d922a07c_hu703fb9dff318081c89de1de4167dd036_25734_250x150_fill_q75_box_smart1.JPG" 
+                        width="250" 
+                        height="150" 
+                        loading="lazy"
+                        alt="Featured image of post The Project White Baton - 2021 YEHS Idea Hackathon"
+                        
+                        data-hash="md5-lBVjHBZeXgwZlGBS2SKgfA==">
+                
+            </div>
+        
+
+        <div class="article-details">
+            <h2 class="article-title">The Project White Baton - 2021 YEHS Idea Hackathon</h2>
+        </div>
+    </a>
+</article>
+
+            
+        </div>
+    </div>
+</aside>
+
+     
+    
+        
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+            2020 - 
+        
+        2026 Juwan Han
+    </section>
+    
+    <section class="powerby">
+        
+            Carpe diem, And if not now, when? <br/>
+        Built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> <br />
+        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="3.16.0">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
+    </section>
+</footer>
+
+
+    
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+    
+    <div class="pswp__bg"></div>
+
+    
+    <div class="pswp__scroll-wrap">
+
+        
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        
+        <div class="pswp__ui pswp__ui--hidden">
+
+            <div class="pswp__top-bar">
+
+                
+
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                
+                
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.js"integrity="sha256-ePwmChbbvXbsO02lbM3HoHbSHTHFAeChekF1xKJdleo="crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe-ui-default.min.js"integrity="sha256-UKkzOn/w1mBxRmLLGrSeyB4e1xbrp4xylgAWb3M42pU="crossorigin="anonymous"
+                defer
+                >
+            </script><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/default-skin/default-skin.min.css"crossorigin="anonymous"
+            ><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.css"crossorigin="anonymous"
+            >
+
+            </main>
+        </div>
+        <script 
+                src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
+                
+                >
+            </script><script type="text/javascript" src="/blog/ts/main.js" defer></script>
+<script>
+    (function () {
+        const customFont = document.createElement('link');
+        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
+
+        customFont.type = "text/css";
+        customFont.rel = "stylesheet";
+
+        document.head.appendChild(customFont);
+    }());
+</script>
+
+    </body>
+</html>

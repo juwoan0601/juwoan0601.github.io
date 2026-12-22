@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>exoskeleton on Juwan Han</title>
+        <link>https://www.juwanhan.com/blog/tags/exoskeleton/</link>
+        <description>Recent content in exoskeleton on Juwan Han</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en-us</language>
+        <lastBuildDate>Fri, 23 May 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/tags/exoskeleton/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>In-Vivo Cable-Driven Rodent Ankle Exoskeleton - ICRA 2025 Best Paper in Medical Robotics</title>
+        <link>https://www.juwanhan.com/blog/p/paper-rodent-exoskeleton/</link>
+        <pubDate>Fri, 23 May 2025 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/paper-rodent-exoskeleton/</guid>
+        <description>&lt;p&gt;살아 있는 쥐의 발목에 입히는 외골격 로봇을 만들고, 로봇이 자연스러운 걸음을 얼마나 방해하는지 확인한 연구입니다. ICRA 2025에서 의료 로봇 분야 최우수논문상을 받았습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;논문&lt;/td&gt;
+&lt;td&gt;In-Vivo Cable-Driven Rodent Ankle Exoskeleton System for Sensorimotor Rehabilitation&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;저자&lt;/td&gt;
+&lt;td&gt;Juwan Han, Seunghyeon Park, Keehoon Kim&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;학회&lt;/td&gt;
+&lt;td&gt;IEEE International Conference on Robotics and Automation (ICRA) 2025, 미국 애틀랜타&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;쪽&lt;/td&gt;
+&lt;td&gt;6161–6167&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;결과&lt;/td&gt;
+&lt;td&gt;Best Paper Award in Medical Robotics&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;왜-쥐에게-외골격을-입히나&#34;&gt;왜 쥐에게 외골격을 입히나&lt;/h1&gt;
+&lt;p&gt;재활용 외골격이 감각과 운동 기능의 회복에 어떤 영향을 주는지 알려면, 로봇을 입은 몸 안에서 일어나는 변화까지 봐야 합니다. 사람에게서는 하기 어려운 실험이라 동물 모델이 필요합니다.&lt;/p&gt;
+&lt;p&gt;문제는 크기입니다. 쥐의 발목에 모터를 그대로 얹으면 그 무게만으로 걸음이 달라집니다. 로봇의 효과를 보려는 실험인데 로봇의 무게를 재는 셈이 됩니다.&lt;/p&gt;
+&lt;h1 id=&#34;모터를-몸에서-떼어내기&#34;&gt;모터를 몸에서 떼어내기&lt;/h1&gt;
+&lt;p&gt;그래서 구동부를 몸에서 분리했습니다. 발목에는 가벼운 외골격만 두고, 힘은 케이블로 전달합니다. 시스템은 세 부분으로 이루어집니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;외골격&lt;/strong&gt;: 발목의 움직임을 만들고, 관절이 움직이는 느낌을 되돌려 줍니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;카메라&lt;/strong&gt;: 걷는 동안의 관절 각도를 기록합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;트레드밀&lt;/strong&gt;: 피드백 제어로 속도를 맞춰 쥐가 계속 걷게 합니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class=&#34;video-wrapper&#34;&gt;
+    &lt;iframe loading=&#34;lazy&#34; 
+            src=&#34;https://www.youtube.com/embed/J69kpFByCW0&#34; 
+            allowfullscreen 
+            title=&#34;YouTube Video&#34;
+    &gt;
+    &lt;/iframe&gt;
+&lt;/div&gt;
+
+&lt;h1 id=&#34;걸음이-얼마나-달라졌나&#34;&gt;걸음이 얼마나 달라졌나&lt;/h1&gt;
+&lt;p&gt;마취한 상태와 깨어 있는 상태에서 모두 실험했습니다. 자연스러운 걸음과 외골격을 입은 걸음의 관절 각도를 두 가지 지표로 비교했습니다. 하나는 두 움직임의 모양 차이를 재는 동적 시간 워핑(DTW) 거리이고, 다른 하나는 피어슨 상관계수입니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;무릎 관절은 조건과 관계없이 자연스러운 걸음과 비슷했습니다.&lt;/li&gt;
+&lt;li&gt;외골격이 능동적으로 힘을 줄 때는 세 관절 모두 최대 각도가 자연스러운 걸음보다 커졌습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;걸음을 크게 방해하지 않으면서 원하는 움직임을 더할 수 있다는 뜻입니다.&lt;/p&gt;
+&lt;h1 id=&#34;수상&#34;&gt;수상&lt;/h1&gt;
+&lt;p&gt;심사 측은 단순하고 저렴하면서도 효과적인 외골격이라는 점, 그리고 사람의 감각·운동 능력을 회복하는 연구로 이어질 수 있다는 점을 높게 평가했습니다. 애틀랜타에서의 기록은 연구실 영상에 남아 있습니다.&lt;/p&gt;
+&lt;div class=&#34;video-wrapper&#34;&gt;
+    &lt;iframe loading=&#34;lazy&#34; 
+            src=&#34;https://www.youtube.com/embed/-g6RaNz8MX8&#34; 
+            allowfullscreen 
+            title=&#34;YouTube Video&#34;
+    &gt;
+    &lt;/iframe&gt;
+&lt;/div&gt;
+
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;논문: &lt;a class=&#34;link&#34; href=&#34;https://ieeexplore.ieee.org/document/11128320&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;IEEE Xplore&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;수상: &lt;a class=&#34;link&#34; href=&#34;https://2025.ieee-icra.org/program/awards-and-finalists/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;ICRA 2025 Awards and Finalists&lt;/a&gt;, &lt;a class=&#34;link&#34; href=&#34;https://march.postech.ac.kr/best-paper-award-at-icra-2025/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;MARCH 연구실 소식&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+        </item>
+        
+    </channel>
+</rss>

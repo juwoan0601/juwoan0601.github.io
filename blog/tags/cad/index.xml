@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>CAD on Juwan Han</title>
+        <link>https://www.juwanhan.com/blog/tags/cad/</link>
+        <description>Recent content in CAD on Juwan Han</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en-us</language>
+        <lastBuildDate>Sun, 30 May 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/tags/cad/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>Teaching CAD and AI</title>
+        <link>https://www.juwanhan.com/blog/p/teaching/</link>
+        <pubDate>Sun, 30 May 2021 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/teaching/</guid>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/teaching/cad-class.png" alt="Featured image of post Teaching CAD and AI" /&gt;&lt;p&gt;배운 것을 다른 사람에게 설명해 보면 제대로 알고 있는지 드러납니다. 온라인 CAD 강의를 만들고, 청소년 AI 캠프에서 멘토로 활동한 기록입니다.&lt;/p&gt;
+&lt;h1 id=&#34;성게와-함께하는-cad-교실&#34;&gt;성게와 함께하는 CAD 교실&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;프로그램&lt;/td&gt;
+&lt;td&gt;POSTECHx Creator&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;개설&lt;/td&gt;
+&lt;td&gt;2021년 5월&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;대상&lt;/td&gt;
+&lt;td&gt;3D 모델링을 처음 배우는 학생&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;구성&lt;/td&gt;
+&lt;td&gt;7주, SolidWorks 실습&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;수업 프로젝트나 연구에서 3D 프린터를 쓰고 싶어도 모델링에서 막히는 경우가 많습니다. 그래서 화면을 보며 그대로 따라 할 수 있는 강의를 만들었습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/teaching/cad-class.png&#34;
+	width=&#34;1600&#34;
+	height=&#34;939&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/teaching/cad-class_huc3523178020d0cf2775b55b6814d673f_156359_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/teaching/cad-class_huc3523178020d0cf2775b55b6814d673f_156359_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;성게와 함께하는 CAD Class&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;170&#34;
+		data-flex-basis=&#34;408px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;기능을 순서대로 나열하지 않고 매주 하나씩 완성하도록 짰습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;2주: 디지털카메라&lt;/li&gt;
+&lt;li&gt;3주: 둥근 시계&lt;/li&gt;
+&lt;li&gt;4주: 로켓&lt;/li&gt;
+&lt;li&gt;5주: 꽃이 담긴 화병&lt;/li&gt;
+&lt;li&gt;6주: 로켓을 매단 회전목마 조립&lt;/li&gt;
+&lt;li&gt;7주: 디지털카메라 도면 그리기&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;강의를 여는 동안에는 매주 화상으로 질문을 받았습니다. 도서관처럼 말하기 어려운 곳에 있는 수강생을 위해 채팅 질문도 함께 받았습니다.&lt;/p&gt;
+&lt;h1 id=&#34;청소년-ai-캠프-멘토-2021&#34;&gt;청소년 AI 캠프 멘토 (2021)&lt;/h1&gt;
+&lt;p&gt;온라인으로 열린 청소년 AI 캠프에서 한 조의 멘토를 맡았습니다. 학생들은 문제를 정의하고, 해결 방법을 찾고, 구체화해 발표하는 순서로 프로젝트를 진행했습니다. 답을 알려주기보다 학생들이 스스로 문제를 좁혀 가도록 돕는 역할이었습니다.&lt;/p&gt;</description>
+        </item>
+        
+    </channel>
+</rss>

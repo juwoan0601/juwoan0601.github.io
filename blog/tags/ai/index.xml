@@ -6,7 +6,130 @@
         <description>Recent content in AI on Juwan Han</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>en-us</language>
-        <lastBuildDate>Sat, 28 Aug 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/tags/ai/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Thu, 30 Sep 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/tags/ai/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>Reading Messy Korean Letters - 2021 SNU·KB OCR</title>
+        <link>https://www.juwanhan.com/blog/p/korean-ocr/</link>
+        <pubDate>Thu, 30 Sep 2021 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/korean-ocr/</guid>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/korean-ocr/raw.png" alt="Featured image of post Reading Messy Korean Letters - 2021 SNU·KB OCR" /&gt;&lt;p&gt;사진 속 글자는 흐리고, 기울어지고, 글씨체도 제각각입니다. 글자를 읽기 전에 먼저 깔끔한 글씨체로 다시 써 보면 어떨까 하는 생각으로 만든 한글 OCR입니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;대회&lt;/td&gt;
+&lt;td&gt;KB손해보험·서울대 금융경제연구원 머신러닝 경진대회&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;시기&lt;/td&gt;
+&lt;td&gt;2021년 하반기&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀원 수&lt;/td&gt;
+&lt;td&gt;3명&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;사용 기술&lt;/td&gt;
+&lt;td&gt;Python, PyTorch, Pix2Pix, CRAFT, CNN, OpenCV&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;읽기-전에-다시-쓰기&#34;&gt;읽기 전에 다시 쓰기&lt;/h1&gt;
+&lt;p&gt;처음에는 정해 둔 규칙으로 사진을 다듬은 뒤 글자를 찾았습니다. 이후 전략을 바꿔, 글자를 찾기 전에 AI가 글자를 먼저 다시 쓰게 했습니다.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1. 입력 사진&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/raw.png&#34;
+	width=&#34;526&#34;
+	height=&#34;174&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/raw_hue19408b0dc8ea04bbaaa9082e9de91c0_112195_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/korean-ocr/raw_hue19408b0dc8ea04bbaaa9082e9de91c0_112195_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;여러 색과 글씨체의 입력 사진&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;302&#34;
+		data-flex-basis=&#34;725px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2. 흑백으로 바꾸기&lt;/strong&gt;: 글자는 검게, 배경은 희게 만듭니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/bnw.png&#34;
+	width=&#34;530&#34;
+	height=&#34;171&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/bnw_huab28eab0fb6b043a9063b5ffb27bc72d_71171_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/korean-ocr/bnw_huab28eab0fb6b043a9063b5ffb27bc72d_71171_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;흑백으로 바꾼 글자&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;309&#34;
+		data-flex-basis=&#34;743px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;3. 한 가지 글씨체로 다시 쓰기&lt;/strong&gt;: 그림을 다른 그림으로 바꾸는 Pix2Pix 모델이 글자를 정리합니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/gan.png&#34;
+	width=&#34;530&#34;
+	height=&#34;174&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/gan_hua9441623fcea13d21e783f48631f3f5f_70114_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/korean-ocr/gan_hua9441623fcea13d21e783f48631f3f5f_70114_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;한 가지 글씨체로 바꾼 결과&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;304&#34;
+		data-flex-basis=&#34;731px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;4. 글자 위치 찾기&lt;/strong&gt;: 공개된 CRAFT 모델로 글자의 중심을 찾습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/craft.png&#34;
+	width=&#34;526&#34;
+	height=&#34;171&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/craft_huc1f80be3d93f3a19647042bb253c8316_144646_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/korean-ocr/craft_huc1f80be3d93f3a19647042bb253c8316_144646_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;글자의 위치를 찾은 결과&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;307&#34;
+		data-flex-basis=&#34;738px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;5. 한 글자씩 읽기&lt;/strong&gt;: 잘라낸 글자를 CNN 모델로 읽고 다시 단어로 합칩니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/sep.png&#34;
+	width=&#34;517&#34;
+	height=&#34;109&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/korean-ocr/sep_hud3c31917b136505efcda267ee5e2ca1b_27531_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/korean-ocr/sep_hud3c31917b136505efcda267ee5e2ca1b_27531_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;한 글자씩 잘라낸 모습&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;474&#34;
+		data-flex-basis=&#34;1138px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h1 id=&#34;학습-데이터도-직접&#34;&gt;학습 데이터도 직접&lt;/h1&gt;
+&lt;p&gt;한글 2,350자와 영문, 숫자, 문장부호를 합쳐 2,400자가 넘는 글자를 여러 글꼴로 만들고, 기울임과 왜곡, 흐림을 더해 학습했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;남은-문제&#34;&gt;남은 문제&lt;/h1&gt;
+&lt;p&gt;위 그림의 &amp;ldquo;다용도정리박스&amp;quot;는 &amp;ldquo;디응도징리빅&amp;quot;으로 읽혔습니다. 글씨체를 바꾸는 단계에서 획이 하나만 사라져도 다음 단계가 전혀 다른 글자로 읽었습니다. 단계를 나누면 어디에서 틀렸는지 보기는 쉽지만, 앞 단계의 실수가 뒤로 그대로 이어진다는 것을 배웠습니다.&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;깃헙: &lt;a class=&#34;link&#34; href=&#34;https://github.com/juwoan0601/2021_SNUKB_OCR&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;2021_SNUKB_OCR&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;참고: &lt;a class=&#34;link&#34; href=&#34;https://github.com/clovaai/CRAFT-pytorch&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;CRAFT-pytorch&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+        </item>
+        <item>
         <title>The Project White Baton - 2021 YEHS Idea Hackathon</title>
         <link>https://www.juwanhan.com/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/</link>
         <pubDate>Sat, 28 Aug 2021 00:00:00 +0000</pubDate>
@@ -176,6 +299,177 @@
     &gt;juwoan0601/WHITE_BATON&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;뉴스: &lt;a class=&#34;link&#34; href=&#34;https://www.kbmaeil.com/912862&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
     &gt;‘제8회 대한민국 SW융합 해커톤 대회’ 포항TP “경북지역 2개팀 우수상 영예”&lt;/a&gt; (경북매일, 2021-11-02)&lt;/li&gt;
+&lt;/ul&gt;</description>
+        </item>
+        <item>
+        <title>Ponix AI Speaker - 2019 POSTECH UGRP</title>
+        <link>https://www.juwanhan.com/blog/p/ponix-ai-speaker/</link>
+        <pubDate>Wed, 15 Jan 2020 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/ponix-ai-speaker/</guid>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/ponix-ai-speaker/hardware.jpg" alt="Featured image of post Ponix AI Speaker - 2019 POSTECH UGRP" /&gt;&lt;p&gt;포스텍 마스코트 포닉스 모양으로, 학교에 관한 질문에 답하는 AI 스피커를 만든 프로젝트입니다. 2019년 학부생 연구프로그램(UGRP)에서 최우수상을 받았습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;과제명&lt;/td&gt;
+&lt;td&gt;포닉스 AI스피커의 개발을 통한 스마트 캠퍼스의 구축&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;기간&lt;/td&gt;
+&lt;td&gt;2019.04.20 – 2020.01.15&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;주관기관&lt;/td&gt;
+&lt;td&gt;POSTECH 교육혁신센터&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀원 수&lt;/td&gt;
+&lt;td&gt;학부생 3명 (공동연구원으로 참여)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;지도&lt;/td&gt;
+&lt;td&gt;포스텍 컴퓨터공학과 윤은영 교수님&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;결과&lt;/td&gt;
+&lt;td&gt;2019 UGRP 최우수상&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;상금&lt;/td&gt;
+&lt;td&gt;800만원 (공고 기준, 연수비로만 사용)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;규모&lt;/td&gt;
+&lt;td&gt;20과제 내외 선정 (공고 기준)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;사용 기술&lt;/td&gt;
+&lt;td&gt;Python 3, Raspberry Pi, MySQL, AWS EC2, KoNLPy, Google STT/TTS&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;계단에서-스피커로&#34;&gt;계단에서 스피커로&lt;/h1&gt;
+&lt;p&gt;처음 제안한 주제는 스피커가 아니었습니다. 포스텍 학생이라면 수업이 있는 날 한 번은 오르는 78계단에 디스플레이를 달아, 필요한 정보를 주고받는 스마트 사이니지를 만들자는 아이디어였습니다.&lt;/p&gt;
+&lt;p&gt;본 연구에서는 형태가 스피커로 바뀌었지만, 학교 안에서 필요한 정보를 쉽게 얻게 하자는 목표는 그대로였습니다.&lt;/p&gt;
+&lt;h1 id=&#34;음성인식-대신-콘텐츠&#34;&gt;음성인식 대신 콘텐츠&lt;/h1&gt;
+&lt;p&gt;당시 AI 스피커는 인기가 많았지만 불만도 많았습니다. 한국소비자원 조사에서 사용자들은 이런 점을 꼽았습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;일상 환경에서 음성인식이 잘 안 된다 (56%)&lt;/li&gt;
+&lt;li&gt;자연스러운 대화가 안 된다 (45%)&lt;/li&gt;
+&lt;li&gt;외부 소음을 음성 명령으로 오인한다 (37%)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;음성인식 정확도는 대기업들도 계속 투자하던 문제라, 학부생 세 명이 정면으로 풀기는 어렵다고 판단했습니다. 그래서 질문을 바꿨습니다. &lt;strong&gt;쓰이는 장소를 포스텍으로 좁히면, 평범한 음성인식으로도 쓸모 있는 스피커를 만들 수 있지 않을까?&lt;/strong&gt;&lt;/p&gt;
+&lt;h1 id=&#34;뜯어보고-조립해보고&#34;&gt;뜯어보고, 조립해보고&lt;/h1&gt;
+&lt;p&gt;시판 AI 스피커를 사서 써보고, KT 기가지니는 직접 분해해 부품 구성을 살펴봤습니다. 이어서 KT AI Makers Kit와 Google AIY Voice Kit V2를 조립하고 예제를 돌려봤습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/kit.jpg&#34;
+	width=&#34;634&#34;
+	height=&#34;630&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/kit_hub4b97437a883e489bc9e0a881c994290_88944_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/kit_hub4b97437a883e489bc9e0a881c994290_88944_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;조립한 Google AIY Voice Kit V2. 뒤쪽 화면은 KT AI Makers Kit&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;100&#34;
+		data-flex-basis=&#34;241px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;키트를 다뤄보면서 방향이 분명해졌습니다. 음성인식은 이미 있는 모듈에 맡기고, 우리는 &lt;strong&gt;알아들은 문장을 어떻게 처리할지&lt;/strong&gt;에 집중하기로 했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;질문에-답하는-과정&#34;&gt;질문에 답하는 과정&lt;/h1&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/flow.jpg&#34;
+	width=&#34;549&#34;
+	height=&#34;739&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/flow_hu4392a8ae2ed8ca8adce93d337850e4e1_71288_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/flow_hu4392a8ae2ed8ca8adce93d337850e4e1_71288_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;회의에서 그린 동작 흐름&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;74&#34;
+		data-flex-basis=&#34;178px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;듣기&lt;/strong&gt;: 버튼을 누르면 녹음을 시작하고, Google 음성인식으로 말을 텍스트로 바꿉니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;단어 뽑기&lt;/strong&gt;: 문장에서 명사를 골라 학과나 이름 같은 핵심 단어를 찾습니다. 형태소 분석기 하나로는 결과가 아쉬워서 KoNLPy의 한나눔과 Okt 결과를 합쳤습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;질문 고르기&lt;/strong&gt;: 미리 만들어 둔 질문 목록과 비교해 가장 비슷한 질문을 고릅니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;답 만들기&lt;/strong&gt;: 질문에 맞는 정보를 데이터베이스에서 가져와 문장을 완성합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;말하기&lt;/strong&gt;: 완성한 문장을 gTTS로 음성 파일로 만들어 재생합니다.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;가장-비슷한-질문-찾기&#34;&gt;가장 비슷한 질문 찾기&lt;/h2&gt;
+&lt;p&gt;같은 질문도 사람마다 다르게 말합니다. 그래서 세 가지 문자열 유사도를 계산해 평균을 냈습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;레벤슈타인 거리&lt;/strong&gt;: 한 문장을 다른 문장으로 바꾸는 데 필요한 삽입·삭제·치환 횟수&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;해밍 거리&lt;/strong&gt;: 같은 자리의 글자가 서로 다른 개수&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;자로-윙클러 유사도&lt;/strong&gt;: 일치하는 글자와 순서를 보고, 앞부분이 같으면 점수를 더 주는 방식&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;평균이 가장 높은 질문을 고르되, 0.5보다 낮으면 모르는 질문으로 처리했습니다. 엉뚱한 답을 하는 것보다 낫기 때문입니다.&lt;/p&gt;
+&lt;h2 id=&#34;데이터는-스피커-밖에&#34;&gt;데이터는 스피커 밖에&lt;/h2&gt;
+&lt;p&gt;질문 목록과 학과 전화번호, 위치, 졸업 학점 같은 정보는 AWS EC2의 MySQL에 두었습니다. 스피커 안의 라즈베리 파이와 개발용 컴퓨터가 같은 데이터를 쓰고, 스피커를 건드리지 않고도 질문과 답을 늘릴 수 있습니다.&lt;/p&gt;
+&lt;h1 id=&#34;포닉스-모양-만들기&#34;&gt;포닉스 모양 만들기&lt;/h1&gt;
+&lt;p&gt;부품은 KT 키트를 기반으로 하고, 겉모습은 포닉스로 정했습니다. 저는 포닉스를 다각형으로 단순화하고 안쪽 조명으로 스피커의 상태를 보여주는 모습을 스케치했습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/sketch.jpg&#34;
+	width=&#34;370&#34;
+	height=&#34;515&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/sketch_hu0aec309e4c4d1e8d85d8064f4b86cf75_34241_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/sketch_hu0aec309e4c4d1e8d85d8064f4b86cf75_34241_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;다각형 포닉스 스피커 스케치&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;71&#34;
+		data-flex-basis=&#34;172px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;이 아이디어를 3D 프린터로 출력할 수 있는 모델로 옮겼습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/modeling.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;895&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/modeling_hub877f2ea5c6e67f17a5bec3b42e8433e_242097_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/modeling_hub877f2ea5c6e67f17a5bec3b42e8433e_242097_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;Rhino에서 면을 단순화한 모델&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;178&#34;
+		data-flex-basis=&#34;429px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/case.jpg&#34;
+	width=&#34;476&#34;
+	height=&#34;424&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/case_hu07a32fd98192c3d76fa8b35f8afba6e8_17986_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/case_hu07a32fd98192c3d76fa8b35f8afba6e8_17986_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;출력용 케이스 모델&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;112&#34;
+		data-flex-basis=&#34;269px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;3D 모델은 bs3의 &lt;a class=&#34;link&#34; href=&#34;https://www.thingiverse.com/thing:1963807&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;cockatoo&lt;/a&gt;(&lt;a class=&#34;link&#34; href=&#34;https://creativecommons.org/licenses/by-nc-sa/3.0/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;CC BY-NC-SA 3.0&lt;/a&gt;)를 바탕으로 변형했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;결과와-남은-일&#34;&gt;결과와 남은 일&lt;/h1&gt;
+&lt;p&gt;학교에 특화된 질문에 답하는 초기형 스피커를 완성했고, 이 연구로 2019 UGRP 최우수상을 받았습니다.&lt;/p&gt;
+&lt;p&gt;계획했던 단계 중 사용자 피드백을 받아 개선하는 일은 다음 과제로 남았습니다. 학식 메뉴, 교내 회보, 장학금 신청 정보처럼 학생들이 자주 찾는 내용도 더 넣고 싶었던 기능입니다.&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;학교: &lt;a class=&#34;link&#34; href=&#34;https://postech.ac.kr/eng/student-life/undergraduate_research_program.do&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;POSTECH 학부생 연구프로그램(UGRP) 소개&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
         </item>
         

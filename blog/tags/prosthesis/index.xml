@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>prosthesis on Juwan Han</title>
+        <link>https://www.juwanhan.com/blog/tags/prosthesis/</link>
+        <description>Recent content in prosthesis on Juwan Han</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en-us</language>
+        <lastBuildDate>Thu, 01 Oct 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/tags/prosthesis/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>Shared Control for Prosthetic Hands - IROS 2026</title>
+        <link>https://www.juwanhan.com/blog/p/paper-prosthetic-shared-control/</link>
+        <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/paper-prosthetic-shared-control/</guid>
+        <description>&lt;p&gt;의수를 쥐는 순간에는 카메라의 도움을 받고, 놓는 순간은 사용자의 근육 신호에 맡기는 제어 방법을 연구했습니다. IROS 2026에 발표한 논문입니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;논문&lt;/td&gt;
+&lt;td&gt;A Shared Control Framework for Prosthetic Hand Control: Fusing sEMG Intent with Vision-Based Autonomous Motion Planning&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;저자&lt;/td&gt;
+&lt;td&gt;Yunseo Park*, Juwan Han*, Seoyoung Choi, Keehoon Kim (* 공동 기여)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;학회&lt;/td&gt;
+&lt;td&gt;IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2026&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;쪽&lt;/td&gt;
+&lt;td&gt;6230–6237&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;실험 참가자&lt;/td&gt;
+&lt;td&gt;8명&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;의수는-왜-한-박자-늦을까&#34;&gt;의수는 왜 한 박자 늦을까&lt;/h1&gt;
+&lt;p&gt;근전도(sEMG) 의수는 근육에 힘이 들어가야 움직입니다. 사용자는 물건이 가까워진 것을 보고, 움직임을 계획하고, 감지 기준을 넘을 만큼 근육을 수축해야 합니다. 이 과정이 끝나야 손이 닫히기 시작합니다.&lt;/p&gt;
+&lt;p&gt;그런데 쥐기와 놓기는 필요한 정보가 다릅니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;쥐는 시점&lt;/strong&gt;은 물건과의 거리에 달려 있습니다. 깊이 카메라가 사람보다 빨리 알아냅니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;놓는 시점&lt;/strong&gt;은 사용자의 의도에 달려 있습니다. 카메라로는 알 수 없습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id=&#34;역할-나누기&#34;&gt;역할 나누기&lt;/h1&gt;
+&lt;p&gt;이 차이를 이용해 쥐기와 놓기의 담당을 나눴습니다. 쥘 때는 근전도와 카메라의 판단을 섞고, 놓을 때는 언제나 사용자의 근전도만 따릅니다.&lt;/p&gt;
+&lt;p&gt;섞는 비율은 λ 값 하나로 정합니다. 한쪽 끝은 근전도만, 반대쪽 끝은 카메라만 쓰는 제어입니다.&lt;/p&gt;
+&lt;h1 id=&#34;어느-정도-섞는-것이-좋았나&#34;&gt;어느 정도 섞는 것이 좋았나&lt;/h1&gt;
+&lt;p&gt;여덟 명이 여섯 가지 λ 조건에서 나사를 옮기는 과제를 했습니다. 동시에 반응 과제와 설문(NASA-TLX)으로 부담을 쟀습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;λ가 0.45–0.75인 중간 조건이 근전도만 쓰거나 카메라만 쓸 때보다 과제를 빨리 끝냈습니다 (p &amp;lt; 0.01).&lt;/li&gt;
+&lt;li&gt;λ가 0.50일 때 사용자가 느낀 부담이 가장 낮았습니다. 특히 노력과 답답함 항목에서 차이가 컸습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;한쪽에 모두 맡기는 것보다 잘하는 일을 나누는 편이 나았습니다.&lt;/p&gt;
+&lt;h1 id=&#34;함께-진행한-연구&#34;&gt;함께 진행한 연구&lt;/h1&gt;
+&lt;p&gt;의수 제어의 안정성을 다룬 연구도 같은 해 국내 학회에서 발표했습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Yunseo Park, Juwan Han, Keehoon Kim, &amp;ldquo;Real-Time Validation of Temporal-History EMG Processing for Stable Prosthetic Hand Control,&amp;rdquo; 제21회 한국로봇종합학술대회(KRoC), 2026&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;논문: &lt;a class=&#34;link&#34; href=&#34;https://ieeexplore.ieee.org/document/11777440&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;IEEE Xplore&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;연구실: &lt;a class=&#34;link&#34; href=&#34;https://march.postech.ac.kr/publication/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;MARCH Lab 논문 목록&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+        </item>
+        
+    </channel>
+</rss>

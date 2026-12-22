@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>raspberry pi on Juwan Han</title>
+        <link>https://www.juwanhan.com/blog/tags/raspberry-pi/</link>
+        <description>Recent content in raspberry pi on Juwan Han</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en-us</language>
+        <lastBuildDate>Sun, 01 Aug 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/tags/raspberry-pi/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>IOTOPUS - DIY Smart Home Platform</title>
+        <link>https://www.juwanhan.com/blog/p/iotopus/</link>
+        <pubDate>Sun, 01 Aug 2021 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/iotopus/</guid>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/iotopus/logo.png" alt="Featured image of post IOTOPUS - DIY Smart Home Platform" /&gt;&lt;p&gt;라즈베리 파이를 머리로, 아두이노 기기를 다리로 삼은 문어 모양의 스마트홈입니다. 교내 메이커 동아리 POWER-ON의 2021년 아이디어톤에 낸 프로젝트입니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;행사&lt;/td&gt;
+&lt;td&gt;2021 POWER-ON 아이디어톤&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;역할&lt;/td&gt;
+&lt;td&gt;팀장, 총괄&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;사용 기술&lt;/td&gt;
+&lt;td&gt;Raspberry Pi 4, Arduino, Flask, Bluetooth, Wi-Fi&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;구조&#34;&gt;구조&lt;/h1&gt;
+&lt;p&gt;휴대폰이나 컴퓨터의 웹 화면에서 버튼을 누르면 집 안의 작은 기기가 움직입니다.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;웹 화면&lt;/strong&gt;이 와이파이로 허브에 요청을 보냅니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;허브&lt;/strong&gt;인 라즈베리 파이가 Flask 서버로 요청을 받아 블루투스로 전달합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;기기&lt;/strong&gt;의 아두이노가 서보모터 같은 부품을 움직입니다.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;기기마다 와이파이를 넣는 대신 허브 하나만 인터넷에 연결합니다. 덕분에 기기는 아두이노와 블루투스 모듈(HC-06), 배터리, 모터만으로 작게 만들 수 있습니다. 새 다리를 붙이듯 기기를 늘려갈 수 있다는 뜻에서 IoT와 Octopus를 합쳐 이름을 지었습니다.&lt;/p&gt;
+&lt;h1 id=&#34;남은-일&#34;&gt;남은 일&lt;/h1&gt;
+&lt;p&gt;허브와 기기 사이의 반응 속도를 줄이고 웹 화면을 다듬는 일이 다음 과제로 남아 있습니다.&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;깃헙: &lt;a class=&#34;link&#34; href=&#34;https://github.com/juwoan0601/IOTOPUS&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;IOTOPUS&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+        </item>
+        <item>
+        <title>Ponix AI Speaker - 2019 POSTECH UGRP</title>
+        <link>https://www.juwanhan.com/blog/p/ponix-ai-speaker/</link>
+        <pubDate>Wed, 15 Jan 2020 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/ponix-ai-speaker/</guid>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/ponix-ai-speaker/hardware.jpg" alt="Featured image of post Ponix AI Speaker - 2019 POSTECH UGRP" /&gt;&lt;p&gt;포스텍 마스코트 포닉스 모양으로, 학교에 관한 질문에 답하는 AI 스피커를 만든 프로젝트입니다. 2019년 학부생 연구프로그램(UGRP)에서 최우수상을 받았습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;과제명&lt;/td&gt;
+&lt;td&gt;포닉스 AI스피커의 개발을 통한 스마트 캠퍼스의 구축&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;기간&lt;/td&gt;
+&lt;td&gt;2019.04.20 – 2020.01.15&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;주관기관&lt;/td&gt;
+&lt;td&gt;POSTECH 교육혁신센터&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀원 수&lt;/td&gt;
+&lt;td&gt;학부생 3명 (공동연구원으로 참여)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;지도&lt;/td&gt;
+&lt;td&gt;포스텍 컴퓨터공학과 윤은영 교수님&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;결과&lt;/td&gt;
+&lt;td&gt;2019 UGRP 최우수상&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;상금&lt;/td&gt;
+&lt;td&gt;800만원 (공고 기준, 연수비로만 사용)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;규모&lt;/td&gt;
+&lt;td&gt;20과제 내외 선정 (공고 기준)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;사용 기술&lt;/td&gt;
+&lt;td&gt;Python 3, Raspberry Pi, MySQL, AWS EC2, KoNLPy, Google STT/TTS&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;계단에서-스피커로&#34;&gt;계단에서 스피커로&lt;/h1&gt;
+&lt;p&gt;처음 제안한 주제는 스피커가 아니었습니다. 포스텍 학생이라면 수업이 있는 날 한 번은 오르는 78계단에 디스플레이를 달아, 필요한 정보를 주고받는 스마트 사이니지를 만들자는 아이디어였습니다.&lt;/p&gt;
+&lt;p&gt;본 연구에서는 형태가 스피커로 바뀌었지만, 학교 안에서 필요한 정보를 쉽게 얻게 하자는 목표는 그대로였습니다.&lt;/p&gt;
+&lt;h1 id=&#34;음성인식-대신-콘텐츠&#34;&gt;음성인식 대신 콘텐츠&lt;/h1&gt;
+&lt;p&gt;당시 AI 스피커는 인기가 많았지만 불만도 많았습니다. 한국소비자원 조사에서 사용자들은 이런 점을 꼽았습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;일상 환경에서 음성인식이 잘 안 된다 (56%)&lt;/li&gt;
+&lt;li&gt;자연스러운 대화가 안 된다 (45%)&lt;/li&gt;
+&lt;li&gt;외부 소음을 음성 명령으로 오인한다 (37%)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;음성인식 정확도는 대기업들도 계속 투자하던 문제라, 학부생 세 명이 정면으로 풀기는 어렵다고 판단했습니다. 그래서 질문을 바꿨습니다. &lt;strong&gt;쓰이는 장소를 포스텍으로 좁히면, 평범한 음성인식으로도 쓸모 있는 스피커를 만들 수 있지 않을까?&lt;/strong&gt;&lt;/p&gt;
+&lt;h1 id=&#34;뜯어보고-조립해보고&#34;&gt;뜯어보고, 조립해보고&lt;/h1&gt;
+&lt;p&gt;시판 AI 스피커를 사서 써보고, KT 기가지니는 직접 분해해 부품 구성을 살펴봤습니다. 이어서 KT AI Makers Kit와 Google AIY Voice Kit V2를 조립하고 예제를 돌려봤습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/kit.jpg&#34;
+	width=&#34;634&#34;
+	height=&#34;630&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/kit_hub4b97437a883e489bc9e0a881c994290_88944_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/kit_hub4b97437a883e489bc9e0a881c994290_88944_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;조립한 Google AIY Voice Kit V2. 뒤쪽 화면은 KT AI Makers Kit&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;100&#34;
+		data-flex-basis=&#34;241px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;키트를 다뤄보면서 방향이 분명해졌습니다. 음성인식은 이미 있는 모듈에 맡기고, 우리는 &lt;strong&gt;알아들은 문장을 어떻게 처리할지&lt;/strong&gt;에 집중하기로 했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;질문에-답하는-과정&#34;&gt;질문에 답하는 과정&lt;/h1&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/flow.jpg&#34;
+	width=&#34;549&#34;
+	height=&#34;739&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/flow_hu4392a8ae2ed8ca8adce93d337850e4e1_71288_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/flow_hu4392a8ae2ed8ca8adce93d337850e4e1_71288_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;회의에서 그린 동작 흐름&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;74&#34;
+		data-flex-basis=&#34;178px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;듣기&lt;/strong&gt;: 버튼을 누르면 녹음을 시작하고, Google 음성인식으로 말을 텍스트로 바꿉니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;단어 뽑기&lt;/strong&gt;: 문장에서 명사를 골라 학과나 이름 같은 핵심 단어를 찾습니다. 형태소 분석기 하나로는 결과가 아쉬워서 KoNLPy의 한나눔과 Okt 결과를 합쳤습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;질문 고르기&lt;/strong&gt;: 미리 만들어 둔 질문 목록과 비교해 가장 비슷한 질문을 고릅니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;답 만들기&lt;/strong&gt;: 질문에 맞는 정보를 데이터베이스에서 가져와 문장을 완성합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;말하기&lt;/strong&gt;: 완성한 문장을 gTTS로 음성 파일로 만들어 재생합니다.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;가장-비슷한-질문-찾기&#34;&gt;가장 비슷한 질문 찾기&lt;/h2&gt;
+&lt;p&gt;같은 질문도 사람마다 다르게 말합니다. 그래서 세 가지 문자열 유사도를 계산해 평균을 냈습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;레벤슈타인 거리&lt;/strong&gt;: 한 문장을 다른 문장으로 바꾸는 데 필요한 삽입·삭제·치환 횟수&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;해밍 거리&lt;/strong&gt;: 같은 자리의 글자가 서로 다른 개수&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;자로-윙클러 유사도&lt;/strong&gt;: 일치하는 글자와 순서를 보고, 앞부분이 같으면 점수를 더 주는 방식&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;평균이 가장 높은 질문을 고르되, 0.5보다 낮으면 모르는 질문으로 처리했습니다. 엉뚱한 답을 하는 것보다 낫기 때문입니다.&lt;/p&gt;
+&lt;h2 id=&#34;데이터는-스피커-밖에&#34;&gt;데이터는 스피커 밖에&lt;/h2&gt;
+&lt;p&gt;질문 목록과 학과 전화번호, 위치, 졸업 학점 같은 정보는 AWS EC2의 MySQL에 두었습니다. 스피커 안의 라즈베리 파이와 개발용 컴퓨터가 같은 데이터를 쓰고, 스피커를 건드리지 않고도 질문과 답을 늘릴 수 있습니다.&lt;/p&gt;
+&lt;h1 id=&#34;포닉스-모양-만들기&#34;&gt;포닉스 모양 만들기&lt;/h1&gt;
+&lt;p&gt;부품은 KT 키트를 기반으로 하고, 겉모습은 포닉스로 정했습니다. 저는 포닉스를 다각형으로 단순화하고 안쪽 조명으로 스피커의 상태를 보여주는 모습을 스케치했습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/sketch.jpg&#34;
+	width=&#34;370&#34;
+	height=&#34;515&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/sketch_hu0aec309e4c4d1e8d85d8064f4b86cf75_34241_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/sketch_hu0aec309e4c4d1e8d85d8064f4b86cf75_34241_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;다각형 포닉스 스피커 스케치&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;71&#34;
+		data-flex-basis=&#34;172px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;이 아이디어를 3D 프린터로 출력할 수 있는 모델로 옮겼습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/modeling.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;895&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/modeling_hub877f2ea5c6e67f17a5bec3b42e8433e_242097_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/modeling_hub877f2ea5c6e67f17a5bec3b42e8433e_242097_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;Rhino에서 면을 단순화한 모델&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;178&#34;
+		data-flex-basis=&#34;429px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/case.jpg&#34;
+	width=&#34;476&#34;
+	height=&#34;424&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/case_hu07a32fd98192c3d76fa8b35f8afba6e8_17986_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/ponix-ai-speaker/case_hu07a32fd98192c3d76fa8b35f8afba6e8_17986_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;출력용 케이스 모델&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;112&#34;
+		data-flex-basis=&#34;269px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;3D 모델은 bs3의 &lt;a class=&#34;link&#34; href=&#34;https://www.thingiverse.com/thing:1963807&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;cockatoo&lt;/a&gt;(&lt;a class=&#34;link&#34; href=&#34;https://creativecommons.org/licenses/by-nc-sa/3.0/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;CC BY-NC-SA 3.0&lt;/a&gt;)를 바탕으로 변형했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;결과와-남은-일&#34;&gt;결과와 남은 일&lt;/h1&gt;
+&lt;p&gt;학교에 특화된 질문에 답하는 초기형 스피커를 완성했고, 이 연구로 2019 UGRP 최우수상을 받았습니다.&lt;/p&gt;
+&lt;p&gt;계획했던 단계 중 사용자 피드백을 받아 개선하는 일은 다음 과제로 남았습니다. 학식 메뉴, 교내 회보, 장학금 신청 정보처럼 학생들이 자주 찾는 내용도 더 넣고 싶었던 기능입니다.&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;학교: &lt;a class=&#34;link&#34; href=&#34;https://postech.ac.kr/eng/student-life/undergraduate_research_program.do&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;POSTECH 학부생 연구프로그램(UGRP) 소개&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+        </item>
+        
+    </channel>
+</rss>

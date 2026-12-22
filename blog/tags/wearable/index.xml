@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>wearable on Juwan Han</title>
+        <link>https://www.juwanhan.com/blog/tags/wearable/</link>
+        <description>Recent content in wearable on Juwan Han</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en-us</language>
+        <lastBuildDate>Wed, 09 Jul 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://www.juwanhan.com/blog/tags/wearable/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>Feeling an Expert&#39;s Muscles - WHC 2025</title>
+        <link>https://www.juwanhan.com/blog/p/paper-vibrotactile-biofeedback/</link>
+        <pubDate>Wed, 09 Jul 2025 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/p/paper-vibrotactile-biofeedback/</guid>
+        <description>&lt;p&gt;운동을 오래 한 사람의 근육이 언제, 얼마나 힘을 쓰는지를 초보자에게 진동으로 전하는 장치를 만들었습니다. World Haptics Conference 2025에서 진행 중인 연구(Work-in-progress)로 발표했고, 같은 주제의 장치로 RED Show 우수상을 받았습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;논문&lt;/td&gt;
+&lt;td&gt;Muscle Synergy Shifts via Real-Time sEMG-Based Vibrotactile Biofeedback&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;저자&lt;/td&gt;
+&lt;td&gt;Juwan Han, Yeoeun Kim, Keehoon Kim&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;학회&lt;/td&gt;
+&lt;td&gt;IEEE World Haptics Conference (WHC) 2025, Work-in-progress, 수원&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;발표&lt;/td&gt;
+&lt;td&gt;포스터, 2025년 7월 9일&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;실험 참가자&lt;/td&gt;
+&lt;td&gt;예비 실험 12명, 본 실험 11명&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;수상&lt;/td&gt;
+&lt;td&gt;제20회 RED Show 일반 부문 우수상 (KRoC 2025, 2025년 2월)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;여기에-힘을-주세요가-어려운-이유&#34;&gt;&amp;ldquo;여기에 힘을 주세요&amp;quot;가 어려운 이유&lt;/h1&gt;
+&lt;p&gt;웨이트 트레이닝을 처음 배우면 자세를 따라 해도 엉뚱한 근육에 힘이 들어가곤 합니다. 어느 근육을 언제 써야 하는지는 눈에 잘 보이지 않기 때문입니다.&lt;/p&gt;
+&lt;p&gt;먼저 3년 이상 운동한 숙련자 6명과 초보자 6명의 근육 신호를 비교했습니다. 같은 동작에서도 숙련자는 주로 써야 할 근육을 더 많이 썼고, 힘을 주는 시점이 빠르고 짧았습니다. 초보자는 삼두근 운동을 하면서 등세모근이나 넓은등근을 함께 쓰는 식이었습니다.&lt;/p&gt;
+&lt;h1 id=&#34;근육-신호를-진동으로&#34;&gt;근육 신호를 진동으로&lt;/h1&gt;
+&lt;p&gt;그래서 숙련자의 근육 신호를 초보자의 같은 근육 위에서 진동으로 재생하기로 했습니다. 숙련자가 힘을 세게 주면 진동도 세집니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;무선 착용 장치가 근육 신호를 재고, 블루투스로 컴퓨터에 보냅니다.&lt;/li&gt;
+&lt;li&gt;컴퓨터는 신호를 진동 세기로 바꿔 장치로 돌려보냅니다.&lt;/li&gt;
+&lt;li&gt;약 800 Hz로 처리해 한 번의 동작이 끝나기 전에 바로 느낄 수 있습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;화면으로 알려주는 방식과 달리, 신경 써야 할 근육의 위치에서 직접 신호를 받는다는 점이 다릅니다.&lt;/p&gt;
+&lt;h1 id=&#34;확인한-것&#34;&gt;확인한 것&lt;/h1&gt;
+&lt;p&gt;숙련자 5명과 초보자 6명이 안내 없음, 시범 보기, 진동 추가 등 여섯 가지 조건에서 운동했습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;진동을 느끼는 정도가 근육마다 달랐습니다. 위치별로 세기를 맞춰야 합니다.&lt;/li&gt;
+&lt;li&gt;가장 좋은 사례에서는 진동 피드백이 있을 때 어깨 근육의 활성 패턴이 숙련자와 더 비슷해졌습니다.&lt;/li&gt;
+&lt;li&gt;참가자들은 피드백이 있을 때 과제를 더 잘 해냈다고 느꼈습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;아직 진행 중인 연구라, 사람마다 다르게 맞추는 방법과 하체 운동으로 넓히는 일이 남아 있습니다.&lt;/p&gt;
+&lt;h1 id=&#34;red-show-우수상&#34;&gt;RED Show 우수상&lt;/h1&gt;
+&lt;p&gt;논문 발표에 앞서 2025년 2월, 로봇 공학·디자인 전시인 RED Show에 &amp;ldquo;자기주도 운동학습을 위한 근육시너지 분석 기반 웨어러블 장치&amp;quot;를 출품해 일반 부문 우수상을 받았습니다.&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;연구실: &lt;a class=&#34;link&#34; href=&#34;https://march.postech.ac.kr/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;MARCH Lab&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+        </item>
+        
+    </channel>
+</rss>

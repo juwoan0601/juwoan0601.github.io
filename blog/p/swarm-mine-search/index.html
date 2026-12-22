@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en-us" dir="ltr">
+    <head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content='여러 로봇이 산지를 나눠 탐색하도록 높낮이까지 고려해 구역 나누기'>
+<title>Splitting Terrain for Mine-Searching Robots - 2018 UGRP</title>
+
+<link rel='canonical' href='https://www.juwanhan.com/blog/p/swarm-mine-search/'>
+
+<link rel="stylesheet" href="/blog/scss/style.min.6e1a4f98715b01f796cfe13ed260efbdeffaa0e331dbfb9ae1328c243b798117.css"><meta property='og:title' content='Splitting Terrain for Mine-Searching Robots - 2018 UGRP'>
+<meta property='og:description' content='여러 로봇이 산지를 나눠 탐색하도록 높낮이까지 고려해 구역 나누기'>
+<meta property='og:url' content='https://www.juwanhan.com/blog/p/swarm-mine-search/'>
+<meta property='og:site_name' content='Juwan Han'>
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='projects' /><meta property='article:tag' content='robotics' /><meta property='article:tag' content='algorithm' /><meta property='article:published_time' content='2019-01-23T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2019-01-23T00:00:00&#43;00:00'/><meta property='og:image' content='https://www.juwanhan.com/blog/p/swarm-mine-search/terrain-graph.png' />
+<meta name="twitter:title" content="Splitting Terrain for Mine-Searching Robots - 2018 UGRP">
+<meta name="twitter:description" content="여러 로봇이 산지를 나눠 탐색하도록 높낮이까지 고려해 구역 나누기"><meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content='https://www.juwanhan.com/blog/p/swarm-mine-search/terrain-graph.png' />
+    <link rel="shortcut icon" href="images/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column extended"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="Toggle Menu">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+            
+            <figure class="site-avatar">
+                <a href="/blog/">
+                
+                    
+                    
+                    
+                        
+                        <img src="/blog/images/profile_square_hu703fb9dff318081c89de1de4167dd036_31477_300x0_resize_q75_box.jpg" width="300"
+                            height="297" class="site-logo" loading="lazy" alt="Avatar">
+                    
+                
+                </a>
+                
+                    <span class="emoji">🍭</span>
+                
+            </figure>
+            
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/blog">Juwan Han</a></h1>
+            <h2 class="site-description">Welcome, I&#39;m Juwan Han.</h2>
+        </div>
+    </header><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/blog/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>Home</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/blog/about/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="7" r="4" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+</svg>
+
+
+
+                
+                <span>About</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/blog/archives/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>Archives</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/blog/search/' >
+                
+                
+                    
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>Search</span>
+            </a>
+        </li>
+        
+
+        <div class="menu-bottom-section">
+            
+            
+                <li id="dark-mode-toggle">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                    <span>Dark Mode</span>
+                </li>
+            
+        </div>
+    </ol>
+</aside>
+
+    
+
+            <main class="main full-width">
+    <article class="has-image main-article">
+    <header class="article-header">
+        <div class="article-image">
+            <a href="/blog/p/swarm-mine-search/">
+                <img src="/blog/p/swarm-mine-search/terrain-graph_hubba871986b1baa81e17e34716519b68a_27384_800x0_resize_box_3.png"
+                        srcset="/blog/p/swarm-mine-search/terrain-graph_hubba871986b1baa81e17e34716519b68a_27384_800x0_resize_box_3.png 800w, /blog/p/swarm-mine-search/terrain-graph_hubba871986b1baa81e17e34716519b68a_27384_1600x0_resize_box_3.png 1600w"
+                        width="800" 
+                        height="250" 
+                        loading="lazy"
+                        alt="Featured image of post Splitting Terrain for Mine-Searching Robots - 2018 UGRP" />
+                
+            </a>
+        </div>
+    
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            <a href="/blog/categories/research/" style="background-color: #2a9d8f; color: #fff;">
+                Research
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/blog/p/swarm-mine-search/">Splitting Terrain for Mine-Searching Robots - 2018 UGRP</a>
+        </h2>
+    
+        
+        <h3 class="article-subtitle">
+            여러 로봇이 산지를 나눠 탐색하도록 높낮이까지 고려해 구역 나누기
+        </h3>
+        
+    </div>
+
+    
+    
+    
+    
+    <footer class="article-time">
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                <time class="article-time--published">Jan 23, 232312</time>
+            </div>
+        
+
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                <time class="article-time--reading">
+                    1 minute read
+                </time>
+            </div>
+        
+    </footer>
+    
+
+    
+</div>
+
+</header>
+
+    <section class="article-content">
+    
+    
+    <p>작은 로봇 여러 대가 지뢰를 찾는다면 땅을 어떻게 나눠 맡겨야 할까요? 1학년 때 학부생 연구프로그램(UGRP)으로 진행한 첫 연구입니다.</p>
+<h1 id="한눈에-보기">한눈에 보기</h1>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>과제</td>
+<td>고도 정보를 고려한 지형 분할 (Terrain segmentation using agglomerative clustering)</td>
+</tr>
+<tr>
+<td>기간</td>
+<td>2018.04 – 2019.01</td>
+</tr>
+<tr>
+<td>주관기관</td>
+<td>POSTECH 교육혁신센터</td>
+</tr>
+<tr>
+<td>팀원 수</td>
+<td>4명 (연구책임자)</td>
+</tr>
+<tr>
+<td>연구비</td>
+<td>200만원</td>
+</tr>
+<tr>
+<td>사용 기술</td>
+<td>Python, MATLAB</td>
+</tr>
+</tbody>
+</table></div>
+<h1 id="개미에서-시작한-아이디어">개미에서 시작한 아이디어</h1>
+<p>처음 주제는 개미였습니다. 개미가 앞선 개미의 흔적을 따라가듯, 로봇이 다른 로봇이 지나간 길을 피해 가면 빈틈없이 탐색할 수 있다고 생각했습니다. 지뢰밭을 격자로 만들고 로봇이 돌아다니는 시뮬레이터를 직접 만들었습니다.</p>
+<p><img src="/blog/p/swarm-mine-search/simulator-1.gif"
+	width="1561"
+	height="947"
+	srcset="/blog/p/swarm-mine-search/simulator-1_hu70fc0269bb77e7899e7268181e91979c_597489_480x0_resize_box.gif 480w, /blog/p/swarm-mine-search/simulator-1_hu70fc0269bb77e7899e7268181e91979c_597489_1024x0_resize_box.gif 1024w"
+	loading="lazy"
+	
+		alt="시뮬레이터에서 지뢰를 찾는 모습"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="164"
+		data-flex-basis="395px"
+	
+> <img src="/blog/p/swarm-mine-search/simulator-2.gif"
+	width="1832"
+	height="943"
+	srcset="/blog/p/swarm-mine-search/simulator-2_hu533d45276a1c291b8275bc7ff6774ea9_664221_480x0_resize_box.gif 480w, /blog/p/swarm-mine-search/simulator-2_hu533d45276a1c291b8275bc7ff6774ea9_664221_1024x0_resize_box.gif 1024w"
+	loading="lazy"
+	
+		alt="다른 지도에서 실행한 모습"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="194"
+		data-flex-basis="466px"
+	
+></p>
+<p>연구를 도와주시던 분들과 논의하면서 질문이 바뀌었습니다. 여러 로봇이 움직이는 방법보다, <strong>애초에 구역을 어떻게 나눠 맡길지</strong>가 먼저였습니다.</p>
+<h1 id="평면이-아닌-땅">평면이 아닌 땅</h1>
+<p>지도에서 가까워 보여도 사이에 언덕이 있으면 오래 걸립니다. 그래서 지형을 점과 선으로 바꾸고, 이웃한 두 점의 높이 차이를 선의 비용으로 넣었습니다.</p>
+<p><img src="/blog/p/swarm-mine-search/terrain-graph.png"
+	width="843"
+	height="263"
+	srcset="/blog/p/swarm-mine-search/terrain-graph_hubba871986b1baa81e17e34716519b68a_27384_480x0_resize_box_3.png 480w, /blog/p/swarm-mine-search/terrain-graph_hubba871986b1baa81e17e34716519b68a_27384_1024x0_resize_box_3.png 1024w"
+	loading="lazy"
+	
+		alt="지형을 행렬과 그래프로 바꾸는 과정"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="320"
+		data-flex-basis="769px"
+	
+></p>
+<ol>
+<li>가까운 점끼리 차례로 묶는 병합 군집화로 땅을 나눕니다.</li>
+<li>점 하나만 남은 구역은 이웃 구역에 합칩니다.</li>
+<li>가장 오래 걸리는 구역은 K-means로 다시 나눕니다.</li>
+</ol>
+<p><img src="/blog/p/swarm-mine-search/flowchart.png"
+	width="531"
+	height="1116"
+	srcset="/blog/p/swarm-mine-search/flowchart_hu33db20ceb1f15cb4362d9d880b732e8d_42095_480x0_resize_box_3.png 480w, /blog/p/swarm-mine-search/flowchart_hu33db20ceb1f15cb4362d9d880b732e8d_42095_1024x0_resize_box_3.png 1024w"
+	loading="lazy"
+	
+		alt="구역을 나누는 순서"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="47"
+		data-flex-basis="114px"
+	
+> <img src="/blog/p/swarm-mine-search/cost.png"
+	width="673"
+	height="450"
+	srcset="/blog/p/swarm-mine-search/cost_hu6f6958c0edf0e3baf6c277532a83a603_19613_480x0_resize_box_3.png 480w, /blog/p/swarm-mine-search/cost_hu6f6958c0edf0e3baf6c277532a83a603_19613_1024x0_resize_box_3.png 1024w"
+	loading="lazy"
+	
+		alt="구역별 비용을 계산하는 방법"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="149"
+		data-flex-basis="358px"
+	
+></p>
+<p>여러 로봇이 동시에 움직이면 전체 시간은 가장 오래 걸리는 로봇이 정합니다. 그래서 평균이 아니라 최대 비용을 줄이는 것을 목표로 했습니다.</p>
+<h1 id="결과">결과</h1>
+<p>높이를 고려하지 않았을 때와 비교하니, 경기도 가평군의 실제 지형에서 최대 비용이 2개 구역으로 나눌 때 25%, 6개로 나눌 때 19% 줄었습니다. 직접 만든 경사 지형에서는 44% 줄었습니다.</p>
+<p>실제 로봇까지 만들지는 못했고, 로봇이 경사와 관계없이 같은 속도로 움직인다고 가정한 시뮬레이션 결과입니다.</p>
+<h1 id="관련-링크">관련 링크</h1>
+<ul>
+<li>학교: <a class="link" href="https://postech.ac.kr/eng/student-life/undergraduate_research_program.do"  target="_blank" rel="noopener"
+    >POSTECH 학부생 연구프로그램(UGRP) 소개</a></li>
+</ul>
+</section>
+
+
+    <footer class="article-footer">
+    
+    <section class="article-tags">
+        
+            <a href="/blog/tags/projects/">projects</a>
+        
+            <a href="/blog/tags/robotics/">robotics</a>
+        
+            <a href="/blog/tags/algorithm/">algorithm</a>
+        
+    </section>
+
+
+    
+    <section class="article-copyright">
+        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-copyright" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <path d="M14.5 9a3.5 4 0 1 0 0 6" />
+</svg>
+
+
+
+        <span>Licensed under CC BY-NC-SA 4.0</span>
+    </section>
+    </footer>
+
+
+    
+        <link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/katex@0.15.6/dist/katex.min.css"integrity="sha256-J&#43;iAE0sgH8QSz9hpcDxXIftnj65JEZgNhGcgReTTK9s="crossorigin="anonymous"
+            ><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.15.6/dist/katex.min.js"integrity="sha256-InsNdER1b2xUewP&#43;pKCUJpkhiqwHgqiPXDlIk7GzBu4="crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.15.6/dist/contrib/auto-render.min.js"integrity="sha256-y39Mpg7V3D4lhBX4x6O0bUqTV4pSrfgwEfGKfxkOdgI="crossorigin="anonymous"
+                defer
+                >
+            </script><script>
+    window.addEventListener("DOMContentLoaded", () => {
+        renderMathInElement(document.querySelector(`.article-content`), {
+            delimiters: [
+                { left: "$$", right: "$$", display: true },
+                { left: "$", right: "$", display: false },
+                { left: "\\(", right: "\\)", display: false },
+                { left: "\\[", right: "\\]", display: true }
+            ]
+        });})
+</script>
+    
+</article>
+
+    
+
+    
+
+<aside class="related-content--wrapper">
+    <h2 class="section-title">Related content</h2>
+    <div class="related-content">
+        <div class="flex article-list--tile">
+            
+                
+<article class="">
+    <a href="/blog/p/soft-assembly-testbed/">
+        
+        
+
+        <div class="article-details">
+            <h2 class="article-title">Moving Things with Bubbles - Undergraduate Research</h2>
+        </div>
+    </a>
+</article>
+
+            
+        </div>
+    </div>
+</aside>
+
+     
+    
+        
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+            2020 - 
+        
+        2026 Juwan Han
+    </section>
+    
+    <section class="powerby">
+        
+            Carpe diem, And if not now, when? <br/>
+        Built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> <br />
+        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="3.16.0">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
+    </section>
+</footer>
+
+
+    
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+    
+    <div class="pswp__bg"></div>
+
+    
+    <div class="pswp__scroll-wrap">
+
+        
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        
+        <div class="pswp__ui pswp__ui--hidden">
+
+            <div class="pswp__top-bar">
+
+                
+
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                
+                
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.js"integrity="sha256-ePwmChbbvXbsO02lbM3HoHbSHTHFAeChekF1xKJdleo="crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe-ui-default.min.js"integrity="sha256-UKkzOn/w1mBxRmLLGrSeyB4e1xbrp4xylgAWb3M42pU="crossorigin="anonymous"
+                defer
+                >
+            </script><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/default-skin/default-skin.min.css"crossorigin="anonymous"
+            ><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.css"crossorigin="anonymous"
+            >
+
+            </main>
+        </div>
+        <script 
+                src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
+                
+                >
+            </script><script type="text/javascript" src="/blog/ts/main.js" defer></script>
+<script>
+    (function () {
+        const customFont = document.createElement('link');
+        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
+
+        customFont.type = "text/css";
+        customFont.rel = "stylesheet";
+
+        document.head.appendChild(customFont);
+    }());
+</script>
+
+    </body>
+</html>
