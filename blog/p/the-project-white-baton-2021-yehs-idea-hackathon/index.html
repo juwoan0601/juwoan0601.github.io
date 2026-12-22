@@ -269,7 +269,7 @@
 
 
                 <time class="article-time--reading">
-                    1 minute read
+                    2 minute read
                 </time>
             </div>
         
@@ -284,23 +284,171 @@
     <section class="article-content">
     
     
-    <p>Intro of this article</p>
-<h1 id="intro">Intro</h1>
-<p><img src="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/profile_whitebaton.JPG"
-	width="658"
-	height="367"
-	srcset="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/profile_whitebaton_hu703fb9dff318081c89de1de4167dd036_25753_480x0_resize_q75_box.JPG 480w, /blog/p/the-project-white-baton-2021-yehs-idea-hackathon/profile_whitebaton_hu703fb9dff318081c89de1de4167dd036_25753_1024x0_resize_q75_box.JPG 1024w"
+    <p>시각장애인이 집에서 혼자 운동할 수 있도록, 자세를 진동과 소리로 알려주는 홈트레이닝 서비스입니다. 2021년 8월 YEHS 아이디어톤에서 아이디어로 시작해, 10월 SW융합 해커톤에서 실제로 움직이는 시제품을 만들었습니다.</p>
+<h1 id="한눈에-보기">한눈에 보기</h1>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>대회</td>
+<td>제8회 대한민국 SW융합 해커톤 대회</td>
+</tr>
+<tr>
+<td>주최</td>
+<td>과학기술정보통신부, 정보통신산업진흥원</td>
+</tr>
+<tr>
+<td>주관기관</td>
+<td>포항테크노파크 등 전국 11개 지역 SW진흥기관</td>
+</tr>
+<tr>
+<td>결과</td>
+<td>지정과제-1 우수상 (대전광역시장상)</td>
+</tr>
+<tr>
+<td>상금</td>
+<td>300만원</td>
+</tr>
+<tr>
+<td>팀원 수</td>
+<td>2명</td>
+</tr>
+<tr>
+<td>대회 규모</td>
+<td>전국 31개 팀, 155명</td>
+</tr>
+</tbody>
+</table></div>
+<h1 id="보고-따라-할-수-없다면">보고 따라 할 수 없다면</h1>
+<p>문화체육관광부의 장애인 생활체육 조사를 보면, 2020년에 운동하고 싶다는 의지는 높아졌는데 실제로 운동한 비율은 77%에서 49.4%로 크게 떨어졌습니다. 코로나19로 시설에 가기도, 도와줄 사람을 찾기도 어려워진 때였습니다.</p>
+<p>집에서 하는 홈트레이닝이 대안처럼 보이지만, 대부분은 화면을 &ldquo;보고 따라 하는&rdquo; 방식입니다. 시각장애인에게는 첫 단계부터 막히는 셈입니다. 그래서 조건을 네 가지로 정했습니다.</p>
+<ul>
+<li>전맹과 저시력자 모두 쓸 수 있을 것</li>
+<li>혼자서 쓸 수 있을 것</li>
+<li>집에서 쓸 수 있을 것</li>
+<li>눈이 아닌 다른 감각으로 자세를 고쳐줄 것</li>
+</ul>
+<p>이름은 시각장애인을 상징하는 &ldquo;하얀 지팡이&quot;와, 동기부여와 성장을 뜻하는 &ldquo;바톤&quot;을 합쳐 지었습니다.</p>
+<h1 id="어떻게-작동하나">어떻게 작동하나</h1>
+<ol>
+<li>웹캠 영상에서 주변 물건을 인식해, 운동하기 전에 치워야 할 것을 알려줍니다. (YOLOv5s)</li>
+<li>운동하는 동안 관절 위치로 자세를 분석합니다. (OpenCV, MediaPipe)</li>
+<li>자세가 틀리면 손목 기기가 움직여야 할 방향으로 진동하고, 소리로도 안내합니다.</li>
+</ol>
+<p>손목 기기에는 진동 모터와 움직임 센서, 블루투스 모듈이 들어 있습니다. 진동 모터를 여러 방향에 두어 앞뒤, 위아래, 좌우를 손목의 감각만으로 구분할 수 있게 했습니다.</p>
+<p><img src="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/circuit.jpg"
+	width="1317"
+	height="1320"
+	srcset="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/circuit_huea22af0267c363e414d05c880e3f2392_191737_480x0_resize_q75_box.jpg 480w, /blog/p/the-project-white-baton-2021-yehs-idea-hackathon/circuit_huea22af0267c363e414d05c880e3f2392_191737_1024x0_resize_q75_box.jpg 1024w"
 	loading="lazy"
 	
-		alt="White Baton, 2021 YEHS Idea hackathon"
+		alt="손목 기기의 회로 구성"
 	
 	
 		class="gallery-image" 
-		data-flex-grow="179"
-		data-flex-basis="430px"
+		data-flex-grow="99"
+		data-flex-basis="239px"
 	
 ></p>
-<h1 id="snap-shot">Snap-Shot</h1>
+<h1 id="해커톤에서-만든-것들">해커톤에서 만든 것들</h1>
+<p>해커톤에는 둘이 참가했고, 저는 팀장을 맡았습니다. 시제품 세 개를 거쳐 최종 버전을 완성했습니다.</p>
+<p><img src="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/proto-white.jpg"
+	width="1600"
+	height="1600"
+	srcset="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/proto-white_hu03edf4629bb9268a0c6c7f9ddcc81203_416494_480x0_resize_q75_box.jpg 480w, /blog/p/the-project-white-baton-2021-yehs-idea-hackathon/proto-white_hu03edf4629bb9268a0c6c7f9ddcc81203_416494_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="흰 손목 보호대에 부품을 붙인 시제품"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="100"
+		data-flex-basis="240px"
+	
+> <img src="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/proto-white-worn.jpg"
+	width="1600"
+	height="1600"
+	srcset="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/proto-white-worn_hue3ad49426d75cf605bf8803bfd79987d_481726_480x0_resize_q75_box.jpg 480w, /blog/p/the-project-white-baton-2021-yehs-idea-hackathon/proto-white-worn_hue3ad49426d75cf605bf8803bfd79987d_481726_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="손목에 착용한 모습"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="100"
+		data-flex-basis="240px"
+	
+></p>
+<p><img src="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/parts.jpg"
+	width="1600"
+	height="1600"
+	srcset="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/parts_hu08a857c921ba0876ef902bb71fadb6e5_350178_480x0_resize_q75_box.jpg 480w, /blog/p/the-project-white-baton-2021-yehs-idea-hackathon/parts_hu08a857c921ba0876ef902bb71fadb6e5_350178_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="장갑형 시제품의 회로와 진동 모터"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="100"
+		data-flex-basis="240px"
+	
+> <img src="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/glove.jpg"
+	width="1600"
+	height="1600"
+	srcset="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/glove_huaa80e89d0e367d52085fd8e647e42e8d_296038_480x0_resize_q75_box.jpg 480w, /blog/p/the-project-white-baton-2021-yehs-idea-hackathon/glove_huaa80e89d0e367d52085fd8e647e42e8d_296038_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="장갑형 시제품"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="100"
+		data-flex-basis="240px"
+	
+> <img src="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/glove-worn.jpg"
+	width="1600"
+	height="1600"
+	srcset="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/glove-worn_hucb2969bab917a70bd98bdb340d997cdb_566397_480x0_resize_q75_box.jpg 480w, /blog/p/the-project-white-baton-2021-yehs-idea-hackathon/glove-worn_hucb2969bab917a70bd98bdb340d997cdb_566397_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="장갑형 시제품을 착용한 모습"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="100"
+		data-flex-basis="240px"
+	
+></p>
+<h1 id="결과">결과</h1>
+<p>영상 한 장을 분석하는 데 0.03초, 사용자가 진동이나 음성 안내를 받기까지는 약 1초가 걸렸습니다. 발표에서는 실시간으로 시연했고, 지정과제-1 우수상을 받았습니다.</p>
+<p>하얀 바톤은 시각장애인을 위해 시작했지만, 거울 없이 운동하는 사람이라면 누구나 쓸 수 있습니다. 불편함이 가장 큰 사람에게 맞추면 모두에게 편한 서비스가 될 수 있다고 생각했습니다.</p>
+<h1 id="상장">상장</h1>
+<p><img src="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/award-sw-hackathon.jpg"
+	width="997"
+	height="1400"
+	srcset="/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/award-sw-hackathon_hu3dd969b362063bf6626dc3a30b4f812b_144663_480x0_resize_q75_box.jpg 480w, /blog/p/the-project-white-baton-2021-yehs-idea-hackathon/award-sw-hackathon_hu3dd969b362063bf6626dc3a30b4f812b_144663_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="제8회 대한민국 SW융합 해커톤 대회 지정과제-1 우수상, 대전광역시장상"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="71"
+		data-flex-basis="170px"
+	
+></p>
+<h1 id="관련-링크">관련 링크</h1>
+<ul>
+<li>코드: <a class="link" href="https://github.com/juwoan0601/WHITE_BATON"  target="_blank" rel="noopener"
+    >juwoan0601/WHITE_BATON</a></li>
+<li>뉴스: <a class="link" href="https://www.kbmaeil.com/912862"  target="_blank" rel="noopener"
+    >‘제8회 대한민국 SW융합 해커톤 대회’ 포항TP “경북지역 2개팀 우수상 영예”</a> (경북매일, 2021-11-02)</li>
+</ul>
 </section>
 
 
@@ -395,13 +543,13 @@
         
         
             <div class="article-image">
-                <img src="/blog/p/coc-campus-metaverse-campus-contest/coccampus.f92bd86c4a590e28d054a70519abd68d_hu703fb9dff318081c89de1de4167dd036_118058_250x150_fill_q75_box_smart1.JPG" 
+                <img src="/blog/p/coc-campus-metaverse-campus-contest/overview.0032092b09f27fa3413a2a11954adae4_hue5f2dda26e84b21fa397c04c18626f60_198164_250x150_fill_q75_box_smart1.jpg" 
                         width="250" 
                         height="150" 
                         loading="lazy"
                         alt="Featured image of post COC CAMPUS - Metaverse Campus Contest"
                         
-                        data-hash="md5-&#43;SvYbEpZDijQVKcFGavWjQ==">
+                        data-hash="md5-ADIJKwnyf6NBOioRlUra5A==">
                 
             </div>
         
@@ -467,13 +615,13 @@
         
         
             <div class="article-image">
-                <img src="/blog/p/what-should-i-eat-today-csed201-oop/WhatDoYouEat.d39a22786c9bb3a473dde73030d271e2_hu703fb9dff318081c89de1de4167dd036_25982_250x150_fill_q75_box_smart1.JPG" 
+                <img src="/blog/p/what-should-i-eat-today-csed201-oop/cover.307c3c9cebef18a4c491b4e2e3c01fba_hua361dbfee750e558ba22aa36b31c5faf_17971_250x150_fill_q75_box_smart1.jpg" 
                         width="250" 
                         height="150" 
                         loading="lazy"
                         alt="Featured image of post What should I eat today? - CSED201 OOP"
                         
-                        data-hash="md5-05oieGybs6Rz3ecwMNJx4g==">
+                        data-hash="md5-MHw8nOvvGKTEkbTi48Afug==">
                 
             </div>
         

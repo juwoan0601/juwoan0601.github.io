@@ -12,23 +12,171 @@
         <pubDate>Sat, 28 Aug 2021 00:00:00 +0000</pubDate>
         
         <guid>https://www.juwanhan.com/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/</guid>
-        <description>&lt;img src="https://www.juwanhan.com/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/whitebaton.JPG" alt="Featured image of post The Project White Baton - 2021 YEHS Idea Hackathon" /&gt;&lt;p&gt;Intro of this article&lt;/p&gt;
-&lt;h1 id=&#34;intro&#34;&gt;Intro&lt;/h1&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/profile_whitebaton.JPG&#34;
-	width=&#34;658&#34;
-	height=&#34;367&#34;
-	srcset=&#34;https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/profile_whitebaton_hu703fb9dff318081c89de1de4167dd036_25753_480x0_resize_q75_box.JPG 480w, https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/profile_whitebaton_hu703fb9dff318081c89de1de4167dd036_25753_1024x0_resize_q75_box.JPG 1024w&#34;
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/whitebaton.JPG" alt="Featured image of post The Project White Baton - 2021 YEHS Idea Hackathon" /&gt;&lt;p&gt;시각장애인이 집에서 혼자 운동할 수 있도록, 자세를 진동과 소리로 알려주는 홈트레이닝 서비스입니다. 2021년 8월 YEHS 아이디어톤에서 아이디어로 시작해, 10월 SW융합 해커톤에서 실제로 움직이는 시제품을 만들었습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;대회&lt;/td&gt;
+&lt;td&gt;제8회 대한민국 SW융합 해커톤 대회&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;주최&lt;/td&gt;
+&lt;td&gt;과학기술정보통신부, 정보통신산업진흥원&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;주관기관&lt;/td&gt;
+&lt;td&gt;포항테크노파크 등 전국 11개 지역 SW진흥기관&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;결과&lt;/td&gt;
+&lt;td&gt;지정과제-1 우수상 (대전광역시장상)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;상금&lt;/td&gt;
+&lt;td&gt;300만원&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀원 수&lt;/td&gt;
+&lt;td&gt;2명&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;대회 규모&lt;/td&gt;
+&lt;td&gt;전국 31개 팀, 155명&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;보고-따라-할-수-없다면&#34;&gt;보고 따라 할 수 없다면&lt;/h1&gt;
+&lt;p&gt;문화체육관광부의 장애인 생활체육 조사를 보면, 2020년에 운동하고 싶다는 의지는 높아졌는데 실제로 운동한 비율은 77%에서 49.4%로 크게 떨어졌습니다. 코로나19로 시설에 가기도, 도와줄 사람을 찾기도 어려워진 때였습니다.&lt;/p&gt;
+&lt;p&gt;집에서 하는 홈트레이닝이 대안처럼 보이지만, 대부분은 화면을 &amp;ldquo;보고 따라 하는&amp;rdquo; 방식입니다. 시각장애인에게는 첫 단계부터 막히는 셈입니다. 그래서 조건을 네 가지로 정했습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;전맹과 저시력자 모두 쓸 수 있을 것&lt;/li&gt;
+&lt;li&gt;혼자서 쓸 수 있을 것&lt;/li&gt;
+&lt;li&gt;집에서 쓸 수 있을 것&lt;/li&gt;
+&lt;li&gt;눈이 아닌 다른 감각으로 자세를 고쳐줄 것&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;이름은 시각장애인을 상징하는 &amp;ldquo;하얀 지팡이&amp;quot;와, 동기부여와 성장을 뜻하는 &amp;ldquo;바톤&amp;quot;을 합쳐 지었습니다.&lt;/p&gt;
+&lt;h1 id=&#34;어떻게-작동하나&#34;&gt;어떻게 작동하나&lt;/h1&gt;
+&lt;ol&gt;
+&lt;li&gt;웹캠 영상에서 주변 물건을 인식해, 운동하기 전에 치워야 할 것을 알려줍니다. (YOLOv5s)&lt;/li&gt;
+&lt;li&gt;운동하는 동안 관절 위치로 자세를 분석합니다. (OpenCV, MediaPipe)&lt;/li&gt;
+&lt;li&gt;자세가 틀리면 손목 기기가 움직여야 할 방향으로 진동하고, 소리로도 안내합니다.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;손목 기기에는 진동 모터와 움직임 센서, 블루투스 모듈이 들어 있습니다. 진동 모터를 여러 방향에 두어 앞뒤, 위아래, 좌우를 손목의 감각만으로 구분할 수 있게 했습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/circuit.jpg&#34;
+	width=&#34;1317&#34;
+	height=&#34;1320&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/circuit_huea22af0267c363e414d05c880e3f2392_191737_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/circuit_huea22af0267c363e414d05c880e3f2392_191737_1024x0_resize_q75_box.jpg 1024w&#34;
 	loading=&#34;lazy&#34;
 	
-		alt=&#34;White Baton, 2021 YEHS Idea hackathon&#34;
+		alt=&#34;손목 기기의 회로 구성&#34;
 	
 	
 		class=&#34;gallery-image&#34; 
-		data-flex-grow=&#34;179&#34;
-		data-flex-basis=&#34;430px&#34;
+		data-flex-grow=&#34;99&#34;
+		data-flex-basis=&#34;239px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;h1 id=&#34;snap-shot&#34;&gt;Snap-Shot&lt;/h1&gt;</description>
+&lt;h1 id=&#34;해커톤에서-만든-것들&#34;&gt;해커톤에서 만든 것들&lt;/h1&gt;
+&lt;p&gt;해커톤에는 둘이 참가했고, 저는 팀장을 맡았습니다. 시제품 세 개를 거쳐 최종 버전을 완성했습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/proto-white.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;1600&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/proto-white_hu03edf4629bb9268a0c6c7f9ddcc81203_416494_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/proto-white_hu03edf4629bb9268a0c6c7f9ddcc81203_416494_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;흰 손목 보호대에 부품을 붙인 시제품&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;100&#34;
+		data-flex-basis=&#34;240px&#34;
+	
+&gt; &lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/proto-white-worn.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;1600&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/proto-white-worn_hue3ad49426d75cf605bf8803bfd79987d_481726_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/proto-white-worn_hue3ad49426d75cf605bf8803bfd79987d_481726_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;손목에 착용한 모습&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;100&#34;
+		data-flex-basis=&#34;240px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/parts.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;1600&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/parts_hu08a857c921ba0876ef902bb71fadb6e5_350178_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/parts_hu08a857c921ba0876ef902bb71fadb6e5_350178_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;장갑형 시제품의 회로와 진동 모터&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;100&#34;
+		data-flex-basis=&#34;240px&#34;
+	
+&gt; &lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/glove.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;1600&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/glove_huaa80e89d0e367d52085fd8e647e42e8d_296038_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/glove_huaa80e89d0e367d52085fd8e647e42e8d_296038_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;장갑형 시제품&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;100&#34;
+		data-flex-basis=&#34;240px&#34;
+	
+&gt; &lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/glove-worn.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;1600&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/glove-worn_hucb2969bab917a70bd98bdb340d997cdb_566397_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/glove-worn_hucb2969bab917a70bd98bdb340d997cdb_566397_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;장갑형 시제품을 착용한 모습&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;100&#34;
+		data-flex-basis=&#34;240px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h1 id=&#34;결과&#34;&gt;결과&lt;/h1&gt;
+&lt;p&gt;영상 한 장을 분석하는 데 0.03초, 사용자가 진동이나 음성 안내를 받기까지는 약 1초가 걸렸습니다. 발표에서는 실시간으로 시연했고, 지정과제-1 우수상을 받았습니다.&lt;/p&gt;
+&lt;p&gt;하얀 바톤은 시각장애인을 위해 시작했지만, 거울 없이 운동하는 사람이라면 누구나 쓸 수 있습니다. 불편함이 가장 큰 사람에게 맞추면 모두에게 편한 서비스가 될 수 있다고 생각했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;상장&#34;&gt;상장&lt;/h1&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/award-sw-hackathon.jpg&#34;
+	width=&#34;997&#34;
+	height=&#34;1400&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/award-sw-hackathon_hu3dd969b362063bf6626dc3a30b4f812b_144663_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/the-project-white-baton-2021-yehs-idea-hackathon/award-sw-hackathon_hu3dd969b362063bf6626dc3a30b4f812b_144663_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;제8회 대한민국 SW융합 해커톤 대회 지정과제-1 우수상, 대전광역시장상&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;71&#34;
+		data-flex-basis=&#34;170px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;코드: &lt;a class=&#34;link&#34; href=&#34;https://github.com/juwoan0601/WHITE_BATON&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;juwoan0601/WHITE_BATON&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;뉴스: &lt;a class=&#34;link&#34; href=&#34;https://www.kbmaeil.com/912862&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;‘제8회 대한민국 SW융합 해커톤 대회’ 포항TP “경북지역 2개팀 우수상 영예”&lt;/a&gt; (경북매일, 2021-11-02)&lt;/li&gt;
+&lt;/ul&gt;</description>
         </item>
         <item>
         <title>What if I could be the owner of a good restaurant? - Famous restaurants, Inc.</title>
@@ -36,9 +184,105 @@
         <pubDate>Mon, 01 Feb 2021 00:00:00 +0000</pubDate>
         
         <guid>https://www.juwanhan.com/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/</guid>
-        <description>&lt;img src="https://www.juwanhan.com/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/restaurantCO.JPG" alt="Featured image of post What if I could be the owner of a good restaurant? - Famous restaurants, Inc." /&gt;&lt;p&gt;Intro of this article&lt;/p&gt;
-&lt;h1 id=&#34;intro&#34;&gt;Intro&lt;/h1&gt;
-&lt;h1 id=&#34;snap-shot&#34;&gt;Snap-Shot&lt;/h1&gt;</description>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/restaurantCO.JPG" alt="Featured image of post What if I could be the owner of a good restaurant? - Famous restaurants, Inc." /&gt;&lt;p&gt;좋아하는 동네 음식점의 주주가 되어보는 공공 배달앱 아이디어입니다. 2021년 초 제1회 연세대-포스텍 아이디어톤에서 네 명이 함께 만들었습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;대회&lt;/td&gt;
+&lt;td&gt;제1회 YONSEI-POSTECH IDEATHON (코로나 일상에서의 사회문제 해결)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀&lt;/td&gt;
+&lt;td&gt;맛집주식회사&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀원 수&lt;/td&gt;
+&lt;td&gt;4명 (연세대, 포스텍)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;결과물&lt;/td&gt;
+&lt;td&gt;활동보고서, 웹앱 프로토타입&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;수수료가-낮은데-왜-안-쓸까&#34;&gt;수수료가 낮은데 왜 안 쓸까&lt;/h1&gt;
+&lt;p&gt;코로나19로 매장 손님이 줄자 음식점은 배달에 기댔습니다. 하지만 배달앱을 쓰면 매출의 20%가량이 수수료로 나갔습니다. 지자체가 수수료 1~2%의 공공 배달앱을 내놓았지만, 이용자를 모으는 데 어려움을 겪었습니다. 소비자에게는 굳이 옮겨갈 이유가 없었기 때문입니다.&lt;/p&gt;
+&lt;p&gt;그래서 할인 경쟁 대신 &lt;strong&gt;다른 앱에는 없는 재미&lt;/strong&gt;를 주기로 했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;단골에서-주주로&#34;&gt;단골에서 주주로&lt;/h1&gt;
+&lt;p&gt;마침 주식 투자가 큰 관심을 모으던 때였습니다. 저희는 동네 음식점에 투자하는 배달앱을 떠올렸습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;음식을 주문하면 받는 QR코드로 그 가게의 첫 주식을 얻습니다.&lt;/li&gt;
+&lt;li&gt;점심, 저녁, 야식 시간에 장이 열리고 이웃과 주식을 사고팝니다.&lt;/li&gt;
+&lt;li&gt;지분이 많을수록 매달 더 좋은 할인 쿠폰을 받습니다.&lt;/li&gt;
+&lt;li&gt;새 가게가 들어오면 공모주를 모집합니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;내가 주주인 가게라면 한 번 더 주문하고, 주변에도 알리고 싶어질 것입니다. 앱은 광고와 거래 수수료 등으로 운영하고, 음식점 수수료는 0%로 두는 구조를 제안했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;함께-자라는-동네&#34;&gt;함께 자라는 동네&lt;/h1&gt;
+&lt;p&gt;앱은 두 가지 모드로 나뉩니다. 라이트 모드에서는 음식을 주문하고 동네 지도를 꾸미며, 다크 모드에서는 주식을 거래합니다. 동네 가게가 잘될수록 지도 속 동네도 함께 자랍니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-1.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;1187&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-1_hu0820cef000e3f27c2d05cca0c0bb2c1b_126902_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-1_hu0820cef000e3f27c2d05cca0c0bb2c1b_126902_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;빈 땅에서 시작한 동네 지도&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;134&#34;
+		data-flex-basis=&#34;323px&#34;
+	
+&gt; &lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-2.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;1187&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-2_hua8610689b8034783790da311e5943f06_166583_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-2_hua8610689b8034783790da311e5943f06_166583_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;건물이 들어선 모습&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;134&#34;
+		data-flex-basis=&#34;323px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-3.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;1187&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-3_hua8610689b8034783790da311e5943f06_176491_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-3_hua8610689b8034783790da311e5943f06_176491_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;가게가 늘어난 모습&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;134&#34;
+		data-flex-basis=&#34;323px&#34;
+	
+&gt; &lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-4.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;1187&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-4_hua8610689b8034783790da311e5943f06_232718_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-4_hua8610689b8034783790da311e5943f06_232718_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;꽃과 나무로 꾸민 모습&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;134&#34;
+		data-flex-basis=&#34;323px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h1 id=&#34;만들어본-것과-남은-고민&#34;&gt;만들어본 것과 남은 고민&lt;/h1&gt;
+&lt;p&gt;프로토타입에서는 동네 지도와 이웃 간 거래, 즉시 매도, 공모주 입찰을 구현했습니다. 실제 서비스가 되려면 풀어야 할 문제도 정리했습니다. 가게가 문을 닫으면 주식은 어떻게 할지, 주가가 지나치게 오르거나 한 사람이 너무 많이 가지면 어떻게 막을지 같은 것들입니다.&lt;/p&gt;
+&lt;p&gt;배달앱을 싸게 만드는 대신, 동네 가게를 응원할 이유를 만들어보려 한 아이디어였습니다.&lt;/p&gt;</description>
         </item>
         <item>
         <title>Untact Order system - SBA Hackathon</title>
@@ -46,9 +290,57 @@
         <pubDate>Sat, 29 Aug 2020 00:00:00 +0000</pubDate>
         
         <guid>https://www.juwanhan.com/blog/p/untact-order-system-sba-hackathon/</guid>
-        <description>&lt;img src="https://www.juwanhan.com/blog/p/untact-order-system-sba-hackathon/SBAHackathon.JPG" alt="Featured image of post Untact Order system - SBA Hackathon" /&gt;&lt;p&gt;Intro of this article&lt;/p&gt;
-&lt;h1 id=&#34;intro&#34;&gt;Intro&lt;/h1&gt;
-&lt;h1 id=&#34;snap-shot&#34;&gt;Snap-Shot&lt;/h1&gt;</description>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/untact-order-system-sba-hackathon/sign.jpg" alt="Featured image of post Untact Order system - SBA Hackathon" /&gt;&lt;p&gt;가게 간판을 카메라로 비추면 바로 주문으로 이어지는 비대면 주문 서비스입니다. 2020년 SBA Tech Hackathon에서 만들었습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;대회&lt;/td&gt;
+&lt;td&gt;2020 SBA Tech Hackathon&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀&lt;/td&gt;
+&lt;td&gt;Imperfect (팀원 3명, 멘토 1명)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;사용 기술&lt;/td&gt;
+&lt;td&gt;YOLO, 이미지 증강&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;검색도-귀찮을-때&#34;&gt;검색도 귀찮을 때&lt;/h1&gt;
+&lt;p&gt;2020년, 매장에서는 비대면 주문이 빠르게 늘었습니다. 하지만 손님에게는 여전히 번거로운 일이 많았습니다. 브랜드마다 앱을 새로 받아야 하고, 가게 이름을 검색하거나 QR코드를 찾아 찍어야 했습니다.&lt;/p&gt;
+&lt;p&gt;저희는 가게 앞이라면 누구나 이미 보고 있는 것에 주목했습니다. 바로 &lt;strong&gt;간판&lt;/strong&gt;입니다.&lt;/p&gt;
+&lt;h1 id=&#34;간판을-비추면&#34;&gt;간판을 비추면&lt;/h1&gt;
+&lt;ol&gt;
+&lt;li&gt;스마트폰 카메라로 간판을 비춥니다.&lt;/li&gt;
+&lt;li&gt;인공지능이 어느 브랜드인지 알아봅니다.&lt;/li&gt;
+&lt;li&gt;GPS 위치를 더해 어느 매장인지 정합니다.&lt;/li&gt;
+&lt;li&gt;그 매장의 주문 페이지로 연결합니다.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;간판 인식에는 물체를 한 번에 찾아내 실시간 처리에 유리한 YOLO를 썼습니다. 가게마다 사진을 많이 모으기는 어려우니, 10장 정도의 사진을 여러 형태로 변형해 학습 데이터를 늘리는 방법을 택했습니다. 학습에는 직접 찍은 빵집 간판 사진을 썼습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/untact-order-system-sba-hackathon/sign.jpg&#34;
+	width=&#34;960&#34;
+	height=&#34;721&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/untact-order-system-sba-hackathon/sign_hubc3e916744f88ef11d4172a320b00127_148524_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/untact-order-system-sba-hackathon/sign_hubc3e916744f88ef11d4172a320b00127_148524_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;간판 인식에 쓰려고 직접 찍은 사진&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;133&#34;
+		data-flex-basis=&#34;319px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h1 id=&#34;다음으로-그린-것&#34;&gt;다음으로 그린 것&lt;/h1&gt;
+&lt;p&gt;발표에서는 간판 인식을 이용한 주문 흐름을 소개하고, 길 안내와 AR 글래스로 넓혀가는 계획도 함께 제안했습니다. 검색창에 글자를 넣는 대신 눈앞의 것을 그대로 보여주는 검색이 얼마나 편할지 생각해본 프로젝트였습니다.&lt;/p&gt;</description>
         </item>
         <item>
         <title>Let&#39;s color the clouds - POSTECH Library Union LAON Idea Hackathon</title>
@@ -56,24 +348,77 @@
         <pubDate>Fri, 29 May 2020 00:00:00 +0000</pubDate>
         
         <guid>https://www.juwanhan.com/blog/p/lets-color-the-clouds-postech-library-union-laon-idea-hackathon/</guid>
-        <description>&lt;img src="https://www.juwanhan.com/blog/p/lets-color-the-clouds-postech-library-union-laon-idea-hackathon/skycoloring.JPG" alt="Featured image of post Let&#39;s color the clouds - POSTECH Library Union LAON Idea Hackathon" /&gt;&lt;p&gt;Intro of this article&lt;/p&gt;
-&lt;h1 id=&#34;intro&#34;&gt;Intro&lt;/h1&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/lets-color-the-clouds-postech-library-union-laon-idea-hackathon/profile_skycoloring.JPG&#34;
-	width=&#34;1216&#34;
-	height=&#34;756&#34;
-	srcset=&#34;https://www.juwanhan.com/blog/blog/p/lets-color-the-clouds-postech-library-union-laon-idea-hackathon/profile_skycoloring_hu703fb9dff318081c89de1de4167dd036_66228_480x0_resize_q75_box.JPG 480w, https://www.juwanhan.com/blog/blog/p/lets-color-the-clouds-postech-library-union-laon-idea-hackathon/profile_skycoloring_hu703fb9dff318081c89de1de4167dd036_66228_1024x0_resize_q75_box.JPG 1024w&#34;
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/lets-color-the-clouds-postech-library-union-laon-idea-hackathon/skycoloring.JPG" alt="Featured image of post Let&#39;s color the clouds - POSTECH Library Union LAON Idea Hackathon" /&gt;&lt;p&gt;도서관 천장에 떠 있는 구름 모양 작품에 빛을 비춰, 시간과 날씨를 알려주는 스크린으로 바꾸자는 아이디어입니다. 2020년 스마트 도서관 아이디어톤 &amp;ldquo;구해줘! 도서관&amp;quot;에서 3위를 했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;대회&lt;/td&gt;
+&lt;td&gt;스마트 도서관 아이디어톤 &amp;ldquo;구해줘! 도서관&amp;rdquo;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;주관기관&lt;/td&gt;
+&lt;td&gt;POSTECH 박태준학술정보관&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;결과&lt;/td&gt;
+&lt;td&gt;3위 (팀 FIAT LUX)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;상금&lt;/td&gt;
+&lt;td&gt;상품&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;대회 규모&lt;/td&gt;
+&lt;td&gt;본선 6팀&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;아무도-모르는-구름&#34;&gt;아무도 모르는 구름&lt;/h1&gt;
+&lt;p&gt;포스텍 박태준학술정보관은 가운데가 뻥 뚫려 있어 모든 층이 같은 공간을 바라봅니다. 그 천장에는 〈Air〉라는 설치미술 작품이 걸려 있습니다. 하지만 도서관과 색이 비슷해, 있는 줄도 모르는 사람이 많았습니다.&lt;/p&gt;
+&lt;p&gt;저희 팀 FIAT LUX(라틴어로 &amp;ldquo;빛이 있으라&amp;rdquo;)에게는 이 작품이 무엇이든 그릴 수 있는 하얀 도화지로 보였습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/lets-color-the-clouds-postech-library-union-laon-idea-hackathon/air-colored.jpg&#34;
+	width=&#34;482&#34;
+	height=&#34;482&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/lets-color-the-clouds-postech-library-union-laon-idea-hackathon/air-colored_hu32bb6fc238087b17215890f886706232_80623_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/lets-color-the-clouds-postech-library-union-laon-idea-hackathon/air-colored_hu32bb6fc238087b17215890f886706232_80623_1024x0_resize_q75_box.jpg 1024w&#34;
 	loading=&#34;lazy&#34;
 	
-		alt=&#34;The first Page of Presentation, POSTECH Library Union LAON Idea Hackathon Team FIAT LUX&#34;
+		alt=&#34;〈Air〉에 색을 입힌 예시&#34;
 	
 	
 		class=&#34;gallery-image&#34; 
-		data-flex-grow=&#34;160&#34;
-		data-flex-basis=&#34;386px&#34;
+		data-flex-grow=&#34;100&#34;
+		data-flex-basis=&#34;240px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;h1 id=&#34;rules&#34;&gt;Rules&lt;/h1&gt;
-&lt;h1 id=&#34;conclusion&#34;&gt;Conclusion&lt;/h1&gt;</description>
+&lt;h1 id=&#34;구름이-알려주는-시간&#34;&gt;구름이 알려주는 시간&lt;/h1&gt;
+&lt;p&gt;도서관에서 휴대폰을 꺼두면 시간과 날씨를 알기 어렵습니다. 그래서 입체물에 영상을 비추는 프로젝션 매핑으로 이 정보를 〈Air〉에 띄우기로 했습니다.&lt;/p&gt;
+&lt;p&gt;숫자를 비추는 대신 색을 썼습니다. 시계의 열두 방향에 무지개 순서로 색을 정해두면, 세 개의 구름 색만으로 시, 분, 미세먼지를 읽을 수 있습니다. 멀리 있는 층에서도 &amp;ldquo;9시 35분, 미세먼지 나쁨&amp;quot;을 알 수 있는 셈입니다.&lt;/p&gt;
+&lt;h1 id=&#34;정말-비출-수-있을까&#34;&gt;정말 비출 수 있을까&lt;/h1&gt;
+&lt;p&gt;아이디어에서 끝내지 않으려고 설치 방법까지 설계했습니다. 공개된 사진들을 모아 도서관과 〈Air〉의 크기와 위치를 추정하고, 3D 모델링 도구인 라이노로 옮겼습니다.&lt;/p&gt;
+&lt;p&gt;프로젝터는 각 층 바닥에 두고, 구름 하나에 두 대씩 비추도록 했습니다. 한 구름을 향한 빛이 다른 구름에 닿지 않도록 방향을 45도 이상 엇갈리게 놓았습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/lets-color-the-clouds-postech-library-union-laon-idea-hackathon/projectors.gif&#34;
+	width=&#34;600&#34;
+	height=&#34;279&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/lets-color-the-clouds-postech-library-union-laon-idea-hackathon/projectors_huad83b84179d837c0930a51655d7c56d3_2448968_480x0_resize_box.gif 480w, https://www.juwanhan.com/blog/blog/p/lets-color-the-clouds-postech-library-union-laon-idea-hackathon/projectors_huad83b84179d837c0930a51655d7c56d3_2448968_1024x0_resize_box.gif 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;구름마다 두 대씩 배치한 프로젝터 설계&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;215&#34;
+		data-flex-basis=&#34;516px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h1 id=&#34;결과&#34;&gt;결과&lt;/h1&gt;
+&lt;p&gt;본선 6팀 가운데 3위를 했습니다. 시간과 날씨 말고도 학교 로고, 숲, 하늘을 비추거나 포카전 점수를 중계하는 방법도 함께 제안했습니다. 늘 그 자리에 있었지만 아무도 보지 않던 것을 다시 보게 만드는 작업이었습니다.&lt;/p&gt;</description>
         </item>
         <item>
         <title>What should I eat today? - CSED201 OOP</title>
@@ -81,9 +426,80 @@
         <pubDate>Sun, 17 Nov 2019 00:00:00 +0000</pubDate>
         
         <guid>https://www.juwanhan.com/blog/p/what-should-i-eat-today-csed201-oop/</guid>
-        <description>&lt;img src="https://www.juwanhan.com/blog/p/what-should-i-eat-today-csed201-oop/WhatDoYouEat.JPG" alt="Featured image of post What should I eat today? - CSED201 OOP" /&gt;&lt;p&gt;Intro of this article&lt;/p&gt;
-&lt;h1 id=&#34;intro&#34;&gt;Intro&lt;/h1&gt;
-&lt;h1 id=&#34;snap-shot&#34;&gt;Snap-Shot&lt;/h1&gt;</description>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/what-should-i-eat-today-csed201-oop/cover.jpg" alt="Featured image of post What should I eat today? - CSED201 OOP" /&gt;&lt;p&gt;몇 가지 질문에 답하면 오늘 먹을 메뉴와 학교 주변 식당을 추천해주는 웹 서비스입니다. 2019년 객체지향프로그래밍 수업의 팀 프로젝트로 만들었습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;과목&lt;/td&gt;
+&lt;td&gt;CSED201 객체지향프로그래밍 (2019년 2학기)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀원 수&lt;/td&gt;
+&lt;td&gt;5명&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;맡은 일&lt;/td&gt;
+&lt;td&gt;음식 속성 예측 (Word2Vec)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;사용 기술&lt;/td&gt;
+&lt;td&gt;Python, Node.js, MongoDB, Gensim, KoNLPy&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;챗봇에서-메뉴-추천으로&#34;&gt;챗봇에서 메뉴 추천으로&lt;/h1&gt;
+&lt;p&gt;처음 정한 주제는 학교 정보를 알려주는 챗봇 &amp;ldquo;포닉스봇&amp;quot;이었습니다. 하지만 다루는 범위가 너무 넓으면 이도 저도 안 될 수 있다는 교수님의 조언을 듣고 주제를 좁혔습니다. 그렇게 고른 것이 매일 찾아오는 고민, &lt;strong&gt;&amp;ldquo;오늘 뭐 먹지?&amp;quot;&lt;/strong&gt; 였습니다.&lt;/p&gt;
+&lt;h1 id=&#34;음식을-32개의-예아니오로&#34;&gt;음식을 32개의 예/아니오로&lt;/h1&gt;
+&lt;p&gt;음식마다 한식인지, 고기가 들어가는지, 국물이 있는지 같은 특징을 0과 1로 적어 32자리 코드로 만들었습니다. 사용자의 답도 같은 형태로 바꾼 뒤, 가장 비슷한 음식 5개를 찾습니다. 마지막으로 지금의 날씨, 계절, 시간대에 어울리는 순서로 보여줍니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/what-should-i-eat-today-csed201-oop/flowchart.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;821&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/what-should-i-eat-today-csed201-oop/flowchart_hu59b74f31f41a25c3019fc2afa2e96511_119674_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/what-should-i-eat-today-csed201-oop/flowchart_hu59b74f31f41a25c3019fc2afa2e96511_119674_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;질문에 따라 음식의 특징을 좁혀가는 흐름도&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;194&#34;
+		data-flex-basis=&#34;467px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h1 id=&#34;음식-이름만-보고-특징-맞히기&#34;&gt;음식 이름만 보고 특징 맞히기&lt;/h1&gt;
+&lt;p&gt;문제는 데이터였습니다. 새 음식을 넣을 때마다 사람이 32개 특징을 채워야 했습니다. 저는 이름만 넣으면 특징을 예측하는 부분을 맡았습니다. 단어의 의미를 숫자로 바꾸는 Word2Vec으로 음식 이름과 특징 단어가 얼마나 가까운지 비교하는 방식입니다.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;학습 데이터&lt;/th&gt;
+&lt;th&gt;예측 정답률&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;직접 만든 음식 데이터 약 100개&lt;/td&gt;
+&lt;td&gt;약 38%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;한국어 위키백과&lt;/td&gt;
+&lt;td&gt;약 63%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;위키백과로 바꾸자 정답률이 크게 올랐습니다. 그래도 예측 결과를 새 데이터로 쓰기에는 부족해, 자동으로 데이터를 늘리는 목표는 이루지 못했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;배운-것&#34;&gt;배운 것&lt;/h1&gt;
+&lt;p&gt;이 수업 전까지는 계획 없이 바로 코드를 쓰는 편이었습니다. 다섯 명의 코드가 함께 돌아가야 하는 이 프로젝트에서는 설계에만 한 달 가까이 썼습니다. 덕분에 중간에 길을 잃지 않았고, 컴퓨터보다 종이를 더 많이 쓰는 개발도 있다는 것을 배웠습니다.&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;코드: &lt;a class=&#34;link&#34; href=&#34;https://github.com/juwoan0601/2019_OOP&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;juwoan0601/2019_OOP&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
         </item>
         
     </channel>

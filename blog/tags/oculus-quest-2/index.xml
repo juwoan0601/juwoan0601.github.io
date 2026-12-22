@@ -12,9 +12,70 @@
         <pubDate>Sun, 30 May 2021 00:00:00 +0000</pubDate>
         
         <guid>https://www.juwanhan.com/blog/p/meta-verse-for-engineer-meta-smith/</guid>
-        <description>&lt;img src="https://www.juwanhan.com/blog/p/meta-verse-for-engineer-meta-smith/metaSmith.JPG" alt="Featured image of post Meta-verse for Engineer - Meta-Smith" /&gt;&lt;p&gt;Intro of this article&lt;/p&gt;
-&lt;h1 id=&#34;intro&#34;&gt;Intro&lt;/h1&gt;
-&lt;h1 id=&#34;snap-shot&#34;&gt;Snap-Shot&lt;/h1&gt;</description>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/meta-verse-for-engineer-meta-smith/metaSmith.JPG" alt="Featured image of post Meta-verse for Engineer - Meta-Smith" /&gt;&lt;p&gt;다칠 걱정 없이 납땜과 가공을 연습할 수 있는 VR 공작소를 상상하고, 그 첫 단계를 직접 만들어본 프로젝트입니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;시작&lt;/td&gt;
+&lt;td&gt;2021 POSTECH AR/VR 콘텐츠 아이디어 공모전 (개인 참가)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;개발&lt;/td&gt;
+&lt;td&gt;2021년 여름, 학부생 10명&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;사용 기술&lt;/td&gt;
+&lt;td&gt;Unity, Oculus Quest 2, Arduino, 휨 센서&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;배운-것을-만들어볼-곳&#34;&gt;배운 것을 만들어볼 곳&lt;/h1&gt;
+&lt;p&gt;기계공학과에서 공부하며 아쉬운 점이 하나 있었습니다. 이론은 많이 배우는데, &lt;strong&gt;그 이론으로 직접 무언가를 만들어볼 기회가 적다&lt;/strong&gt;는 것이었습니다.&lt;/p&gt;
+&lt;p&gt;이유 중 하나는 위험입니다. 납땜인두는 300도가 넘고, 선반은 날카로운 날이 돌아갑니다. 그래서 숙련된 지도자와 안전 설비가 필요하고, 마음껏 연습하기 어렵습니다.&lt;/p&gt;
+&lt;p&gt;의료계에서는 이미 VR로 수술을 연습하고 있었습니다. 공학 실습도 그렇게 할 수 있겠다는 생각으로 디지털 대장간 META-SMITH를 기획해 공모전에 냈습니다.&lt;/p&gt;
+&lt;h1 id=&#34;아이디어에서-개발로&#34;&gt;아이디어에서 개발로&lt;/h1&gt;
+&lt;p&gt;공모전이 끝난 뒤, 교내 로봇 동아리와 이어진 회사 파워온의 지원을 받아 실제 개발에 나섰습니다. 신입생을 중심으로 팀을 꾸렸고, 매주 화요일 밤 화상회의로 진행 상황을 나눴습니다.&lt;/p&gt;
+&lt;p&gt;첫 목표는 전자회로 실습에 쓰는 브레드보드를 VR로 옮기는 것이었습니다. 공을 굴리는 기초 예제부터 시작해, Oculus Quest 2에서 실행되는 앱을 만드는 단계까지 나아갔습니다.&lt;/p&gt;
+&lt;h1 id=&#34;손가락을-읽는-장갑&#34;&gt;손가락을 읽는 장갑&lt;/h1&gt;
+&lt;p&gt;실습에서는 손의 움직임이 중요합니다. 그래서 컨트롤러 대신 쓸 장갑, Wired Glove도 만들었습니다. 손가락마다 휨 센서를 붙여 굽혔는지뿐 아니라 얼마나 굽혔는지도 알 수 있습니다.&lt;/p&gt;
+&lt;p&gt;USB로 컴퓨터에 연결하면 손가락 움직임이 키보드 입력으로 바뀝니다. 시험은 게임으로 했습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/meta-verse-for-engineer-meta-smith/glove-game.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;900&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/meta-verse-for-engineer-meta-smith/glove-game_hufdee47b42f6cbd2f2c881278f026f5f1_280081_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/meta-verse-for-engineer-meta-smith/glove-game_hufdee47b42f6cbd2f2c881278f026f5f1_280081_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;Wired Glove로 게임을 조작하는 모습&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;177&#34;
+		data-flex-basis=&#34;426px&#34;
+	
+&gt; &lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/meta-verse-for-engineer-meta-smith/glove-hand.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;900&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/meta-verse-for-engineer-meta-smith/glove-hand_hu71ea07c52a8d7cae156d9a38a773d91a_313897_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/meta-verse-for-engineer-meta-smith/glove-hand_hu71ea07c52a8d7cae156d9a38a773d91a_313897_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;손가락마다 휨 센서를 붙인 장갑&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;177&#34;
+		data-flex-basis=&#34;426px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h1 id=&#34;어디까지-왔나&#34;&gt;어디까지 왔나&lt;/h1&gt;
+&lt;p&gt;한 달 남짓한 기간에 컨트롤러로 조작하는 VR 앱과 가상 실험실 공간, 손가락을 읽는 장갑까지 만들었습니다. 하지만 목표였던 VR 브레드보드는 완성하지 못했습니다. 장갑도 센서가 비싸고, 손목의 움직임은 아직 읽지 못했습니다.&lt;/p&gt;
+&lt;p&gt;처음 그린 대장간에는 미치지 못했지만, 종이 위의 아이디어를 손에 낄 수 있는 물건으로 바꿔본 경험이었습니다.&lt;/p&gt;</description>
         </item>
         
     </channel>

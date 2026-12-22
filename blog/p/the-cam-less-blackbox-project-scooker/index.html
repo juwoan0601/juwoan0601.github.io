@@ -269,7 +269,7 @@
 
 
                 <time class="article-time--reading">
-                    1 minute read
+                    2 minute read
                 </time>
             </div>
         
@@ -284,10 +284,240 @@
     <section class="article-content">
     
     
-    <p>Intro of this article</p>
-<h1 id="intro">Intro</h1>
-<h1 id="rules">Rules</h1>
-<h1 id="conclusion">Conclusion</h1>
+    <p>카메라 없이 움직임만으로 주행 상황을 기록하는, 배달 라이더용 소형 블랙박스를 만든 프로젝트입니다. 2020년 학부생 연구프로그램(UGRP)으로 연구하면서 여러 창업 경진대회에도 나갔습니다.</p>
+<h1 id="한눈에-보기">한눈에 보기</h1>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>팀원 수</td>
+<td>5명 (2020 UGRP 기준)</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>상</th>
+<th>주관기관</th>
+<th>상금</th>
+<th>대회 규모</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2020 UGRP 최우수상</td>
+<td>POSTECH 교육혁신센터</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>제10회 과매기 창업원정대 최우수상</td>
+<td>POSTECH 학생창업팀</td>
+<td>300만원</td>
+<td>4개 팀 수상</td>
+</tr>
+<tr>
+<td>2020 X-IST 공동창업경진대회 장려상</td>
+<td>KAIST·GIST·DGIST·UNIST·POSTECH</td>
+<td>100만원</td>
+<td>본선 10팀</td>
+</tr>
+<tr>
+<td>2021 이노폴리스캠퍼스 창업역량강화교육 우수상</td>
+<td>POSTECH 학생창업팀</td>
+<td>50만원</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h1 id="왜-만들었나">왜 만들었나</h1>
+<p>2020년, 코로나19로 배달이 급격히 늘면서 이륜차 사고도 함께 늘었습니다. 문제를 들여다보니 서로 맞물려 있었습니다.</p>
+<ul>
+<li>라이더는 배달 건수가 곧 수입이라 무리하게 운행하기 쉽습니다.</li>
+<li>유상운송용 이륜차 보험료가 너무 비싸 가입하지 못하는 라이더가 많습니다.</li>
+<li>보험사는 안전하게 탔는지 판단할 객관적인 자료가 없어 보험료를 낮추기 어렵습니다.</li>
+</ul>
+<p><strong>운행 기록이 쌓이면 이 고리를 끊을 수 있지 않을까?</strong> 이 질문에서 SCOOKER가 시작됐습니다.</p>
+<h1 id="카메라를-뺀-이유">카메라를 뺀 이유</h1>
+<p>영상은 용량이 크고 전력도 많이 씁니다. 저희는 대신 가속도, 각속도, 지자기를 재는 9축 센서를 골랐습니다. 보고서 기준으로 HD 영상이 분당 약 100Mb를 쓸 때, 이 방식은 분당 60Kb면 충분했습니다. 그만큼 기기를 작고 가볍게 만들어 헬멧에도 붙일 수 있습니다.</p>
+<h1 id="브레드보드에서-전용-기판까지">브레드보드에서 전용 기판까지</h1>
+<p>처음에는 충격 센서(SW-420, SW-18010)를 써봤습니다. 하지만 값이 불안정하고 도로 상태에 따라 오작동이 잦아, 9축 센서 MPU9250으로 바꿨습니다.</p>
+<p><img src="/blog/p/the-cam-less-blackbox-project-scooker/breadboard.jpg"
+	width="1439"
+	height="1108"
+	srcset="/blog/p/the-cam-less-blackbox-project-scooker/breadboard_hu4f3d222634cdb999ced827a0bb8b1d1a_337001_480x0_resize_q75_box.jpg 480w, /blog/p/the-cam-less-blackbox-project-scooker/breadboard_hu4f3d222634cdb999ced827a0bb8b1d1a_337001_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="브레드보드에 꾸민 초기 회로"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="129"
+		data-flex-basis="311px"
+	
+></p>
+<p>이후 GPS와 블루투스 모듈을 더하고 전용 기판(PCB)을 만들어, 배터리를 포함해 100g 정도로 줄였습니다.</p>
+<p><img src="/blog/p/the-cam-less-blackbox-project-scooker/board-proto.jpg"
+	width="1600"
+	height="1600"
+	srcset="/blog/p/the-cam-less-blackbox-project-scooker/board-proto_hubeeaf5afe28bfa7f5798b1d0208d0e05_369503_480x0_resize_q75_box.jpg 480w, /blog/p/the-cam-less-blackbox-project-scooker/board-proto_hubeeaf5afe28bfa7f5798b1d0208d0e05_369503_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="만능기판에 납땜한 버전"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="100"
+		data-flex-basis="240px"
+	
+> <img src="/blog/p/the-cam-less-blackbox-project-scooker/board-pcb.jpg"
+	width="1600"
+	height="1600"
+	srcset="/blog/p/the-cam-less-blackbox-project-scooker/board-pcb_huf4cb409ef049a5cce45bce81d9624167_388504_480x0_resize_q75_box.jpg 480w, /blog/p/the-cam-less-blackbox-project-scooker/board-pcb_huf4cb409ef049a5cce45bce81d9624167_388504_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="전용 기판으로 만든 버전"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="100"
+		data-flex-basis="240px"
+	
+></p>
+<h1 id="데이터가-흐르는-길">데이터가 흐르는 길</h1>
+<ol>
+<li>기기가 움직임을 측정해 블루투스로 스마트폰에 보냅니다.</li>
+<li>안드로이드 앱이 GPS 위치를 더해 서버로 올립니다.</li>
+<li>서버(Apache, MySQL)가 데이터를 저장하고, 웹페이지에서 그래프와 지도로 보여줍니다.</li>
+</ol>
+<p><img src="/blog/p/the-cam-less-blackbox-project-scooker/on-scooter.jpg"
+	width="1200"
+	height="1600"
+	srcset="/blog/p/the-cam-less-blackbox-project-scooker/on-scooter_hua9abae7f0e9096cb5b1e23920ea89860_266459_480x0_resize_q75_box.jpg 480w, /blog/p/the-cam-less-blackbox-project-scooker/on-scooter_hua9abae7f0e9096cb5b1e23920ea89860_266459_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="전동킥보드에 앱과 기기를 달아 시험하는 모습"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="75"
+		data-flex-basis="180px"
+	
+></p>
+<h1 id="직접-타면서-모은-데이터">직접 타면서 모은 데이터</h1>
+<p>전동킥보드에 기기를 달고 학교 주변의 차도, 인도, 경사로, 과속방지턱을 달리며 데이터를 모았습니다. 이 데이터로 여섯 가지를 구분하는 규칙을 만들었습니다. 운행 여부, 부착 위치, 도로 종류, 경사, 변속, 장애물입니다.</p>
+<p>예를 들어 인도는 블록 때문에 차도보다 울퉁불퉁합니다. 그래서 위아래 방향 가속도가 얼마나 들쭉날쭉한지를 보면 차도와 인도를 나눌 수 있습니다.</p>
+<p><img src="/blog/p/the-cam-less-blackbox-project-scooker/drive-data.jpg"
+	width="1424"
+	height="587"
+	srcset="/blog/p/the-cam-less-blackbox-project-scooker/drive-data_hu80fe4161d4504efea866a75f4cf02422_81282_480x0_resize_q75_box.jpg 480w, /blog/p/the-cam-less-blackbox-project-scooker/drive-data_hu80fe4161d4504efea866a75f4cf02422_81282_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="2020년 9월 30일 경사로 주행 기록"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="242"
+		data-flex-basis="582px"
+	
+></p>
+<h1 id="결과와-한계">결과와 한계</h1>
+<p>117개 구간으로 확인한 정확도입니다.</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th>정확도</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>부착 위치</td>
+<td>97.4%</td>
+</tr>
+<tr>
+<td>운행 여부</td>
+<td>92.3%</td>
+</tr>
+<tr>
+<td>가속·감속</td>
+<td>83.8%</td>
+</tr>
+<tr>
+<td>차도·인도</td>
+<td>66.7%</td>
+</tr>
+<tr>
+<td>턱</td>
+<td>65.0%</td>
+</tr>
+<tr>
+<td>과속방지턱</td>
+<td>59.8%</td>
+</tr>
+</tbody>
+</table></div>
+<p>숫자가 높은 항목도 그대로 믿기는 어렵습니다. 시험 데이터 대부분이 킥보드에 부착해 달리는 상태였기 때문입니다. 오르막은 대부분 평지로 잘못 판단했습니다. 더 다양한 이동수단과 상황에서 데이터를 모으는 것이 다음 과제로 남았습니다.</p>
+<p>이 연구는 이후 논문으로도 정리했습니다. 논문과 코드는 아래 링크에 있습니다.</p>
+<h1 id="상장">상장</h1>
+<p><img src="/blog/p/the-cam-less-blackbox-project-scooker/award-ugrp2020.jpg"
+	width="1400"
+	height="1980"
+	srcset="/blog/p/the-cam-less-blackbox-project-scooker/award-ugrp2020_hu0dd8d25e012057e6fbde980e47479a4e_178117_480x0_resize_q75_box.jpg 480w, /blog/p/the-cam-less-blackbox-project-scooker/award-ugrp2020_hu0dd8d25e012057e6fbde980e47479a4e_178117_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="2020 UGRP 최우수상"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="70"
+		data-flex-basis="169px"
+	
+> <img src="/blog/p/the-cam-less-blackbox-project-scooker/award-xist.jpg"
+	width="990"
+	height="1400"
+	srcset="/blog/p/the-cam-less-blackbox-project-scooker/award-xist_hu25df75e04cd966a79bb9eeae30016f92_104327_480x0_resize_q75_box.jpg 480w, /blog/p/the-cam-less-blackbox-project-scooker/award-xist_hu25df75e04cd966a79bb9eeae30016f92_104327_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="2020 X-IST 공동창업경진대회 장려상"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="70"
+		data-flex-basis="169px"
+	
+> <img src="/blog/p/the-cam-less-blackbox-project-scooker/award-innopolis.jpg"
+	width="1400"
+	height="695"
+	srcset="/blog/p/the-cam-less-blackbox-project-scooker/award-innopolis_hub9d5b05fa644e918bfd4145e577f75ce_112716_480x0_resize_q75_box.jpg 480w, /blog/p/the-cam-less-blackbox-project-scooker/award-innopolis_hub9d5b05fa644e918bfd4145e577f75ce_112716_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="2021 이노폴리스캠퍼스 창업역량강화교육 우수상"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="201"
+		data-flex-basis="483px"
+	
+></p>
+<h1 id="관련-링크">관련 링크</h1>
+<ul>
+<li>코드: <a class="link" href="https://github.com/juwoan0601/SCOOKER"  target="_blank" rel="noopener"
+    >juwoan0601/SCOOKER</a></li>
+<li>논문: <a class="link" href="https://koreascience.or.kr/article/JAKO202209537242847.page"  target="_blank" rel="noopener"
+    >Development of Smart driving monitoring device for Personal Mobility through Confusion Matrix verification</a> (한국컴퓨터정보학회논문지, 2022)</li>
+<li>대회: <a class="link" href="https://event-us.kr/XISTstartupscompetition/event/26283"  target="_blank" rel="noopener"
+    >2020 X-IST 공동창업경진대회 안내</a>, <a class="link" href="https://startup.kaist.ac.kr/boards/view/board_review_en/971"  target="_blank" rel="noopener"
+    >KAIST 창업원 후기</a></li>
+<li>학교: <a class="link" href="https://postech.ac.kr/eng/student-life/undergraduate_research_program.do"  target="_blank" rel="noopener"
+    >POSTECH 학부생 연구프로그램(UGRP) 소개</a></li>
+</ul>
 </section>
 
 
@@ -380,13 +610,13 @@
         
         
             <div class="article-image">
-                <img src="/blog/p/untact-order-system-sba-hackathon/SBAHackathon.4b0079728a079e6cf70c9a1908005d45_hu703fb9dff318081c89de1de4167dd036_72473_250x150_fill_q75_box_smart1.JPG" 
+                <img src="/blog/p/untact-order-system-sba-hackathon/sign.6ff7052b1f7e29df7b5ced4bd775ce39_hubc3e916744f88ef11d4172a320b00127_148524_250x150_fill_q75_box_smart1.jpg" 
                         width="250" 
                         height="150" 
                         loading="lazy"
                         alt="Featured image of post Untact Order system - SBA Hackathon"
                         
-                        data-hash="md5-SwB5cooHnmz3DJoZCABdRQ==">
+                        data-hash="md5-b/cFKx9&#43;Kd97XO1L13XOOQ==">
                 
             </div>
         

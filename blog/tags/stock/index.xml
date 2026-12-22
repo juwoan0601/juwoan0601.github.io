@@ -12,9 +12,105 @@
         <pubDate>Mon, 01 Feb 2021 00:00:00 +0000</pubDate>
         
         <guid>https://www.juwanhan.com/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/</guid>
-        <description>&lt;img src="https://www.juwanhan.com/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/restaurantCO.JPG" alt="Featured image of post What if I could be the owner of a good restaurant? - Famous restaurants, Inc." /&gt;&lt;p&gt;Intro of this article&lt;/p&gt;
-&lt;h1 id=&#34;intro&#34;&gt;Intro&lt;/h1&gt;
-&lt;h1 id=&#34;snap-shot&#34;&gt;Snap-Shot&lt;/h1&gt;</description>
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/restaurantCO.JPG" alt="Featured image of post What if I could be the owner of a good restaurant? - Famous restaurants, Inc." /&gt;&lt;p&gt;좋아하는 동네 음식점의 주주가 되어보는 공공 배달앱 아이디어입니다. 2021년 초 제1회 연세대-포스텍 아이디어톤에서 네 명이 함께 만들었습니다.&lt;/p&gt;
+&lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;대회&lt;/td&gt;
+&lt;td&gt;제1회 YONSEI-POSTECH IDEATHON (코로나 일상에서의 사회문제 해결)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀&lt;/td&gt;
+&lt;td&gt;맛집주식회사&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;팀원 수&lt;/td&gt;
+&lt;td&gt;4명 (연세대, 포스텍)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;결과물&lt;/td&gt;
+&lt;td&gt;활동보고서, 웹앱 프로토타입&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h1 id=&#34;수수료가-낮은데-왜-안-쓸까&#34;&gt;수수료가 낮은데 왜 안 쓸까&lt;/h1&gt;
+&lt;p&gt;코로나19로 매장 손님이 줄자 음식점은 배달에 기댔습니다. 하지만 배달앱을 쓰면 매출의 20%가량이 수수료로 나갔습니다. 지자체가 수수료 1~2%의 공공 배달앱을 내놓았지만, 이용자를 모으는 데 어려움을 겪었습니다. 소비자에게는 굳이 옮겨갈 이유가 없었기 때문입니다.&lt;/p&gt;
+&lt;p&gt;그래서 할인 경쟁 대신 &lt;strong&gt;다른 앱에는 없는 재미&lt;/strong&gt;를 주기로 했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;단골에서-주주로&#34;&gt;단골에서 주주로&lt;/h1&gt;
+&lt;p&gt;마침 주식 투자가 큰 관심을 모으던 때였습니다. 저희는 동네 음식점에 투자하는 배달앱을 떠올렸습니다.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;음식을 주문하면 받는 QR코드로 그 가게의 첫 주식을 얻습니다.&lt;/li&gt;
+&lt;li&gt;점심, 저녁, 야식 시간에 장이 열리고 이웃과 주식을 사고팝니다.&lt;/li&gt;
+&lt;li&gt;지분이 많을수록 매달 더 좋은 할인 쿠폰을 받습니다.&lt;/li&gt;
+&lt;li&gt;새 가게가 들어오면 공모주를 모집합니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;내가 주주인 가게라면 한 번 더 주문하고, 주변에도 알리고 싶어질 것입니다. 앱은 광고와 거래 수수료 등으로 운영하고, 음식점 수수료는 0%로 두는 구조를 제안했습니다.&lt;/p&gt;
+&lt;h1 id=&#34;함께-자라는-동네&#34;&gt;함께 자라는 동네&lt;/h1&gt;
+&lt;p&gt;앱은 두 가지 모드로 나뉩니다. 라이트 모드에서는 음식을 주문하고 동네 지도를 꾸미며, 다크 모드에서는 주식을 거래합니다. 동네 가게가 잘될수록 지도 속 동네도 함께 자랍니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-1.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;1187&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-1_hu0820cef000e3f27c2d05cca0c0bb2c1b_126902_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-1_hu0820cef000e3f27c2d05cca0c0bb2c1b_126902_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;빈 땅에서 시작한 동네 지도&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;134&#34;
+		data-flex-basis=&#34;323px&#34;
+	
+&gt; &lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-2.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;1187&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-2_hua8610689b8034783790da311e5943f06_166583_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-2_hua8610689b8034783790da311e5943f06_166583_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;건물이 들어선 모습&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;134&#34;
+		data-flex-basis=&#34;323px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-3.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;1187&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-3_hua8610689b8034783790da311e5943f06_176491_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-3_hua8610689b8034783790da311e5943f06_176491_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;가게가 늘어난 모습&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;134&#34;
+		data-flex-basis=&#34;323px&#34;
+	
+&gt; &lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-4.jpg&#34;
+	width=&#34;1600&#34;
+	height=&#34;1187&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-4_hua8610689b8034783790da311e5943f06_232718_480x0_resize_q75_box.jpg 480w, https://www.juwanhan.com/blog/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/map-4_hua8610689b8034783790da311e5943f06_232718_1024x0_resize_q75_box.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;꽃과 나무로 꾸민 모습&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;134&#34;
+		data-flex-basis=&#34;323px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h1 id=&#34;만들어본-것과-남은-고민&#34;&gt;만들어본 것과 남은 고민&lt;/h1&gt;
+&lt;p&gt;프로토타입에서는 동네 지도와 이웃 간 거래, 즉시 매도, 공모주 입찰을 구현했습니다. 실제 서비스가 되려면 풀어야 할 문제도 정리했습니다. 가게가 문을 닫으면 주식은 어떻게 할지, 주가가 지나치게 오르거나 한 사람이 너무 많이 가지면 어떻게 막을지 같은 것들입니다.&lt;/p&gt;
+&lt;p&gt;배달앱을 싸게 만드는 대신, 동네 가게를 응원할 이유를 만들어보려 한 아이디어였습니다.&lt;/p&gt;</description>
         </item>
         
     </channel>

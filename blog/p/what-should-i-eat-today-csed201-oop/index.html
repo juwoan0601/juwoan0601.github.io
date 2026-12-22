@@ -10,10 +10,10 @@
 <meta property='og:description' content='I&#39;ll help you decide on your menu.'>
 <meta property='og:url' content='https://www.juwanhan.com/blog/p/what-should-i-eat-today-csed201-oop/'>
 <meta property='og:site_name' content='Juwan Han'>
-<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='hackathon' /><meta property='article:tag' content='menu' /><meta property='article:published_time' content='2019-11-17T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2019-11-17T00:00:00&#43;00:00'/><meta property='og:image' content='https://www.juwanhan.com/blog/p/what-should-i-eat-today-csed201-oop/WhatDoYouEat.JPG' />
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='hackathon' /><meta property='article:tag' content='menu' /><meta property='article:published_time' content='2019-11-17T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2019-11-17T00:00:00&#43;00:00'/><meta property='og:image' content='https://www.juwanhan.com/blog/p/what-should-i-eat-today-csed201-oop/cover.jpg' />
 <meta name="twitter:title" content="What should I eat today? - CSED201 OOP">
 <meta name="twitter:description" content="I&#39;ll help you decide on your menu."><meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content='https://www.juwanhan.com/blog/p/what-should-i-eat-today-csed201-oop/WhatDoYouEat.JPG' />
+    <meta name="twitter:image" content='https://www.juwanhan.com/blog/p/what-should-i-eat-today-csed201-oop/cover.jpg' />
     <link rel="shortcut icon" href="images/favicon.ico" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 
@@ -200,10 +200,10 @@
     <header class="article-header">
         <div class="article-image">
             <a href="/blog/p/what-should-i-eat-today-csed201-oop/">
-                <img src="/blog/p/what-should-i-eat-today-csed201-oop/WhatDoYouEat_hu703fb9dff318081c89de1de4167dd036_25982_800x0_resize_q75_box.JPG"
-                        srcset="/blog/p/what-should-i-eat-today-csed201-oop/WhatDoYouEat_hu703fb9dff318081c89de1de4167dd036_25982_800x0_resize_q75_box.JPG 800w, /blog/p/what-should-i-eat-today-csed201-oop/WhatDoYouEat_hu703fb9dff318081c89de1de4167dd036_25982_1600x0_resize_q75_box.JPG 1600w"
+                <img src="/blog/p/what-should-i-eat-today-csed201-oop/cover_hua361dbfee750e558ba22aa36b31c5faf_17971_800x0_resize_q75_box.jpg"
+                        srcset="/blog/p/what-should-i-eat-today-csed201-oop/cover_hua361dbfee750e558ba22aa36b31c5faf_17971_800x0_resize_q75_box.jpg 800w, /blog/p/what-should-i-eat-today-csed201-oop/cover_hua361dbfee750e558ba22aa36b31c5faf_17971_1600x0_resize_q75_box.jpg 1600w"
                         width="800" 
-                        height="561" 
+                        height="358" 
                         loading="lazy"
                         alt="Featured image of post What should I eat today? - CSED201 OOP" />
                 
@@ -265,7 +265,7 @@
 
 
                 <time class="article-time--reading">
-                    1 minute read
+                    2 minute read
                 </time>
             </div>
         
@@ -280,9 +280,80 @@
     <section class="article-content">
     
     
-    <p>Intro of this article</p>
-<h1 id="intro">Intro</h1>
-<h1 id="snap-shot">Snap-Shot</h1>
+    <p>몇 가지 질문에 답하면 오늘 먹을 메뉴와 학교 주변 식당을 추천해주는 웹 서비스입니다. 2019년 객체지향프로그래밍 수업의 팀 프로젝트로 만들었습니다.</p>
+<h1 id="한눈에-보기">한눈에 보기</h1>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>과목</td>
+<td>CSED201 객체지향프로그래밍 (2019년 2학기)</td>
+</tr>
+<tr>
+<td>팀원 수</td>
+<td>5명</td>
+</tr>
+<tr>
+<td>맡은 일</td>
+<td>음식 속성 예측 (Word2Vec)</td>
+</tr>
+<tr>
+<td>사용 기술</td>
+<td>Python, Node.js, MongoDB, Gensim, KoNLPy</td>
+</tr>
+</tbody>
+</table></div>
+<h1 id="챗봇에서-메뉴-추천으로">챗봇에서 메뉴 추천으로</h1>
+<p>처음 정한 주제는 학교 정보를 알려주는 챗봇 &ldquo;포닉스봇&quot;이었습니다. 하지만 다루는 범위가 너무 넓으면 이도 저도 안 될 수 있다는 교수님의 조언을 듣고 주제를 좁혔습니다. 그렇게 고른 것이 매일 찾아오는 고민, <strong>&ldquo;오늘 뭐 먹지?&quot;</strong> 였습니다.</p>
+<h1 id="음식을-32개의-예아니오로">음식을 32개의 예/아니오로</h1>
+<p>음식마다 한식인지, 고기가 들어가는지, 국물이 있는지 같은 특징을 0과 1로 적어 32자리 코드로 만들었습니다. 사용자의 답도 같은 형태로 바꾼 뒤, 가장 비슷한 음식 5개를 찾습니다. 마지막으로 지금의 날씨, 계절, 시간대에 어울리는 순서로 보여줍니다.</p>
+<p><img src="/blog/p/what-should-i-eat-today-csed201-oop/flowchart.jpg"
+	width="1600"
+	height="821"
+	srcset="/blog/p/what-should-i-eat-today-csed201-oop/flowchart_hu59b74f31f41a25c3019fc2afa2e96511_119674_480x0_resize_q75_box.jpg 480w, /blog/p/what-should-i-eat-today-csed201-oop/flowchart_hu59b74f31f41a25c3019fc2afa2e96511_119674_1024x0_resize_q75_box.jpg 1024w"
+	loading="lazy"
+	
+		alt="질문에 따라 음식의 특징을 좁혀가는 흐름도"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="194"
+		data-flex-basis="467px"
+	
+></p>
+<h1 id="음식-이름만-보고-특징-맞히기">음식 이름만 보고 특징 맞히기</h1>
+<p>문제는 데이터였습니다. 새 음식을 넣을 때마다 사람이 32개 특징을 채워야 했습니다. 저는 이름만 넣으면 특징을 예측하는 부분을 맡았습니다. 단어의 의미를 숫자로 바꾸는 Word2Vec으로 음식 이름과 특징 단어가 얼마나 가까운지 비교하는 방식입니다.</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>학습 데이터</th>
+<th>예측 정답률</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>직접 만든 음식 데이터 약 100개</td>
+<td>약 38%</td>
+</tr>
+<tr>
+<td>한국어 위키백과</td>
+<td>약 63%</td>
+</tr>
+</tbody>
+</table></div>
+<p>위키백과로 바꾸자 정답률이 크게 올랐습니다. 그래도 예측 결과를 새 데이터로 쓰기에는 부족해, 자동으로 데이터를 늘리는 목표는 이루지 못했습니다.</p>
+<h1 id="배운-것">배운 것</h1>
+<p>이 수업 전까지는 계획 없이 바로 코드를 쓰는 편이었습니다. 다섯 명의 코드가 함께 돌아가야 하는 이 프로젝트에서는 설계에만 한 달 가까이 썼습니다. 덕분에 중간에 길을 잃지 않았고, 컴퓨터보다 종이를 더 많이 쓰는 개발도 있다는 것을 배웠습니다.</p>
+<h1 id="관련-링크">관련 링크</h1>
+<ul>
+<li>코드: <a class="link" href="https://github.com/juwoan0601/2019_OOP"  target="_blank" rel="noopener"
+    >juwoan0601/2019_OOP</a></li>
+</ul>
 </section>
 
 
@@ -425,13 +496,13 @@
         
         
             <div class="article-image">
-                <img src="/blog/p/coc-campus-metaverse-campus-contest/coccampus.f92bd86c4a590e28d054a70519abd68d_hu703fb9dff318081c89de1de4167dd036_118058_250x150_fill_q75_box_smart1.JPG" 
+                <img src="/blog/p/coc-campus-metaverse-campus-contest/overview.0032092b09f27fa3413a2a11954adae4_hue5f2dda26e84b21fa397c04c18626f60_198164_250x150_fill_q75_box_smart1.jpg" 
                         width="250" 
                         height="150" 
                         loading="lazy"
                         alt="Featured image of post COC CAMPUS - Metaverse Campus Contest"
                         
-                        data-hash="md5-&#43;SvYbEpZDijQVKcFGavWjQ==">
+                        data-hash="md5-ADIJKwnyf6NBOioRlUra5A==">
                 
             </div>
         
