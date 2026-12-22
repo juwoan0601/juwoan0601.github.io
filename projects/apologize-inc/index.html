@@ -21,12 +21,12 @@
   button:disabled { opacity:0.5; cursor:default; }
   button:focus-visible, a:focus-visible, input:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
   #gate { max-width:860px; margin:0 auto; padding:32px 16px 80px; }
-  #login { max-width:340px; margin:12vh auto 0; }
+  #login, #setpw { max-width:340px; margin:12vh auto 0; }
   h1 { font-size:1.4rem; margin:0 0 8px; }
   .lede { color:var(--muted); font-size:0.95rem; margin:0 0 20px; }
   label { display:block; font-size:0.85rem; color:var(--muted); margin:0 0 4px; }
   input { width:100%; padding:10px; margin-bottom:16px; border:1px solid var(--border); border-radius:8px; background:transparent; color:var(--fg); font-size:16px; }
-  #login button { width:100%; background:var(--accent); color:var(--on-accent); border:none; }
+  #login button, #setpw button { width:100%; background:var(--accent); color:var(--on-accent); border:none; }
   .error { color:var(--error); margin:0 0 12px; font-size:0.9rem; }
   #play { height:100vh; height:100dvh; display:flex; flex-direction:column; }
   #play header { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:4px 14px; border-bottom:1px solid var(--border); }
@@ -42,11 +42,25 @@
     <h1>불편의시대</h1>
     <p class="lede">사과문을 손으로 쓰다가 공장을 짓게 되는 게임의 시험판입니다. 30분쯤 걸리며, 마우스와 키보드가 있는 PC를 권합니다.</p>
     <div class="error" id="login-error" role="alert" hidden></div>
-    <label for="user">아이디</label>
+    <label for="user">아이디 또는 이메일</label>
     <input type="text" id="user" autocomplete="username" autocapitalize="none" spellcheck="false" required>
     <label for="password">비밀번호</label>
     <input type="password" id="password" autocomplete="current-password" required>
     <button type="submit" id="login-btn">로그인</button>
+  </form>
+
+  <!-- 초대 메일이나 비밀번호 재설정 메일의 링크로 들어왔을 때만 보인다 -->
+  <form id="setpw" hidden>
+    <h1>비밀번호 정하기</h1>
+    <p class="lede">다음부터 아래 이메일과 지금 정한 비밀번호로 로그인합니다.</p>
+    <div class="error" id="setpw-error" role="alert" hidden></div>
+    <label for="setpw-email">이메일</label>
+    <input type="email" id="setpw-email" autocomplete="username" readonly>
+    <label for="newpw">새 비밀번호 (8자 이상)</label>
+    <input type="password" id="newpw" autocomplete="new-password" minlength="8" required>
+    <label for="newpw2">새 비밀번호 확인</label>
+    <input type="password" id="newpw2" autocomplete="new-password" minlength="8" required>
+    <button type="submit" id="setpw-btn">저장하고 게임 시작</button>
   </form>
 </main>
 
@@ -71,13 +85,22 @@ const BUCKET = "apologize-inc", FILE = "game.html";
 const ID_DOMAIN = "@juwanhan.com";
 
 const { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY } = window.SAJU_CONFIG;
+// 메일 링크는 주소의 # 뒤에 종류나 오류를 달고 온다. supabase-js가 지우기 전에 읽어 둔다
+const link = new URLSearchParams(location.hash.slice(1));
+// 비밀번호를 정하기 전에 새로고침해도 다시 묻도록 표시를 남긴다
+const PW_FLAG = "apologize-inc:set-password";
+if (["invite", "recovery"].includes(link.get("type"))) localStorage.setItem(PW_FLAG, "1");
 const supabase = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
 const $ = (id) => document.getElementById(id);
 let frame = null, gameUrl = null, run = 0;   // run: 로그아웃 뒤 늦게 도착한 다운로드를 버리는 번호
 
-function showError(message) {
-  $("login-error").textContent = message;
-  $("login-error").hidden = !message;
+function showError(message, id = "login-error") {
+  $(id).textContent = message;
+  $(id).hidden = !message;
+}
+if (link.get("error")) {
+  showError(link.get("error_code") === "otp_expired" ? "메일의 링크가 만료됐거나 이미 사용됐습니다. 새 링크를 요청해 주세요." : "메일의 링크로 로그인하지 못했습니다. 새 링크를 요청해 주세요.");
+  history.replaceState(null, "", location.pathname);
 }
 
 $("login").onsubmit = async (ev) => {
@@ -90,10 +113,26 @@ $("login").onsubmit = async (ev) => {
     password: $("password").value,
   });
   $("login-btn").disabled = false;
-  if (!error) { $("password").value = ""; return; }
+  if (!error) { $("password").value = ""; localStorage.removeItem(PW_FLAG); showGate(); return; }
   showError(error.status === 400 ? "아이디 또는 비밀번호가 올바르지 않습니다."
     : error.status === 429 ? "시도가 너무 많습니다. 잠시 뒤 다시 해 주세요."
     : "로그인 서버에 연결하지 못했습니다. 잠시 뒤 다시 해 주세요.");
+};
+$("setpw").onsubmit = async (ev) => {
+  ev.preventDefault();
+  showError("", "setpw-error");
+  if ($("newpw").value !== $("newpw2").value) { showError("두 비밀번호가 서로 다릅니다.", "setpw-error"); return; }
+  $("setpw-btn").disabled = true;
+  const { error } = await supabase.auth.updateUser({ password: $("newpw").value });
+  $("setpw-btn").disabled = false;
+  if (error && error.code !== "same_password") {
+    showError(error.code === "weak_password" ? "더 길거나 복잡한 비밀번호를 써 주세요."
+      : "비밀번호를 저장하지 못했습니다. 잠시 뒤 다시 하거나 새 링크를 요청해 주세요.", "setpw-error");
+    return;
+  }
+  $("newpw").value = $("newpw2").value = "";
+  localStorage.removeItem(PW_FLAG);
+  showGate();
 };
 $("logout").onclick = () => supabase.auth.signOut({ scope: "local" });   // 같은 계정을 쓰는 다른 사람은 로그아웃시키지 않는다
 $("retry").onclick = () => loadGame();
@@ -128,16 +167,21 @@ function closeGame() {
   frame = gameUrl = null;
 }
 
-let loggedIn = null;
+let loggedIn = null, view = null;
+// 화면은 셋 중 하나다: 로그인, 비밀번호 정하기, 게임. 화면이 바뀔 때만 처리해 하던 게임을 지킨다
+function showGate() {
+  const next = !loggedIn ? "login" : localStorage.getItem(PW_FLAG) ? "setpw" : "play";
+  if (next === view) return;
+  view = next;
+  $("gate").hidden = next === "play";
+  for (const id of ["login", "setpw", "play"]) $(id).hidden = id !== next;
+  if (next === "play") loadGame(); else closeGame();
+}
 supabase.auth.onAuthStateChange((_event, session) => {
-  // 토큰 갱신이나 탭 전환 때도 불리므로, 상태가 바뀐 때만 처리해 하던 게임을 지킨다
-  if (loggedIn === !!session) return;
+  // 토큰 갱신이나 탭 전환 때도 불린다
   loggedIn = !!session;
-  $("gate").hidden = loggedIn;
-  $("login").hidden = loggedIn;
-  $("play").hidden = !loggedIn;
-  if (loggedIn) setTimeout(loadGame, 0);   // 콜백 안에서 바로 부르면 supabase-js가 교착될 수 있다
-  else closeGame();
+  if (session) $("setpw-email").value = session.user.email;
+  setTimeout(showGate, 0);   // 콜백 안에서 바로 내려받으면 supabase-js가 교착될 수 있다
 });
 </script>
 </body>
