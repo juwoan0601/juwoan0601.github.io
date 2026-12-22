@@ -12,7 +12,7 @@
         <pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate>
         
         <guid>https://www.juwanhan.com/blog/p/paper-peripheral-nerve/</guid>
-        <description>&lt;p&gt;신경을 찌르지 않고 감싸기만 하는 전극으로 말초신경의 신호를 읽는 연구입니다. 2024년에는 감각 신호가 시작되는 순간을 찾는 방법을, 2026년에는 고유감각 정보를 구분하는 주제를 한국로봇종합학술대회(KRoC)에서 발표했습니다.&lt;/p&gt;
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/paper-peripheral-nerve/detection.png" alt="Featured image of post Listening to Peripheral Nerves - KRoC 2024, 2026" /&gt;&lt;p&gt;신경을 찌르지 않고 감싸기만 하는 전극으로 말초신경의 신호를 읽는 연구입니다. 2024년에는 감각 신호가 시작되는 순간을 찾는 방법을, 2026년에는 고유감각 정보를 구분하는 주제를 한국로봇종합학술대회(KRoC)에서 발표했습니다.&lt;/p&gt;
 &lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
 &lt;table&gt;
 &lt;thead&gt;
@@ -61,6 +61,34 @@
 &lt;li&gt;누르고 있는지를 0과 1로 나타내 비교하면 ZC의 오류율이 2.6%로 가장 낮았습니다.&lt;/li&gt;
 &lt;li&gt;신호 대 잡음비는 2.84 ± 0.49 dB였습니다.&lt;/li&gt;
 &lt;/ul&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/paper-peripheral-nerve/detection.png&#34;
+	width=&#34;1445&#34;
+	height=&#34;496&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/paper-peripheral-nerve/detection_hu494af4b5fb7b868f16e3dc80ba128bdc_265652_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/paper-peripheral-nerve/detection_hu494af4b5fb7b868f16e3dc80ba128bdc_265652_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;압력 센서 값(맨 위)과 세 특징으로 찾은 신호 구간. 그림 출처: KRoC 2024 논문 Fig. 2&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;291&#34;
+		data-flex-basis=&#34;699px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/paper-peripheral-nerve/snr.png&#34;
+	width=&#34;1445&#34;
+	height=&#34;413&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/paper-peripheral-nerve/snr_hu521040952e51964b8dc084100ba0d38e_263132_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/paper-peripheral-nerve/snr_hu521040952e51964b8dc084100ba0d38e_263132_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;누를 때(빨강)와 쉴 때(파랑)의 신경 신호와 주파수 분포. 그림 출처: KRoC 2024 논문 Fig. 3&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;349&#34;
+		data-flex-basis=&#34;839px&#34;
+	
+&gt;&lt;/p&gt;
 &lt;h1 id=&#34;다음-질문&#34;&gt;다음 질문&lt;/h1&gt;
 &lt;p&gt;2024년의 질문이 &amp;ldquo;신호가 언제 시작됐나&amp;quot;였다면, 2026년의 질문은 &amp;ldquo;그 신호가 무엇을 말하나&amp;quot;입니다. 개별 신경 신호의 모양을 나누는 스파이크 정렬 특징을 이용해, 몸의 위치와 움직임을 느끼는 고유감각 정보를 구분하는 주제로 발표했습니다.&lt;/p&gt;
 &lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
@@ -77,7 +105,7 @@
         <pubDate>Fri, 14 Feb 2025 00:00:00 +0000</pubDate>
         
         <guid>https://www.juwanhan.com/blog/p/thesis-nerve-stimulation-gait/</guid>
-        <description>&lt;p&gt;발의 감각이 사라지면 걸음은 어떻게 달라질까요? 그리고 신경을 자극해 감각을 대신 넣어줄 수 있을까요? 석사 과정 동안 이 질문을 실험할 수 있는 시스템을 만들었습니다.&lt;/p&gt;
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/thesis-nerve-stimulation-gait/gait3d.png" alt="Featured image of post Restoring Sensation, Measured by Gait - Master&#39;s Thesis" /&gt;&lt;p&gt;발의 감각이 사라지면 걸음은 어떻게 달라질까요? 그리고 신경을 자극해 감각을 대신 넣어줄 수 있을까요? 석사 과정 동안 이 질문을 실험할 수 있는 시스템을 만들었습니다.&lt;/p&gt;
 &lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
 &lt;table&gt;
 &lt;thead&gt;
@@ -115,6 +143,21 @@
 &lt;/ol&gt;
 &lt;h1 id=&#34;색깔-점으로-걸음-읽기&#34;&gt;색깔 점으로 걸음 읽기&lt;/h1&gt;
 &lt;p&gt;쥐의 관절에 색깔 마커를 붙이고 영상에서 위치를 추적했습니다. 이 값으로 관절 각도와 양쪽 다리의 대칭을 계산합니다. 마커를 찾는 프로그램은 Python으로 만들었고, 이 보행 분석 방법은 KRoC 2025에서 따로 발표했습니다.&lt;/p&gt;
+&lt;p&gt;아래는 색깔 마커를 추적해 얻은 걸음의 예입니다. 비슷한 시기에 진행한 외골격 연구에 실린 그림입니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/thesis-nerve-stimulation-gait/gait3d.png&#34;
+	width=&#34;757&#34;
+	height=&#34;569&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/thesis-nerve-stimulation-gait/gait3d_hu32313f7b3a0bfd4eb2c3c4f8a5926bfc_170811_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/thesis-nerve-stimulation-gait/gait3d_hu32313f7b3a0bfd4eb2c3c4f8a5926bfc_170811_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;색깔 마커로 복원한 쥐의 걸음. 파랑은 왼쪽 다리, 빨강은 오른쪽 다리, 검정은 골반. 그림 출처: ICRA 2025 논문 Fig. 5C, © 2025 IEEE&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;133&#34;
+		data-flex-basis=&#34;319px&#34;
+	
+&gt;&lt;/p&gt;
 &lt;h1 id=&#34;누르면-자극한다&#34;&gt;누르면 자극한다&lt;/h1&gt;
 &lt;p&gt;감각을 되돌리는 부분에서는 궁둥신경에 신경을 감싸는 커프형 전극을 사용했습니다. 촉각 센서가 압력을 느끼면 그에 맞춰 실시간으로 신경을 자극합니다. 막힌 감각의 길을 센서와 전극이 대신하는 구조입니다.&lt;/p&gt;
 &lt;h1 id=&#34;알게-된-것&#34;&gt;알게 된 것&lt;/h1&gt;

@@ -10,9 +10,10 @@
 <meta property='og:description' content='잡을 때는 카메라가 돕고, 놓을 때는 사람이 정하는 의수 제어'>
 <meta property='og:url' content='https://www.juwanhan.com/blog/p/paper-prosthetic-shared-control/'>
 <meta property='og:site_name' content='Juwan Han'>
-<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='paper' /><meta property='article:tag' content='prosthesis' /><meta property='article:tag' content='sEMG' /><meta property='article:published_time' content='2026-10-01T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2026-10-01T00:00:00&#43;00:00'/>
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='paper' /><meta property='article:tag' content='prosthesis' /><meta property='article:tag' content='sEMG' /><meta property='article:published_time' content='2026-10-01T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2026-10-01T00:00:00&#43;00:00'/><meta property='og:image' content='https://www.juwanhan.com/blog/p/paper-prosthetic-shared-control/setup.png' />
 <meta name="twitter:title" content="Shared Control for Prosthetic Hands - IROS 2026">
-<meta name="twitter:description" content="잡을 때는 카메라가 돕고, 놓을 때는 사람이 정하는 의수 제어">
+<meta name="twitter:description" content="잡을 때는 카메라가 돕고, 놓을 때는 사람이 정하는 의수 제어"><meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content='https://www.juwanhan.com/blog/p/paper-prosthetic-shared-control/setup.png' />
     <link rel="shortcut icon" href="images/favicon.ico" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 
@@ -195,14 +196,26 @@
     
 
             <main class="main full-width">
-    <article class="main-article">
+    <article class="has-image main-article">
     <header class="article-header">
+        <div class="article-image">
+            <a href="/blog/p/paper-prosthetic-shared-control/">
+                <img src="/blog/p/paper-prosthetic-shared-control/setup_hu037b1200df7d57f25b93c9a564ce7c61_643775_800x0_resize_box_3.png"
+                        srcset="/blog/p/paper-prosthetic-shared-control/setup_hu037b1200df7d57f25b93c9a564ce7c61_643775_800x0_resize_box_3.png 800w, /blog/p/paper-prosthetic-shared-control/setup_hu037b1200df7d57f25b93c9a564ce7c61_643775_1600x0_resize_box_3.png 1600w"
+                        width="800" 
+                        height="1083" 
+                        loading="lazy"
+                        alt="Featured image of post Shared Control for Prosthetic Hands - IROS 2026" />
+                
+            </a>
+        </div>
+    
 
     <div class="article-details">
     
     <header class="article-category">
         
-            <a href="/blog/categories/publication/" >
+            <a href="/blog/categories/publication/" style="background-color: #6d597a; color: #fff;">
                 Publication
             </a>
         
@@ -309,12 +322,54 @@
 <h1 id="역할-나누기">역할 나누기</h1>
 <p>이 차이를 이용해 쥐기와 놓기의 담당을 나눴습니다. 쥘 때는 근전도와 카메라의 판단을 섞고, 놓을 때는 언제나 사용자의 근전도만 따릅니다.</p>
 <p>섞는 비율은 λ 값 하나로 정합니다. 한쪽 끝은 근전도만, 반대쪽 끝은 카메라만 쓰는 제어입니다.</p>
+<p><img src="/blog/p/paper-prosthetic-shared-control/fusion.png"
+	width="2334"
+	height="688"
+	srcset="/blog/p/paper-prosthetic-shared-control/fusion_hu3ba2540bb8c7ad3cd8b788d7f0f14d45_219644_480x0_resize_box_3.png 480w, /blog/p/paper-prosthetic-shared-control/fusion_hu3ba2540bb8c7ad3cd8b788d7f0f14d45_219644_1024x0_resize_box_3.png 1024w"
+	loading="lazy"
+	
+		alt="쥐기는 근전도와 카메라가 함께, 놓기는 사람이 정하는 제어 구조. 그림 출처: IROS 2026 논문 Fig. 2, © 2026 IEEE"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="339"
+		data-flex-basis="814px"
+	
+></p>
 <h1 id="어느-정도-섞는-것이-좋았나">어느 정도 섞는 것이 좋았나</h1>
 <p>여덟 명이 여섯 가지 λ 조건에서 나사를 옮기는 과제를 했습니다. 동시에 반응 과제와 설문(NASA-TLX)으로 부담을 쟀습니다.</p>
+<p><img src="/blog/p/paper-prosthetic-shared-control/setup.png"
+	width="1152"
+	height="1559"
+	srcset="/blog/p/paper-prosthetic-shared-control/setup_hu037b1200df7d57f25b93c9a564ce7c61_643775_480x0_resize_box_3.png 480w, /blog/p/paper-prosthetic-shared-control/setup_hu037b1200df7d57f25b93c9a564ce7c61_643775_1024x0_resize_box_3.png 1024w"
+	loading="lazy"
+	
+		alt="실험 과제(A), 팔에 착용한 의수와 센서(B), 손목 카메라가 본 화면(C). 그림 출처: IROS 2026 논문 Fig. 1, © 2026 IEEE"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="73"
+		data-flex-basis="177px"
+	
+></p>
 <ul>
 <li>λ가 0.45–0.75인 중간 조건이 근전도만 쓰거나 카메라만 쓸 때보다 과제를 빨리 끝냈습니다 (p &lt; 0.01).</li>
 <li>λ가 0.50일 때 사용자가 느낀 부담이 가장 낮았습니다. 특히 노력과 답답함 항목에서 차이가 컸습니다.</li>
 </ul>
+<p><img src="/blog/p/paper-prosthetic-shared-control/time.png"
+	width="1152"
+	height="634"
+	srcset="/blog/p/paper-prosthetic-shared-control/time_hud9dee5769bc455c6ebf2781a6ce74aef_88424_480x0_resize_box_3.png 480w, /blog/p/paper-prosthetic-shared-control/time_hud9dee5769bc455c6ebf2781a6ce74aef_88424_1024x0_resize_box_3.png 1024w"
+	loading="lazy"
+	
+		alt="λ에 따른 과제 완료 시간. 0.00은 카메라만, 1.00은 근전도만 쓴 조건. 그림 출처: IROS 2026 논문 Fig. 4, © 2026 IEEE"
+	
+	
+		class="gallery-image" 
+		data-flex-grow="181"
+		data-flex-basis="436px"
+	
+></p>
 <p>한쪽에 모두 맡기는 것보다 잘하는 일을 나누는 편이 나았습니다.</p>
 <h1 id="함께-진행한-연구">함께 진행한 연구</h1>
 <p>의수 제어의 안정성을 다룬 연구도 같은 해 국내 학회에서 발표했습니다.</p>
@@ -395,9 +450,20 @@
         <div class="flex article-list--tile">
             
                 
-<article class="">
+<article class="has-image">
     <a href="/blog/p/paper-vibrotactile-biofeedback/">
         
+        
+            <div class="article-image">
+                <img src="/blog/p/paper-vibrotactile-biofeedback/system.9102b983e177a84c5d3fea5abcd389d6_hu1149e0f8bdd548def84db5c37492c670_667482_250x150_fill_box_smart1_3.png" 
+                        width="250" 
+                        height="150" 
+                        loading="lazy"
+                        alt="Featured image of post Feeling an Expert&#39;s Muscles - WHC 2025"
+                        data-key="paper-vibrotactile-biofeedback" 
+                        data-hash="md5-kQK5g&#43;F3qExdP&#43;pavNOJ1g==">
+                
+            </div>
         
 
         <div class="article-details">
@@ -408,9 +474,20 @@
 
             
                 
-<article class="">
+<article class="has-image">
     <a href="/blog/p/paper-peripheral-nerve/">
         
+        
+            <div class="article-image">
+                <img src="/blog/p/paper-peripheral-nerve/detection.fbdf0193ac065ba0cc75a0dbcece0cee_hu494af4b5fb7b868f16e3dc80ba128bdc_265652_250x150_fill_box_smart1_3.png" 
+                        width="250" 
+                        height="150" 
+                        loading="lazy"
+                        alt="Featured image of post Listening to Peripheral Nerves - KRoC 2024, 2026"
+                        data-key="paper-peripheral-nerve" 
+                        data-hash="md5-&#43;98Bk6wGW6DMdaDbzs4M7g==">
+                
+            </div>
         
 
         <div class="article-details">
@@ -421,9 +498,20 @@
 
             
                 
-<article class="">
+<article class="has-image">
     <a href="/blog/p/paper-rodent-exoskeleton/">
         
+        
+            <div class="article-image">
+                <img src="/blog/p/paper-rodent-exoskeleton/hardware.d5b9698a1a9fd28b0343635d7183daa7_hu1a6387be52ee304994b207e997715411_300137_250x150_fill_box_smart1_3.png" 
+                        width="250" 
+                        height="150" 
+                        loading="lazy"
+                        alt="Featured image of post In-Vivo Cable-Driven Rodent Ankle Exoskeleton - ICRA 2025 Best Paper in Medical Robotics"
+                        data-key="paper-rodent-exoskeleton" 
+                        data-hash="md5-1blpihqf0osDQ2NdcYPapw==">
+                
+            </div>
         
 
         <div class="article-details">
@@ -434,9 +522,20 @@
 
             
                 
-<article class="">
+<article class="has-image">
     <a href="/blog/p/thesis-nerve-stimulation-gait/">
         
+        
+            <div class="article-image">
+                <img src="/blog/p/thesis-nerve-stimulation-gait/gait3d.dc359ca60745d3219b7d72b89050a3f4_hu32313f7b3a0bfd4eb2c3c4f8a5926bfc_170811_250x150_fill_box_smart1_3.png" 
+                        width="250" 
+                        height="150" 
+                        loading="lazy"
+                        alt="Featured image of post Restoring Sensation, Measured by Gait - Master&#39;s Thesis"
+                        data-key="thesis-nerve-stimulation-gait" 
+                        data-hash="md5-3DWcpgdF0yGbfXK4kFCj9A==">
+                
+            </div>
         
 
         <div class="article-details">

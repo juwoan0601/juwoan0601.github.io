@@ -12,7 +12,7 @@
         <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
         
         <guid>https://www.juwanhan.com/blog/p/paper-prosthetic-shared-control/</guid>
-        <description>&lt;p&gt;의수를 쥐는 순간에는 카메라의 도움을 받고, 놓는 순간은 사용자의 근육 신호에 맡기는 제어 방법을 연구했습니다. IROS 2026에 발표한 논문입니다.&lt;/p&gt;
+        <description>&lt;img src="https://www.juwanhan.com/blog/p/paper-prosthetic-shared-control/setup.png" alt="Featured image of post Shared Control for Prosthetic Hands - IROS 2026" /&gt;&lt;p&gt;의수를 쥐는 순간에는 카메라의 도움을 받고, 놓는 순간은 사용자의 근육 신호에 맡기는 제어 방법을 연구했습니다. IROS 2026에 발표한 논문입니다.&lt;/p&gt;
 &lt;h1 id=&#34;한눈에-보기&#34;&gt;한눈에 보기&lt;/h1&gt;
 &lt;table&gt;
 &lt;thead&gt;
@@ -54,12 +54,54 @@
 &lt;h1 id=&#34;역할-나누기&#34;&gt;역할 나누기&lt;/h1&gt;
 &lt;p&gt;이 차이를 이용해 쥐기와 놓기의 담당을 나눴습니다. 쥘 때는 근전도와 카메라의 판단을 섞고, 놓을 때는 언제나 사용자의 근전도만 따릅니다.&lt;/p&gt;
 &lt;p&gt;섞는 비율은 λ 값 하나로 정합니다. 한쪽 끝은 근전도만, 반대쪽 끝은 카메라만 쓰는 제어입니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/paper-prosthetic-shared-control/fusion.png&#34;
+	width=&#34;2334&#34;
+	height=&#34;688&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/paper-prosthetic-shared-control/fusion_hu3ba2540bb8c7ad3cd8b788d7f0f14d45_219644_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/paper-prosthetic-shared-control/fusion_hu3ba2540bb8c7ad3cd8b788d7f0f14d45_219644_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;쥐기는 근전도와 카메라가 함께, 놓기는 사람이 정하는 제어 구조. 그림 출처: IROS 2026 논문 Fig. 2, © 2026 IEEE&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;339&#34;
+		data-flex-basis=&#34;814px&#34;
+	
+&gt;&lt;/p&gt;
 &lt;h1 id=&#34;어느-정도-섞는-것이-좋았나&#34;&gt;어느 정도 섞는 것이 좋았나&lt;/h1&gt;
 &lt;p&gt;여덟 명이 여섯 가지 λ 조건에서 나사를 옮기는 과제를 했습니다. 동시에 반응 과제와 설문(NASA-TLX)으로 부담을 쟀습니다.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/paper-prosthetic-shared-control/setup.png&#34;
+	width=&#34;1152&#34;
+	height=&#34;1559&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/paper-prosthetic-shared-control/setup_hu037b1200df7d57f25b93c9a564ce7c61_643775_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/paper-prosthetic-shared-control/setup_hu037b1200df7d57f25b93c9a564ce7c61_643775_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;실험 과제(A), 팔에 착용한 의수와 센서(B), 손목 카메라가 본 화면(C). 그림 출처: IROS 2026 논문 Fig. 1, © 2026 IEEE&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;73&#34;
+		data-flex-basis=&#34;177px&#34;
+	
+&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;λ가 0.45–0.75인 중간 조건이 근전도만 쓰거나 카메라만 쓸 때보다 과제를 빨리 끝냈습니다 (p &amp;lt; 0.01).&lt;/li&gt;
 &lt;li&gt;λ가 0.50일 때 사용자가 느낀 부담이 가장 낮았습니다. 특히 노력과 답답함 항목에서 차이가 컸습니다.&lt;/li&gt;
 &lt;/ul&gt;
+&lt;p&gt;&lt;img src=&#34;https://www.juwanhan.com/blog/blog/p/paper-prosthetic-shared-control/time.png&#34;
+	width=&#34;1152&#34;
+	height=&#34;634&#34;
+	srcset=&#34;https://www.juwanhan.com/blog/blog/p/paper-prosthetic-shared-control/time_hud9dee5769bc455c6ebf2781a6ce74aef_88424_480x0_resize_box_3.png 480w, https://www.juwanhan.com/blog/blog/p/paper-prosthetic-shared-control/time_hud9dee5769bc455c6ebf2781a6ce74aef_88424_1024x0_resize_box_3.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;λ에 따른 과제 완료 시간. 0.00은 카메라만, 1.00은 근전도만 쓴 조건. 그림 출처: IROS 2026 논문 Fig. 4, © 2026 IEEE&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;181&#34;
+		data-flex-basis=&#34;436px&#34;
+	
+&gt;&lt;/p&gt;
 &lt;p&gt;한쪽에 모두 맡기는 것보다 잘하는 일을 나누는 편이 나았습니다.&lt;/p&gt;
 &lt;h1 id=&#34;함께-진행한-연구&#34;&gt;함께 진행한 연구&lt;/h1&gt;
 &lt;p&gt;의수 제어의 안정성을 다룬 연구도 같은 해 국내 학회에서 발표했습니다.&lt;/p&gt;
