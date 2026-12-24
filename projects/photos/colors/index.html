@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>비공개 사진첩 · Juwan Han</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<style>
+  :root { color-scheme:light dark; --bg:#fff; --fg:#1a1a1a; --muted:#5f6368; --border:#e5e5e5; --accent:#2563eb; --on-accent:#fff; --error:#dc2626; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14161a; --fg:#eaeaea; --muted:#9a9a9a; --border:#2a2d33; --accent:#6ea8fe; --on-accent:#14161a; --error:#ff7b7b; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Pretendard,"Noto Sans KR",sans-serif; word-break:keep-all; }
+  main { max-width:860px; margin:0 auto; padding:32px 16px 80px; }
+  a { display:inline-flex; align-items:center; min-height:40px; color:var(--accent); text-decoration:none; font-size:.9rem; } a:hover { text-decoration:underline; }
+  form { max-width:340px; margin:12vh auto 0; } h1 { font-size:1.4rem; margin:0 0 8px; } p { color:var(--muted); font-size:.95rem; margin:0 0 20px; }
+  label { display:block; font-size:.85rem; color:var(--muted); margin:0 0 4px; }
+  input { width:100%; padding:10px; margin-bottom:16px; border:1px solid var(--border); border-radius:8px; background:transparent; color:var(--fg); font-size:16px; }
+  button { width:100%; background:var(--accent); color:var(--on-accent); border:0; border-radius:8px; padding:8px 14px; font:inherit; font-size:.9rem; min-height:42px; cursor:pointer; } button:disabled { opacity:.5; cursor:default; }
+  :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  #err { color:var(--error); margin:0 0 12px; font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <a href="/projects/">&larr; Projects</a>
+  <form id="f">
+    <h1>비공개 사진첩</h1>
+    <p>주인만 볼 수 있는 사진첩입니다. 한 번 로그인하면 로그아웃할 때까지 이 브라우저에서 열립니다.</p>
+    <div id="err" role="alert" hidden></div>
+    <label for="email">이메일</label>
+    <input type="email" id="email" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+    <label for="pw">비밀번호</label>
+    <input type="password" id="pw" autocomplete="current-password" required>
+    <button type="submit" id="go">로그인</button>
+  </form>
+</main>
+<script type="module">
+const ROOT = '/projects/photos/', $ = id => document.getElementById(id), say = t => { $('err').textContent = t; $('err').hidden = !t; };
+const db = () => new Promise((ok, no) => { const r = indexedDB.open('photo-lock', 1); r.onupgradeneeded = () => r.result.createObjectStore('k'); r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
+async function unlock(b64) {      // 받은 열쇠를 꺼내 볼 수 없는 형태로 이 브라우저에 넣고, 사진을 풀어 줄 서비스 워커를 켠다
+  const raw = Uint8Array.from(atob(b64), c => c.charCodeAt(0)), S = crypto.subtle, m = await S.importKey('raw', raw, 'HKDF', false, ['deriveKey']);
+  const h = info => ({ name: 'HKDF', hash: 'SHA-256', salt: new Uint8Array(0), info: new TextEncoder().encode(info) });
+  const enc = await S.deriveKey(h('enc'), m, { name: 'AES-GCM', length: 256 }, false, ['decrypt']), mac = await S.deriveKey(h('mac'), m, { name: 'HMAC', hash: 'SHA-256', length: 256 }, false, ['sign']);
+  const d = await db(); await new Promise((ok, no) => { const t = d.transaction('k', 'readwrite'); t.objectStore('k').put({ enc, mac }, 'keys'); t.oncomplete = ok; t.onerror = () => no(t.error); }); d.close();
+  await navigator.serviceWorker.register(ROOT + 'sw.js', { scope: ROOT, updateViaCache: 'none' });
+  const w = (await navigator.serviceWorker.ready).active; await new Promise(ok => { const c = new MessageChannel(); c.port1.onmessage = ok; w.postMessage('reload-key', [c.port2]); setTimeout(ok, 1500); });
+  location.replace(location.pathname.startsWith(ROOT) ? location.pathname : ROOT);
+}
+if (!('serviceWorker' in navigator) || !window.crypto?.subtle) { say('이 브라우저에서는 열 수 없습니다. 시크릿 창이라면 일반 창으로 열어 주세요.'); $('go').disabled = true; }
+$('f').onsubmit = async e => {
+  e.preventDefault(); say(''); $('go').disabled = true; $('go').textContent = '확인하는 중';
+  try {
+    const { createClient } = await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
+    const sb = createClient('https://sginnqrcyainpkmvqzcq.supabase.co', 'sb_publishable_wbhBGrz35dG8d5SrvgYH8Q_ji32Gkcq', { auth: { persistSession: false, autoRefreshToken: false, storageKey: 'photo-lock' } });
+    const { error } = await sb.auth.signInWithPassword({ email: $('email').value.trim(), password: $('pw').value });
+    if (error) throw error.code === 'invalid_credentials' ? '이메일이나 비밀번호가 맞지 않습니다.' : '로그인하지 못했습니다. ' + error.message;
+    const r = await sb.from('photo_lock').select('k').maybeSingle(); await sb.auth.signOut({ scope: 'local' });
+    if (r.error) throw '열쇠를 받지 못했습니다. 잠시 뒤 다시 시도해 주세요.';
+    if (!r.data) throw '이 계정으로는 볼 수 없습니다.';
+    $('pw').value = ''; await unlock(r.data.k); return;
+  } catch (err) { say(typeof err === 'string' ? err : '연결하지 못했습니다. 인터넷 연결을 확인하고 다시 시도해 주세요.'); }
+  $('go').disabled = false; $('go').textContent = '로그인';
+};
+</script>
+</body>
+</html>
