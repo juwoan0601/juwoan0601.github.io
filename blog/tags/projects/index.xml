@@ -575,6 +575,10 @@
 &lt;td&gt;3명&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
+&lt;td&gt;대회 규모&lt;/td&gt;
+&lt;td&gt;48팀&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
 &lt;td&gt;사용 기술&lt;/td&gt;
 &lt;td&gt;Python, PyTorch, Pix2Pix, CRAFT, CNN, OpenCV&lt;/td&gt;
 &lt;/tr&gt;
@@ -667,6 +671,8 @@
     &gt;2021_SNUKB_OCR&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;참고: &lt;a class=&#34;link&#34; href=&#34;https://github.com/clovaai/CRAFT-pytorch&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
     &gt;CRAFT-pytorch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;뉴스: &lt;a class=&#34;link&#34; href=&#34;http://nanumy.co.kr/View.aspx?No=2103625&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;KB손해보험·서울대 머신러닝 경진대회 시상식&lt;/a&gt; (나눔경제뉴스, 2021-11-06)&lt;/li&gt;
 &lt;/ul&gt;</description>
         </item>
         <item>
@@ -1357,7 +1363,8 @@
     &gt;Development of Smart driving monitoring device for Personal Mobility through Confusion Matrix verification&lt;/a&gt; (한국컴퓨터정보학회논문지, 2022)&lt;/li&gt;
 &lt;li&gt;대회: &lt;a class=&#34;link&#34; href=&#34;https://event-us.kr/XISTstartupscompetition/event/26283&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
     &gt;2020 X-IST 공동창업경진대회 안내&lt;/a&gt;, &lt;a class=&#34;link&#34; href=&#34;https://startup.kaist.ac.kr/boards/view/board_review_en/971&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
-    &gt;KAIST 창업원 후기&lt;/a&gt;&lt;/li&gt;
+    &gt;KAIST 창업원 후기&lt;/a&gt;, &lt;a class=&#34;link&#34; href=&#34;https://www.kaist.ac.kr/news/html/news/?mode=V&amp;amp;mng_no=11371&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;KAIST 뉴스&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;수상: &lt;a class=&#34;link&#34; href=&#34;https://www.instagram.com/p/CIAVc1CHcKQ/?img_index=2&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
     &gt;제10회 과매기 기술창업 경진대회 최우수상 (POSTECH 인스타그램)&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;학교: &lt;a class=&#34;link&#34; href=&#34;https://postech.ac.kr/eng/student-life/undergraduate_research_program.do&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
@@ -1848,7 +1855,12 @@
 	
 &gt;&lt;/p&gt;
 &lt;h1 id=&#34;결과&#34;&gt;결과&lt;/h1&gt;
-&lt;p&gt;본선 6팀 가운데 3위를 했습니다. 시간과 날씨 말고도 학교 로고, 숲, 하늘을 비추거나 포카전 점수를 중계하는 방법도 함께 제안했습니다. 늘 그 자리에 있었지만 아무도 보지 않던 것을 다시 보게 만드는 작업이었습니다.&lt;/p&gt;</description>
+&lt;p&gt;본선 6팀 가운데 3위를 했습니다. 시간과 날씨 말고도 학교 로고, 숲, 하늘을 비추거나 포카전 점수를 중계하는 방법도 함께 제안했습니다. 늘 그 자리에 있었지만 아무도 보지 않던 것을 다시 보게 만드는 작업이었습니다.&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;기사: &lt;a class=&#34;link&#34; href=&#34;https://times.postech.ac.kr/news/articleView.html?idxno=21250&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;‘구해줘! 도서관’과 온라인 아이디어톤 소개&lt;/a&gt; (포항공대신문, 2020-07-06)&lt;/li&gt;
+&lt;/ul&gt;</description>
         </item>
         <item>
         <title>Ponix AI Speaker - 2019 POSTECH UGRP</title>

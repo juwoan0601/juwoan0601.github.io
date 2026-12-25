@@ -35,6 +35,10 @@
 &lt;td&gt;4명 (연세대, 포스텍)&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
+&lt;td&gt;대회 규모&lt;/td&gt;
+&lt;td&gt;15팀, 58명&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
 &lt;td&gt;결과물&lt;/td&gt;
 &lt;td&gt;활동보고서, 웹앱 프로토타입&lt;/td&gt;
 &lt;/tr&gt;
@@ -110,7 +114,12 @@
 &gt;&lt;/p&gt;
 &lt;h1 id=&#34;만들어본-것과-남은-고민&#34;&gt;만들어본 것과 남은 고민&lt;/h1&gt;
 &lt;p&gt;프로토타입에서는 동네 지도와 이웃 간 거래, 즉시 매도, 공모주 입찰을 구현했습니다. 실제 서비스가 되려면 풀어야 할 문제도 정리했습니다. 가게가 문을 닫으면 주식은 어떻게 할지, 주가가 지나치게 오르거나 한 사람이 너무 많이 가지면 어떻게 막을지 같은 것들입니다.&lt;/p&gt;
-&lt;p&gt;배달앱을 싸게 만드는 대신, 동네 가게를 응원할 이유를 만들어보려 한 아이디어였습니다.&lt;/p&gt;</description>
+&lt;p&gt;배달앱을 싸게 만드는 대신, 동네 가게를 응원할 이유를 만들어보려 한 아이디어였습니다.&lt;/p&gt;
+&lt;h1 id=&#34;관련-링크&#34;&gt;관련 링크&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;뉴스: &lt;a class=&#34;link&#34; href=&#34;https://www.veritas-a.com/news/articleView.html?idxno=355977&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;포스텍 연세대 대학혁신 성과 공유&lt;/a&gt; (베리타스알파, 2021-02-05)&lt;/li&gt;
+&lt;/ul&gt;</description>
         </item>
         
     </channel>

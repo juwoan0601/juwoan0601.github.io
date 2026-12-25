@@ -100,6 +100,10 @@
 &lt;td&gt;3명&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
+&lt;td&gt;대회 규모&lt;/td&gt;
+&lt;td&gt;48팀&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
 &lt;td&gt;사용 기술&lt;/td&gt;
 &lt;td&gt;Python, PyTorch, Pix2Pix, CRAFT, CNN, OpenCV&lt;/td&gt;
 &lt;/tr&gt;
@@ -192,6 +196,8 @@
     &gt;2021_SNUKB_OCR&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;참고: &lt;a class=&#34;link&#34; href=&#34;https://github.com/clovaai/CRAFT-pytorch&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
     &gt;CRAFT-pytorch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;뉴스: &lt;a class=&#34;link&#34; href=&#34;http://nanumy.co.kr/View.aspx?No=2103625&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;KB손해보험·서울대 머신러닝 경진대회 시상식&lt;/a&gt; (나눔경제뉴스, 2021-11-06)&lt;/li&gt;
 &lt;/ul&gt;</description>
         </item>
         <item>
