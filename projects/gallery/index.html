@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — Juwan Han</title>
+<meta name="description" content="한주완이 만든 포스터, 카드뉴스, 책자, 로고와 영상 모음">
+<link rel="canonical" href="https://www.juwanhan.com/projects/gallery/">
+<meta property="og:title" content="Gallery — Juwan Han">
+<meta property="og:description" content="포스터, 카드뉴스, 책자, 로고와 영상 모음">
+<meta property="og:image" content="https://www.juwanhan.com/projects/gallery/img/championship-01.webp">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --fg: #1a1a1a; --muted: #5f6368; --accent: #2563eb; --border: #e5e5e5; --soft: #f3f4f6; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #14161a; --fg: #eaeaea; --muted: #9a9a9a; --accent: #6ea8fe; --border: #2a2d33; --soft: #1e2127; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Pretendard, "Noto Sans KR", sans-serif; line-height: 1.6; word-break: keep-all; }
+  main { max-width: 1160px; margin: 0 auto; padding: 48px 20px 80px; }
+  a { color: var(--accent); }
+  .top { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-bottom: 24px; }
+  .top a { font-size: .9rem; text-decoration: none; padding: 4px 0; }
+  .top a:hover { text-decoration: underline; }
+  h1 { margin: 0 0 4px; }
+  .lead { margin: 0 0 20px; color: var(--muted); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+  .chips button { font: inherit; font-size: .9rem; color: var(--fg); background: none; border: 1px solid var(--border); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+  .chips button i { font-style: normal; color: var(--muted); font-size: .8rem; }
+  .chips button[aria-pressed="true"] { background: var(--fg); border-color: var(--fg); color: var(--bg); }
+  .chips button[aria-pressed="true"] i { color: inherit; opacity: .7; }
+  .wall { display: flex; gap: 20px; align-items: flex-start; }
+  .wall > .card { flex: 0 0 0; width: 0; overflow: hidden; }
+  .col { flex: 1 1 0; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .card { display: block; color: inherit; text-decoration: none; }
+  .pic { position: relative; display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: var(--soft); }
+  .pic img { display: block; width: 100%; height: auto; }
+  .card[data-kind="research"] img, .card[data-kind="video"] img { aspect-ratio: 16 / 9; object-fit: cover; }
+  .card:hover .pic { border-color: var(--accent); }
+  .badge { position: absolute; right: 8px; bottom: 8px; background: rgba(0,0,0,.72); color: #fff; font-size: .75rem; line-height: 1; padding: 6px 9px; border-radius: 999px; }
+  .cap { display: block; padding: 8px 2px 0; }
+  .cap b { display: block; font-weight: 600; font-size: .95rem; line-height: 1.4; }
+  .cap small { color: var(--muted); font-size: .82rem; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: .85rem; }
+  dialog { border: 0; padding: 0; margin: 0; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; background: #0e0f12; color: #f2f2f2; }
+  dialog[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+  .stage { position: relative; display: flex; align-items: center; justify-content: center; min-height: 0; padding: 56px 64px 12px; }
+  .stage img, .stage video { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 4px; }
+  .stage iframe { width: min(100%, calc((100dvh - 220px) * 16 / 9)); aspect-ratio: 16 / 9; border: 0; }
+  dialog button { font: inherit; color: #fff; background: rgba(255,255,255,.14); border: 0; border-radius: 999px; width: 44px; height: 44px; cursor: pointer; font-size: 1.2rem; line-height: 1; }
+  dialog button:hover { background: rgba(255,255,255,.28); }
+  .close { position: absolute; top: 8px; right: 12px; z-index: 2; }
+  .prev, .next { position: absolute; top: 50%; margin-top: -22px; z-index: 2; }
+  .prev { left: 10px; } .next { right: 10px; }
+  .num { position: absolute; top: 18px; left: 20px; color: #c4c7cc; font-size: .9rem; font-variant-numeric: tabular-nums; }
+  .info { padding: 12px 20px 20px; max-width: 820px; width: 100%; margin: 0 auto; }
+  .info h2 { margin: 0; font-size: 1.1rem; }
+  .info p { margin: 2px 0 0; font-size: .92rem; }
+  .info .by { color: #a9adb5; font-size: .85rem; }
+  .info a { color: #8dbbff; }
+  [hidden] { display: none !important; }
+  @media (max-width: 560px) {
+    main { padding: 28px 14px 60px; }
+    .wall { gap: 12px; } .col { gap: 18px; }
+    .chips { gap: 6px; } .chips button { padding: 6px 11px; font-size: .85rem; }
+    .stage { padding: 58px 8px 60px; }
+    .prev, .next { top: auto; bottom: 8px; margin: 0; }
+    .prev { left: calc(50% - 56px); } .next { right: calc(50% - 56px); }
+  }
+</style>
+<noscript><style>.wall { flex-wrap: wrap; } .wall > .card { flex: 0 0 240px; }</style></noscript>
+</head>
+<body>
+<main>
+  <nav class="top"><a href="/">← juwanhan.com</a><a href="/blog/">Blog</a><a href="/projects/">Projects</a><a href="https://www.instagram.com/a_cup_0f_0601/">Instagram</a></nav>
+  <h1>Gallery</h1>
+  <p class="lead">직접 그리고 편집한 포스터, 카드뉴스, 책자와 영상을 모았습니다.</p>
+  <div class="chips" role="group" aria-label="종류로 골라 보기">
+    <button type="button" data-f="all" aria-pressed="true">전체 <i>26</i></button>
+    <button type="button" data-f="poster" aria-pressed="false">포스터 <i>7</i></button>
+    <button type="button" data-f="card" aria-pressed="false">카드뉴스 <i>3</i></button>
+    <button type="button" data-f="book" aria-pressed="false">책자 <i>3</i></button>
+    <button type="button" data-f="art" aria-pressed="false">로고·그림 <i>3</i></button>
+    <button type="button" data-f="video" aria-pressed="false">영상 <i>4</i></button>
+    <button type="button" data-f="research" aria-pressed="false">연구 영상 <i>6</i></button>
+  </div>
+  <div class="wall" id="wall">
+    <a class="card" href="https://www.youtube.com/watch?v=vltWQVd-TJg" data-id="iros2026" data-kind="research">
+      <span class="pic"><img src="https://i.ytimg.com/vi/vltWQVd-TJg/hqdefault.jpg" width="480" height="270" alt="" loading="lazy" decoding="async"><span class="badge">▶ 영상</span></span>
+      <span class="cap"><b>의수의 공유 제어</b><small>연구 영상 · 2026</small></span>
+    </a>
+    <a class="card" href="https://www.youtube.com/watch?v=J69kpFByCW0" data-id="icra2025" data-kind="research">
+      <span class="pic"><img src="https://i.ytimg.com/vi/J69kpFByCW0/hqdefault.jpg" width="480" height="270" alt="" loading="lazy" decoding="async"><span class="badge">▶ 영상</span></span>
+      <span class="cap"><b>쥐 발목 외골격 로봇</b><small>연구 영상 · 2025</small></span>
+    </a>
+    <a class="card" href="img/championship-01.webp" data-id="championship" data-kind="poster">
+      <span class="pic"><img src="img/championship-t.webp" width="452" height="640" alt="" loading="lazy" decoding="async"><span class="badge">7장</span></span>
+      <span class="cap"><b>무은재육상 선수권대회</b><small>포스터 · 2019</small></span>
+    </a>
+    <a class="card" href="v/ugrp-2019.mp4" data-id="ugrp2019" data-kind="research">
+      <span class="pic"><img src="img/ugrp2019-t.webp" width="640" height="357" alt="" loading="lazy" decoding="async"><span class="badge">▶ 영상</span></span>
+      <span class="cap"><b>78계단을 디스플레이로</b><small>연구 영상 · 2019</small></span>
+    </a>
+    <a class="card" href="img/freshman-book-01.webp" data-id="freshman-book" data-kind="book">
+      <span class="pic"><img src="img/freshman-book-t.webp" width="458" height="640" alt="" loading="lazy" decoding="async"><span class="badge">4장</span></span>
+      <span class="cap"><b>새내기새로배움터 책자</b><small>책자 · 2019</small></span>
+    </a>
+    <a class="card" href="img/wine-party-01.webp" data-id="wine-party" data-kind="poster">
+      <span class="pic"><img src="img/wine-party-t.webp" width="457" height="640" alt="" loading="lazy" decoding="async"><span class="badge">3장</span></span>
+      <span class="cap"><b>새내기의 밤 Wine Party</b><small>포스터 · 2018</small></span>
+    </a>
+    <a class="card" href="v/energy.mp4" data-id="energy" data-kind="video">
+      <span class="pic"><img src="img/energy-t.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="badge">▶ 영상</span></span>
+      <span class="cap"><b>아무 걱정 말아요 그대</b><small>영상 · 2018</small></span>
+    </a>
+    <a class="card" href="img/ethics-01.webp" data-id="ethics" data-kind="poster">
+      <span class="pic"><img src="img/ethics-t.webp" width="452" height="640" alt="" loading="lazy" decoding="async"><span class="badge">2장</span></span>
+      <span class="cap"><b>학습윤리 캠페인 포스터</b><small>포스터 · 2022</small></span>
+    </a>
+    <a class="card" href="v/animal-chess.mp4" data-id="animal-chess" data-kind="video">
+      <span class="pic"><img src="img/animal-chess-t.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="badge">▶ 영상</span></span>
+      <span class="cap"><b>동물체스 규칙 영상</b><small>영상 · 2020</small></span>
+    </a>
+    <a class="card" href="img/techstar-01.webp" data-id="techstar" data-kind="poster">
+      <span class="pic"><img src="img/techstar-t.webp" width="640" height="453" alt="" loading="lazy" decoding="async"></span>
+      <span class="cap"><b>Tech Star Challenge</b><small>포스터 · 2019</small></span>
+    </a>
+    <a class="card" href="img/monthly-01.webp" data-id="monthly" data-kind="book">
+      <span class="pic"><img src="img/monthly-t.webp" width="640" height="453" alt="" loading="lazy" decoding="async"><span class="badge">2장</span></span>
+      <span class="cap"><b>학생회 월간지</b><small>책자 · 2018–2019</small></span>
+    </a>
+    <a class="card" href="v/scooker.mp4" data-id="scooker" data-kind="research">
+      <span class="pic"><img src="img/scooker-t.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="badge">▶ 영상</span></span>
+      <span class="cap"><b>SCOOKER 소개 영상</b><small>연구 영상 · 2021</small></span>
+    </a>
+    <a class="card" href="img/survey-01.webp" data-id="survey" data-kind="card">
+      <span class="pic"><img src="img/survey-t.webp" width="640" height="640" alt="" loading="lazy" decoding="async"><span class="badge">12장</span></span>
+      <span class="cap"><b>행사 설문 결과</b><small>카드뉴스 · 2018</small></span>
+    </a>
+    <a class="card" href="img/mech100-01.webp" data-id="mech100" data-kind="poster">
+      <span class="pic"><img src="img/mech100-t.webp" width="640" height="452" alt="" loading="lazy" decoding="async"></span>
+      <span class="cap"><b>기계공학과 학과입문</b><small>포스터 · 2020</small></span>
+    </a>
+    <a class="card" href="img/map-01.webp" data-id="map" data-kind="art">
+      <span class="pic"><img src="img/map-t.webp" width="640" height="475" alt="" loading="lazy" decoding="async"><span class="badge">4장</span></span>
+      <span class="cap"><b>우리동네 효자동</b><small>로고·그림 · 2021</small></span>
+    </a>
+    <a class="card" href="v/ai-match.mp4" data-id="ai-match" data-kind="video">
+      <span class="pic"><img src="img/ai-match-t.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="badge">▶ 영상</span></span>
+      <span class="cap"><b>AI 대결 해설 영상</b><small>영상 · 2019</small></span>
+    </a>
+    <a class="card" href="img/seminar-01.webp" data-id="seminar" data-kind="poster">
+      <span class="pic"><img src="img/seminar-t.webp" width="453" height="640" alt="" loading="lazy" decoding="async"></span>
+      <span class="cap"><b>기계공학과 세미나</b><small>포스터 · 2020</small></span>
+    </a>
+    <a class="card" href="img/paper-boat-01.webp" data-id="paper-boat" data-kind="poster">
+      <span class="pic"><img src="img/paper-boat-t.webp" width="448" height="640" alt="" loading="lazy" decoding="async"><span class="badge">2장</span></span>
+      <span class="cap"><b>소원 종이배 띄우기</b><small>포스터 · 2018</small></span>
+    </a>
+    <a class="card" href="img/pams-01.webp" data-id="pams" data-kind="book">
+      <span class="pic"><img src="img/pams-t.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="badge">8장</span></span>
+      <span class="cap"><b>PAMS로 장학금 지원하기</b><small>책자 · 2020</small></span>
+    </a>
+    <a class="card" href="img/bookmarket-01.webp" data-id="bookmarket" data-kind="card">
+      <span class="pic"><img src="img/bookmarket-t.webp" width="640" height="640" alt="" loading="lazy" decoding="async"><span class="badge">7장</span></span>
+      <span class="cap"><b>기필 서적 판매</b><small>카드뉴스 · 2018</small></span>
+    </a>
+    <a class="card" href="v/cnn-blocks.mp4" data-id="cnn" data-kind="video">
+      <span class="pic"><img src="img/cnn-t.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="badge">▶ 영상</span></span>
+      <span class="cap"><b>블록놀이로 알아보는 CNN</b><small>영상 · 2020</small></span>
+    </a>
+    <a class="card" href="img/logo-championship-01.webp" data-id="logo-championship" data-kind="art">
+      <span class="pic"><img src="img/logo-championship-t.webp" width="616" height="640" alt="" loading="lazy" decoding="async"></span>
+      <span class="cap"><b>무은재육상 선수권대회 로고</b><small>로고·그림 · 2019</small></span>
+    </a>
+    <a class="card" href="v/ugrp-2018.mp4" data-id="ugrp2018" data-kind="research">
+      <span class="pic"><img src="img/ugrp2018-t.webp" width="640" height="480" alt="" loading="lazy" decoding="async"><span class="badge">▶ 영상</span></span>
+      <span class="cap"><b>개미처럼 지뢰 찾기</b><small>연구 영상 · 2018</small></span>
+    </a>
+    <a class="card" href="img/value-design-01.webp" data-id="value-design" data-kind="card">
+      <span class="pic"><img src="img/value-design-t.webp" width="640" height="410" alt="" loading="lazy" decoding="async"><span class="badge">7장</span></span>
+      <span class="cap"><b>가치 디자인 스튜디오</b><small>카드뉴스 · 2018</small></span>
+    </a>
+    <a class="card" href="img/pamster-01.webp" data-id="pamster" data-kind="art">
+      <span class="pic"><img src="img/pamster-t.webp" width="640" height="217" alt="" loading="lazy" decoding="async"></span>
+      <span class="cap"><b>PAMSTER 로고</b><small>로고·그림 · 2020</small></span>
+    </a>
+    <a class="card" href="https://www.youtube.com/watch?v=-g6RaNz8MX8" data-id="icra-vlog" data-kind="research">
+      <span class="pic"><img src="https://i.ytimg.com/vi/-g6RaNz8MX8/hqdefault.jpg" width="480" height="270" alt="" loading="lazy" decoding="async"><span class="badge">▶ 영상</span></span>
+      <span class="cap"><b>ICRA 2025 학회 브이로그</b><small>연구 영상 · 2025</small></span>
+    </a>
+  </div>
+  <footer>학생회, 방송국, 연구실 등에서 여럿이 함께 만든 작업도 있습니다. 다른 사람의 이름과 연락처가 적힌 곳은 지웠습니다.</footer>
+</main>
+<dialog id="box" aria-labelledby="t">
+  <div class="stage">
+    <span class="num"></span>
+    <button type="button" class="close" aria-label="닫기">✕</button>
+    <button type="button" class="prev" aria-label="이전 장">‹</button>
+    <div id="media" style="display:contents"></div>
+    <button type="button" class="next" aria-label="다음 장">›</button>
+  </div>
+  <div class="info"><h2 id="t"></h2><p class="by"></p><p class="text"></p><p class="more"><a>블로그 글 읽기 →</a></p></div>
+</dialog>
+<script>
+const DATA = {"iros2026": {"title": "의수의 공유 제어", "year": "2026", "by": "IROS 2026 논문 · MARCH Lab", "text": "근전도로 읽은 의도와 카메라 기반 계획을 섞어 의수를 움직이는 연구입니다.", "yt": "vltWQVd-TJg", "link": "https://www.juwanhan.com/blog/p/paper-prosthetic-shared-control/"}, "icra2025": {"title": "쥐 발목 외골격 로봇", "year": "2025", "by": "ICRA 2025 논문 · MARCH Lab", "text": "와이어로 구동하는 가벼운 외골격으로 쥐의 걸음을 돕고 측정했습니다.", "yt": "J69kpFByCW0", "link": "https://www.juwanhan.com/blog/p/paper-rodent-exoskeleton/"}, "championship": {"title": "무은재육상 선수권대회", "year": "2019", "by": "무은재학부 학생회", "text": "한 학기 동안 열린 다섯 종목 행사입니다. 종목마다 색을 달리하고 구도와 사람 아이콘은 같게 맞췄습니다.", "pages": [["championship-01", 1130, 1600], ["championship-02", 394, 546], ["championship-03", 404, 548], ["championship-04", 1327, 1600], ["championship-05", 1165, 1600], ["championship-06", 1089, 1600], ["championship-07", 1130, 1600]]}, "ugrp2019": {"title": "78계단을 디스플레이로", "year": "2019", "by": "2019 UGRP · 99초 영상", "text": "학교 78계단을 정보를 보여주는 디스플레이로 바꾸자는 제안을 99초 애니메이션으로 만들었습니다.", "mp4": "ugrp-2019", "link": "https://www.juwanhan.com/blog/p/ponix-ai-speaker/"}, "freshman-book": {"title": "새내기새로배움터 책자", "year": "2019", "by": "2019 새내기새로배움터 준비위원회", "text": "신입생에게 나눠 준 책자의 페이지입니다. 해커톤은 코드 편집기, 메일 쓰기는 메일 화면처럼 내용에 맞춰 꾸몄습니다.", "pages": [["freshman-book-01", 1144, 1600], ["freshman-book-02", 1144, 1600], ["freshman-book-03", 1144, 1600], ["freshman-book-04", 1144, 1600]]}, "wine-party": {"title": "새내기의 밤 Wine Party", "year": "2018", "by": "제1대 무은재 학생회", "text": "와인 파티 포스터의 앞면과 뒷면, 그리고 현수막입니다.", "pages": [["wine-party-01", 1143, 1600], ["wine-party-02", 1143, 1600], ["wine-party-03", 1600, 166]]}, "energy": {"title": "아무 걱정 말아요 그대", "year": "2018", "by": "에너지 홍보 UCC · 3명이 함께 제작", "text": "에너지를 아껴 써야 하는 까닭을 2분으로 정리한 애니메이션입니다. 음악: Matt Harris - Rainy day, Joakim Karud - Dreams", "mp4": "energy"}, "ethics": {"title": "학습윤리 캠페인 포스터", "year": "2022", "by": "공모전 장려상", "text": "정직이라는 무거운 주제를 아이스크림과 대화 장면으로 가볍게 풀었습니다.", "pages": [["ethics-01", 1130, 1600], ["ethics-02", 1130, 1600]], "link": "https://www.juwanhan.com/blog/p/campus-contests/"}, "animal-chess": {"title": "동물체스 규칙 영상", "year": "2020", "by": "2020 새내기새로배움터 · PBS", "text": "신입생이 함께 즐긴 보드게임의 규칙을 설명하는 영상입니다.", "mp4": "animal-chess"}, "techstar": {"title": "Tech Star Challenge", "year": "2019", "by": "APGC-Lab", "text": "학생 창업팀 경연 행사 포스터입니다.", "pages": [["techstar-01", 1600, 1132]]}, "monthly": {"title": "학생회 월간지", "year": "2018–2019", "by": "제1대 무은재 학생회", "text": "\"종강이 얼마 안남았노랑\" 12월호와 \"태양을 피하고 싶노랑\" 6월호입니다.", "pages": [["monthly-01", 1600, 1132], ["monthly-02", 1600, 1132]]}, "scooker": {"title": "SCOOKER 소개 영상", "year": "2021", "by": "SCOOKER 팀", "text": "2020 UGRP에서 시작한 카메라 없는 블랙박스를 소개합니다.", "mp4": "scooker", "link": "https://www.juwanhan.com/blog/p/the-cam-less-blackbox-project-scooker/"}, "survey": {"title": "행사 설문 결과", "year": "2018", "by": "제1대 무은재 학생회 홍보디자인부", "text": "설명을 줄이고 숫자를 크게 보여준 카드뉴스입니다.", "pages": [["survey-01", 945, 945], ["survey-02", 945, 945], ["survey-03", 945, 945], ["survey-04", 945, 945], ["survey-05", 945, 945], ["survey-06", 945, 945], ["survey-07", 945, 945], ["survey-08", 945, 945], ["survey-09", 945, 945], ["survey-10", 945, 945], ["survey-11", 945, 945], ["survey-12", 945, 945]]}, "mech100": {"title": "기계공학과 학과입문", "year": "2020", "by": "기계공학과 학생회", "text": "강의 일정을 금속 명판처럼 꾸민 안내 포스터입니다.", "pages": [["mech100-01", 1600, 1131]]}, "map": {"title": "우리동네 효자동", "year": "2021", "by": "YONSEI-POSTECH 아이디어톤 · 4명 팀", "text": "동네 가게가 늘수록 지도에 건물과 나무가 채워집니다.", "pages": [["map-01", 1600, 1187], ["map-02", 1600, 1187], ["map-03", 1600, 1187], ["map-04", 1600, 1187]], "link": "https://www.juwanhan.com/blog/p/what-if-i-could-be-the-owner-of-a-good-restaurant-famous-restaurants-inc/"}, "ai-match": {"title": "AI 대결 해설 영상", "year": "2019", "by": "POSTECH-KAIST 교류전 · PBS", "text": "인공지능 대결 종목의 유닛과 규칙을 모션그래픽으로 설명했습니다.", "mp4": "ai-match"}, "seminar": {"title": "기계공학과 세미나", "year": "2020", "by": "기계공학과 학생회", "text": "한 학기 세미나 일정을 한 장에 정리했습니다.", "pages": [["seminar-01", 1132, 1600]]}, "paper-boat": {"title": "소원 종이배 띄우기", "year": "2018", "by": "제1대 무은재 학생회", "text": "뒷면에는 종이배 접는 법을 그려 넣었습니다.", "pages": [["paper-boat-01", 1119, 1600], ["paper-boat-02", 1108, 1600]]}, "pams": {"title": "PAMS로 장학금 지원하기", "year": "2020", "by": "e-포트폴리오 활용사례 공모전 대상", "text": "활동 기록 시스템으로 장학금 증빙 서류를 준비하는 안내서입니다. 개인 서류가 나오는 쪽은 뺐습니다.", "pages": [["pams-01", 1600, 901], ["pams-02", 1600, 901], ["pams-03", 1600, 901], ["pams-04", 1600, 901], ["pams-05", 1600, 901], ["pams-06", 1600, 901], ["pams-07", 1600, 901], ["pams-08", 1600, 901]], "link": "https://www.juwanhan.com/blog/p/campus-contests/"}, "bookmarket": {"title": "기필 서적 판매", "year": "2018", "by": "제1대 무은재 학생회 홍보디자인부", "text": "기초필수 과목 책을 사고파는 행사를 알린 카드뉴스입니다.", "pages": [["bookmarket-01", 945, 945], ["bookmarket-02", 945, 945], ["bookmarket-03", 945, 945], ["bookmarket-04", 945, 945], ["bookmarket-05", 945, 945], ["bookmarket-06", 945, 945], ["bookmarket-07", 945, 945]]}, "cnn": {"title": "블록놀이로 알아보는 CNN", "year": "2020", "by": "내 연구를 소개합니다", "text": "합성곱 신경망을 블록에 비유해 직접 설명했습니다.", "mp4": "cnn-blocks"}, "logo-championship": {"title": "무은재육상 선수권대회 로고", "year": "2019", "by": "무은재학부 학생회", "text": "다섯 종목의 사람 아이콘을 방패 위에 올렸습니다.", "pages": [["logo-championship-01", 1184, 1230]]}, "ugrp2018": {"title": "개미처럼 지뢰 찾기", "year": "2018", "by": "2018 UGRP · 99초 영상", "text": "개미의 길 찾기 방식으로 지뢰를 찾자는 아이디어를 설명한 애니메이션 부분입니다.", "mp4": "ugrp-2018", "link": "https://www.juwanhan.com/blog/p/swarm-mine-search/"}, "value-design": {"title": "가치 디자인 스튜디오", "year": "2018", "by": "무은재 새내기 학부 디자인부", "text": "새로 생긴 수업을 소개한 카드뉴스입니다.", "pages": [["value-design-01", 945, 605], ["value-design-02", 945, 945], ["value-design-03", 945, 945], ["value-design-04", 945, 945], ["value-design-05", 945, 945], ["value-design-06", 945, 945], ["value-design-07", 945, 945]]}, "pamster": {"title": "PAMSTER 로고", "year": "2020", "by": "POSTECH Activity Supporters", "text": "활동 기록 시스템 서포터즈의 로고입니다.", "pages": [["pamster-01", 1600, 543]]}, "icra-vlog": {"title": "ICRA 2025 학회 브이로그", "year": "2025", "by": "MARCH Lab", "text": "애틀랜타에서 논문을 발표하고 상을 받은 일주일입니다.", "yt": "-g6RaNz8MX8", "link": "https://www.juwanhan.com/blog/p/paper-rodent-exoskeleton/"}};
+const $ = s => document.querySelector(s), wall = $('#wall'), box = $('#box'), media = $('#media');
+const cards = [...wall.querySelectorAll('.card')];
+let filter = 'all', cols = 0, cur = null, page = 0;
+
+// 높이가 가장 낮은 열에 차례로 놓아 원래 순서를 지킨다
+function layout(force) {
+  const w = document.documentElement.clientWidth, n = w < 720 ? 2 : w < 1000 ? 3 : 4;
+  if (n === cols && !force) return;
+  cols = n;
+  const C = Array.from({ length: n }, () => Object.assign(document.createElement('div'), { className: 'col', h: 0 }));
+  for (const c of cards) {
+    if (filter !== 'all' && c.dataset.kind !== filter) continue;
+    const i = c.querySelector('img'), v = c.dataset.kind === 'video' || c.dataset.kind === 'research';
+    const t = C.reduce((a, b) => b.h < a.h - .01 ? b : a);
+    t.append(c); t.h += (v ? 9 / 16 : i.getAttribute('height') / i.getAttribute('width')) + .3;
+  }
+  wall.replaceChildren(...C);
+}
+function setFilter(k) {
+  filter = k;
+  document.querySelectorAll('.chips button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === k));
+  layout(true);
+}
+document.querySelector('.chips').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setFilter(b.dataset.f); });
+
+function show() {
+  const d = DATA[cur], P = d.pages || [];
+  let el;
+  if (d.yt) { el = document.createElement('iframe'); el.src = 'https://www.youtube-nocookie.com/embed/' + d.yt + '?rel=0'; el.allow = 'fullscreen; picture-in-picture; encrypted-media'; el.allowFullscreen = true; el.title = d.title; }
+  else if (d.mp4) { el = document.createElement('video'); el.controls = true; el.playsInline = true; el.preload = 'metadata'; el.poster = 'img/' + cur + '-p.webp'; el.src = 'v/' + d.mp4 + '.mp4'; }
+  else {
+    el = new Image(P[page][1], P[page][2]); el.src = 'img/' + P[page][0] + '.webp'; el.style.width = 'auto'; el.style.height = 'auto';
+    el.alt = d.title + (P.length > 1 ? ' ' + (page + 1) + '번째 장' : '');
+    if (P[page + 1]) new Image().src = 'img/' + P[page + 1][0] + '.webp';
+  }
+  media.replaceChildren(el);
+  $('.num').textContent = P.length > 1 ? (page + 1) + ' / ' + P.length : '';
+  $('.prev').hidden = $('.next').hidden = P.length < 2;
+  $('#t').textContent = d.title; $('.by').textContent = d.by + ' · ' + d.year; $('.text').textContent = d.text;
+  $('.more').hidden = !d.link; if (d.link) $('.more a').href = d.link;
+}
+function open(id) { cur = id; page = 0; show(); if (!box.open) box.showModal(); document.documentElement.style.overflow = 'hidden'; }
+function turn(n) { const P = DATA[cur].pages; if (!P || P.length < 2) return; page = (page + n + P.length) % P.length; show(); }
+wall.addEventListener('click', e => {
+  const c = e.target.closest('.card');
+  if (!c || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault(); history.pushState({ g: 1 }, '', '#' + c.dataset.id); open(c.dataset.id);
+});
+// 뒤로 가기를 누르면 페이지를 떠나지 않고 창만 닫힌다
+function leave() { if (history.state && history.state.g) history.back(); else { history.replaceState(null, '', location.pathname); box.close(); } }
+box.addEventListener('close', () => { if (box.open) return; media.replaceChildren(); document.documentElement.style.overflow = ''; });
+box.addEventListener('cancel', e => { e.preventDefault(); leave(); });
+$('.close').onclick = leave; $('.prev').onclick = () => turn(-1); $('.next').onclick = () => turn(1);
+$('.stage').addEventListener('click', e => { if (e.target === e.currentTarget) leave(); });
+box.addEventListener('keydown', e => { if (e.target.tagName === 'VIDEO') return; if (e.key === 'ArrowLeft') turn(-1); if (e.key === 'ArrowRight') turn(1); });
+let x0 = null;
+$('.stage').addEventListener('touchstart', e => { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+$('.stage').addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) turn(dx < 0 ? 1 : -1); x0 = null; });
+function route() { const id = decodeURIComponent(location.hash.slice(1)); if (Object.hasOwn(DATA, id)) open(id); else if (box.open) box.close(); }
+addEventListener('popstate', route); addEventListener('resize', () => layout());
+layout(true); route();
+</script>
+</body>
+</html>

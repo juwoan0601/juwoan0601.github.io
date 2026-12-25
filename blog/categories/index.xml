@@ -79,14 +79,6 @@
         <description>&lt;img src="https://www.juwanhan.com/blog/categories/education/education.jpg" alt="Featured image of post Education" /&gt;</description>
         </item>
         <item>
-        <title>Design</title>
-        <link>https://www.juwanhan.com/blog/categories/design/</link>
-        <pubDate>Mon, 01 Mar 2021 00:00:00 +0000</pubDate>
-        
-        <guid>https://www.juwanhan.com/blog/categories/design/</guid>
-        <description>&lt;img src="https://www.juwanhan.com/blog/categories/design/design.jpg" alt="Featured image of post Design" /&gt;</description>
-        </item>
-        <item>
         <title>Experience</title>
         <link>https://www.juwanhan.com/blog/categories/experience/</link>
         <pubDate>Fri, 09 Aug 2019 00:00:00 +0000</pubDate>
@@ -101,6 +93,14 @@
         
         <guid>https://www.juwanhan.com/blog/categories/picnic/</guid>
         <description>&lt;img src="https://www.juwanhan.com/blog/categories/picnic/bicycles.jpg" alt="Featured image of post Picnic" /&gt;</description>
+        </item>
+        <item>
+        <title>Design</title>
+        <link>https://www.juwanhan.com/blog/categories/design/</link>
+        <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+        
+        <guid>https://www.juwanhan.com/blog/categories/design/</guid>
+        <description>&lt;img src="https://www.juwanhan.com/blog/categories/design/design.jpg" alt="Featured image of post Design" /&gt;</description>
         </item>
         <item>
         <title>Travel</title>
