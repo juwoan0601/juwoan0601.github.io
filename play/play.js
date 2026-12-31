@@ -20,7 +20,7 @@ function build() {
   DATA.forEach((d, i) => {
     const b = el('button', 'card', root); b.type = 'button';
     b.setAttribute('aria-label', d.t + ', ' + d.by);
-    const s = el('span', 'im', b), pic = n => { const im = el('img', '', s); im.src = 'play/' + d.id + n + '.webp'; im.alt = ''; im.draggable = false; im.decoding = 'async'; return im; }; pic('');
+    const s = el('span', 'im', b), pic = n => { const im = el('img', '', s); im.src = 'play/' + d.id + n + '.webp?v=2'; im.alt = ''; im.draggable = false; im.decoding = 'async'; return im; }; pic('');
     if (d.badge) el('em', '', s).textContent = d.badge;
     el('strong', '', b).textContent = d.n[0]; el('small', '', b).textContent = d.n[1];
     let real; const show = () => { real = real || Object.assign(pic('-c'), {className: 'real'}); }; b.addEventListener('pointerenter', show); b.addEventListener('focus', show);   // 손이 닿으면 원래 색
