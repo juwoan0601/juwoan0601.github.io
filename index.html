@@ -82,6 +82,7 @@
   footer { color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); padding-top: 16px; }
   @media (max-width: 560px) { .entry { grid-template-columns: minmax(0, 1fr); gap: 0; } }
 </style>
+<link rel="stylesheet" href="play/play.css">
 </head>
 <body>
 <main>
@@ -99,6 +100,7 @@
       <a href="https://www.instagram.com/a_cup_0f_0601/">Instagram</a>
       <a href="mailto:han0601@postech.ac.kr">han0601@postech.ac.kr</a>
     </nav>
+    <button class="playbtn" type="button"><i aria-hidden="true"><b></b><b></b><b></b></i>Play with my work</button>
   </header>
 
   <section id="research">
@@ -220,5 +222,6 @@
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
 </script>
+<script src="play/play.js"></script>
 </body>
 </html>
